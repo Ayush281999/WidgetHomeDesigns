@@ -40,7 +40,7 @@ class WidgetController extends Controller
 
         $userAccess = $this->checkAccess($payloadData, $Widgetid, $mode);
 
-        if ($userAccess == true) {
+        if ($userAccess === true) {
             $uniqueFileName = $this->generateUniqueFileName();
             if (strpos($payloadData['data'], 'http://') === 0 || strpos($payloadData['data'], 'https://') === 0) {
                 $b64image = base64_encode(file_get_contents($payloadData['data']));
@@ -197,7 +197,7 @@ class WidgetController extends Controller
 
         try {
             $storage = new StorageClient([
-                'keyFile' => json_decode(file_get_contents(storage_path('app/plated-howl-370821-ce5a90296098.json')), true),
+                'keyFile' => json_decode(file_get_contents(config('filesystems.disks.gcs.key_file_path')), true),
             ]);
             $bucket = $storage->bucket('generativeartbucket');
             $bucket->upload($fileContents, ['name' => $file_name]);
@@ -1325,7 +1325,7 @@ class WidgetController extends Controller
             Cache::put("runpod_request_{$response['id']}", $payloadData, 300);
             Cache::put("perfect_redesign_original_image_{$response['id']}", $googleStorageFileUrl['url'], 300);
             return response()->json([
-                'status' => $response['status'],
+                'status' => ($response['status'] ?? '') === 'processing' ? 'starting' : $response['status'],
                 'requestId' => $response['id'],
             ]);
         }
@@ -1371,7 +1371,7 @@ class WidgetController extends Controller
                             // $filename = $this->generateUniqueFileName() . '-' . ($index + 1);
                             // Convert the image URL to base64 directly
                             $b64image = base64_encode(file_get_contents($imageUrl));
-                            $imageType = pathinfo($imageUrl, PATHINFO_EXTENSION);
+                            $imageType = pathinfo(parse_url($imageUrl, PHP_URL_PATH) ?: '', PATHINFO_EXTENSION) ?: 'png'; // Replicate output URLs can have no extension
                             $base64Image = 'data:image/' . $imageType . ';base64,' . $b64image;
                             $isPerfectRedesign = true;
                             // Store the base64 image
@@ -1466,7 +1466,7 @@ class WidgetController extends Controller
         $Widgetid = $request->widgetuserid;
 
         $userAccess = $this->checkAccess($payloadData, $Widgetid, $mode);
-        if ($userAccess == true) {
+        if ($userAccess === true) {
             $uniqueFileName = $this->generateUniqueFileName();
             $googleStorageFileImageUrl = $this->storeImageToGoogleBucket($payloadImage['init_images'], $uniqueFileName);
 
@@ -1474,34 +1474,73 @@ class WidgetController extends Controller
                 return response()->json(['error' => 'Fail to upload File on Cloud Storage']);
             }
 
-            $payload = [
-                'input' => [
-                    'image' => $googleStorageFileImageUrl['url'],
-                    'no_design' => intval($payloadData['no_of_Design']),
-                    'weather' => strtolower($payloadData['weather']),
-                    'unique_id' => $uniqueFileName,
-                ],
-            ];
-
-            $url = \Config::get('app.GPU_API_SERVERLESS_SKY_COLOR');
-            $response = $this->curlRequest->serverLessCurlRequests($url, $payload);
-            if ($response && $response['status'] === 'COMPLETED') {
-
-                if (!isset($response['output']) || isset($response['output']['errors'])) {
-
-                    return json_encode(['error' => 'Something went wrong. Please try again.']);
-                } else {
-                    $result = [
-                        'Sucess' => [
-                            'original_image' => $response['output']['input_image'],
-                            'generated_image' => $response['output']['output_images'],
-                        ],
-                    ];
-                    return json_encode($result);
-                }
-            } else {
+            $skyPrompt = \Config::get('app.SKY_COLOR_PROMPTS')[$payloadData['weather']] ?? null;
+            if (!$skyPrompt) {
+                Log::error('Sky color: no prompt for the selected weather', ['weather' => $payloadData['weather']]);
                 return json_encode(['error' => 'Something went wrong. Please try again.']);
             }
+
+            $outputImages = $this->generateSkyColorImages($googleStorageFileImageUrl['url'], $skyPrompt, intval($payloadData['no_of_Design']));
+
+            // Replicate output URLs expire, so store the images in our bucket
+            $storedImages = [];
+            foreach ($outputImages as $index => $imageUrl) {
+                $storedImage = $this->storeImageToGoogleBucket(base64_encode(file_get_contents($imageUrl)), $uniqueFileName . '-' . ($index + 1), null, null, null, null, true);
+                if ($storedImage) {
+                    $storedImages[] = $storedImage['url'];
+                }
+            }
+
+            if (empty($storedImages)) {
+                return json_encode(['error' => 'Something went wrong. Please try again.']);
+            }
+
+            return json_encode([
+                'Sucess' => [
+                    'original_image' => $googleStorageFileImageUrl['url'],
+                    'generated_image' => $storedImages,
+                ],
+            ]);
+        } else {
+            return response()->json($userAccess, 401);
         }
+    }
+
+    // The Replicate model returns one image per prediction, so one prediction is started per design.
+    private function generateSkyColorImages($imageUrl, $prompt, $noOfDesign)
+    {
+        $payload = [
+            'input' => [
+                'image' => $imageUrl,
+                'prompt' => $prompt,
+            ],
+        ];
+        $pendingIds = [];
+        for ($i = 0; $i < min(max($noOfDesign, 1), 4); $i++) {
+            $response = $this->curlRequest->serverLessCurlRequests(\Config::get('app.GPU_SERVERLESS_SKY_COLOR_REPLICATE'), $payload, true);
+            if (isset($response['id'])) {
+                $pendingIds[] = $response['id'];
+            } else {
+                Log::error('Sky color: Replicate prediction not started', ['response' => $response]);
+            }
+        }
+
+        $outputImages = [];
+        for ($attempt = 0; $attempt < 50 && !empty($pendingIds); $attempt++) {
+            sleep(5);
+            foreach ($pendingIds as $key => $predictionId) {
+                $response = $this->curlRequest->checkApiStatusCurl(\Config::get('app.GPU_SERVERLESS_STATUS_CHECK_KEEP_STRUCTURE_TRUE') . $predictionId, true);
+                $status = $response['status'] ?? null;
+                if ($status === 'succeeded') {
+                    $outputImages = array_merge($outputImages, (array) ($response['output'] ?? []));
+                    unset($pendingIds[$key]);
+                } elseif ($status === 'failed' || $status === 'canceled') {
+                    Log::error('Sky color: Replicate prediction failed', ['response' => $response]);
+                    unset($pendingIds[$key]);
+                }
+            }
+        }
+
+        return $outputImages;
     }
 }
