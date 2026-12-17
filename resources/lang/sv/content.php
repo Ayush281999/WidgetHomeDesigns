@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Redesign',
+        'precision' => 'Precision+',
+        'fill_spaces' => 'Fyll utrymmen',
+        'decor_staging' => 'Dekorstyling',
+        'colors_and_textures' => 'Färger och texturer',
+        'paint_visualizer' => 'Färgvisualisering',
+        'furniture_removal' => 'Ta bort möbler',
+        'virtual_staging' => 'Virtuell styling',
+        'sky_colors' => 'Himmelsfärger',
+        'sketch_to_render' => 'Skiss till rendering',
+
+        'upload_image' => 'Ladda upp bild',
+
+        'select_what_to_edit' => 'Välj vad du vill redigera',
+
+        'customise_and_generate' => 'Anpassa och generera',
+
+        'upload_your_image' => 'Ladda upp din bild',
+
+        'drag_and_drop_your_image_here' => 'Dra och släpp din bild här',
+
+        'select_what_you_want_to_generate' => 'Välj vad du vill generera',
+        'select_design_style' => 'Välj designstil',
+        'select_mode_type' => 'Välj lägestyp',
+
+        'interior' => 'Interiör',
+        'exterior' => 'Exteriör',
+        'garden' => 'Trädgård',
+        'living_room' => 'Vardagsrum',
+        'bedroom' => 'Sovrum',
+        'bathroom' => 'Badrum',
+        'kitchen' => 'Kök',
+        'modern' => 'Modern',
+        'city' => 'Stad',
+        'luxury' => 'Lyx',
+        'mediterranean' => 'Medelhavsstil',
+        'international' => 'Internationell',
+        'moody_colors' => 'Stämningsfulla färger',
+        'perfect_redesign' => 'Perfekt redesign',
+        'beautiful_redesign' => 'Vacker redesign',
+        'creative_redesign' => 'Kreativ redesign',
+        'eclectic' => 'Eklektisk',
+        'contemporary' => 'Nutida',
+        'transitional' => 'Övergångsstil',
+        'scandinavian' => 'Skandinavisk',
+        'backyard' => 'Bakgård',
+        'patio' => 'Uteplats',
+        'terrace' => 'Terrass',
+        'front_yard' => 'Förträdgård',
+
+        'design_style_text' => 'Designstil',
+        'room_type_text' => 'Rumstyp',
+        'mode_type_text' => 'Lägestyp',
+        'download_text' => 'Ladda ner',
+        'house_angle_text' => 'Husvy',
+        'garden_type_text' => 'Trädgårdstyp',
+        'no_designs_text' => 'Inga designförslag hittades i det här avsnittet.',
+        'show_text' => 'Visa',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Behåll byggnadselement',
+        'ai_intervention' => 'AI-påverkan',
+        'intervention_very_low' => 'Mycket låg',
+        'intervention_low' => 'Låg',
+        'intervention_medium' => 'Medel',
+        'intervention_extreme' => 'Extrem',
+        'generate_new_designs' => 'Generera nya designförslag',
+        'preset_prompt_text' => 'Skriv dina egna instruktioner nedan så tar vår AI hänsyn till dem när dina designförslag genereras:',
+        'custom_inst_placeholder' => 't.ex. Ett stilrent vardagsrum med svarta och gula texturer och ett soffbord i ädelträ.',
+        'custom_inst_placeholder_pricion' => 't.ex. Skandinavisk matsal, vacker, vita färger',
+        'our_preset_settings' => 'Våra standardinställningar',
+        'your_custom_settings' => 'Dina egna inställningar',
+        'select_house_angle' => 'Välj husvy',
+        'side_of_house' => 'Husets sida',
+        'front_of_house' => 'Husets framsida',
+        'back_of_house' => 'Husets baksida',
+        'select_room_type' => 'Välj rumstyp',
+        'latest_designs' => 'Senaste designförslag',
+        'latest_designs_info' => 'Se dina senaste designförslag nedan och spara dem i projekt eller favoriter.',
+        'select_garden_type' => 'Välj trädgårdstyp',
+        'view_all' => 'Visa alla',
+        'change_weather' => 'Byt väder',
+        'change_sky_colors' => 'Ändra himmelsfärg till:',
+        'sunshine' => 'Solsken',
+        'rainy' => 'Regnigt',
+        'cloudy' => 'Molnigt',
+        'clear_sky' => 'Klar himmel',
+        'windy' => 'Blåsigt',
+        'dawn' => 'Gryning',
+        'dusk' => 'Skymning',
+        'twilight' => 'Kvällsskymning',
+        'sunny' => 'Soligt',
+        'night' => 'Natt',
+
+        'select_automatically' => 'Välj automatiskt',
+        'select_manually' => 'Välj manuellt',
+        'select_manually_text' => 'Välj objekt automatiskt',
+        'select_manually_content' => 'Välj objekt automatiskt eller manuellt, eller kombinera båda metoderna.',
+        'continue_text' => 'Fortsätt',
+        'brush_edit_manually_content' => 'Redigera manuellt med penseln',
+        'remove_masking' => 'Ta bort mask',
+        'add_masking' => 'Lägg till mask',
+        'circle_brush' => 'Rund pensel',
+        'square_brush' => 'Fyrkantig pensel',
+        'clear_all' => 'Rensa allt',
+        'ai_strength' => 'AI-styrka',
+        'standard_paints' => 'Standardmålarfärger',
+        'custom_paints' => 'Egna målarfärger',
+        'custom_color_image' => 'Egen färgbild',
+        'color_list_text' => 'Välj en målarfärg i listan:',
+        'color_picker_text' => 'Klicka för att öppna färgväljaren:',
+        'color_picker_placeholder' => 'Ingen färg vald',
+        'upload_paint_sample' => 'Ladda upp färgprov (.jpeg, .png)',
+        'select_elements_to_remove' => 'Välj element att ta bort',
+        'preset_colors' => 'Standardfärger',
+        'custom_colors' => 'Egna färger',
+        'what_change_text' => 'Vad vill du ändra?',
+        'color' => 'Färg',
+        'material' => 'Material',
+        'color_Selection_text' => 'Välj en färg i listan:',
+        'texture_Selection_text' => 'Välj en textur i listan:',
+        'fabrics' => 'Tyger',
+        'glass' => 'Glas',
+        'wood' => 'Trä',
+        'stone' => 'Sten',
+        'metal' => 'Metall',
+        'ceramics_and_porcelain' => 'Keramik och porslin',
+        'plastics_and_polymers' => 'Plaster och polymerer',
+        'paper_and_cardboard' => 'Papper och kartong',
+        'natural_fibers' => 'Naturfibrer',
+        'composite_materials' => 'Kompositmaterial',
+        'select_material_types' => 'Välj materialtyper',
+        'select_exterior_materials' => 'Välj exteriörmaterial',
+        'facade' => 'Fasad',
+        'roofing' => 'Tak',
+        'decking_and_walkways' => 'Trall och gångar',
+        'outdoor_fixtures_and_accents' => 'Utomhusinredning och detaljer',
+        'select_garden_materials' => 'Välj trädgårdsmaterial',
+        'ground_cover_materials' => 'Marktäckningsmaterial',
+        'planters_and_edging' => 'Planteringskärl och kanter',
+        'outdoor_furniture_and_decor' => 'Utemöbler och dekoration',
+        'water_features_and_structures' => 'Vattenelement och konstruktioner',
+        'lighting' => 'Belysning',
+        'white_chalk_paint' => 'Vit kritfärg',
+        'custom_textures' => 'Egna texturer',
+        'preset_textures' => 'Standardtexturer',
+        'placholder_Orange_peel_text' => 'Vägg med apelsinskalsstruktur',
+
+
+        'right_tip_redesign_first' => 'Klicka på ”Dina egna inställningar” för att ge vår AI specifika instruktioner.',
+        'right_tip_redesign_second' => 'I Vacker redesign skapar vår AI snabba och vackra resultat, men har mindre frihet att lägga till eller ta bort objekt.',
+        'right_tip_redesign_third' => 'Använd läget Skiss till rendering för att göra om enkla teckningar till fotorealistiska renderingar.',
+
+
+        'right_tip_virtual_staging_first' => 'Styr graden av kreativitet med reglaget AI-påverkan. Välj en lägre nivå för små ändringar och en högre för djärv, nyskapande design.',
+        'right_tip_virtual_staging_second' => 'Lägg till specifika instruktioner i menyn ”Ytterligare instruktioner” för att anpassa AI:ns redesign, till exempel ”Häng modern konst på väggarna” eller ”Byt ut mattan mot en minimalistisk design”.',
+        'right_tip_virtual_staging_third' => 'Börja med verktyget Redesign för övergripande ändringar och finjustera sedan detaljerna med Precision+. Växla smidigt mellan verktygen med galleriets knapp ”Redigera”.',
+
+
+        'right_tip_sky_color_first' => 'AI:n hittar och markerar automatiskt himlen i din bild, så att redigeringen går smidigt och snabbt. Du behöver inte markera något manuellt!',
+        'right_tip_sky_color_second' => 'Välj mellan olika väder och ljus, som soligt, molnigt, stormigt, solnedgång eller soluppgång, för att förändra stämningen i bilden.',
+        'right_tip_sky_color_third' => 'Vår AI ändrar inte himlen som syns genom fönster på foton tagna inomhus.',
+
+
+        'right_tip_sketch_render_first' => 'Börja med att ladda upp en tydlig skiss eller teckning.',
+        'right_tip_sketch_render_second' => 'Välj stil och inställningar.',
+        'right_tip_sketch_render_third' => 'Klicka på Generera och se din design få liv!',
+
+        'right_tip_pricision_first' => 'Använd den automatiska markeringen och finjustera sedan med den manuella penseln.',
+        'right_tip_pricision_second' => 'Klicka på ”Förfina manuellt” för att justera penselns storlek, form och beteende.',
+        'right_tip_pricision_third' => 'Markera bara det område du vill ändra. Vår AI bortser från omarkerade områden.',
+
+        'right_tip_paint_visualizer_first' => 'Markera automatiskt eller manuellt de områden du vill måla om.',
+        'right_tip_paint_visualizer_second' => 'Välj en av våra standardfärger, använd färgväljaren eller ladda upp en bild med ditt färgprov.',
+        'right_tip_paint_visualizer_third' => 'Markera så noggrant som möjligt för bästa resultat',
+
+        'right_tip_furniture_removal_first' => 'Markera de möbler eller den inredning du vill ta bort.',
+        'right_tip_furniture_removal_second' => 'Vill du ta bort allt? Markera allt utom byggnadselement och fönster.',
+        'right_tip_furniture_removal_third' => 'Vill du bara rensa bort något särskilt? Markera endast det föremål du vill ta bort.',
+
+        'right_tip_fill_spaces_first' => 'Använd den automatiska markeringen och finjustera sedan med den manuella penseln.',
+        'right_tip_fill_spaces_second' => 'Klicka på ”Förfina manuellt” för att justera penselns storlek, form och beteende.',
+        'right_tip_fill_spaces_third' => 'Markera bara det område du vill ändra. Vår AI bortser från omarkerade områden.',
+
+        'right_tip_color_texture_first' => 'Markera manuellt eller automatiskt det objekt du vill ändra.',
+        'right_tip_color_texture_second' => 'Med den här AI-modellen kan du ändra färg eller textur på alla objekt, inomhus och utomhus.',
+        'right_tip_color_texture_third' => 'Du kan lägga till egna färger eller texturer genom att klicka på ”Egna färger” eller ”Egna texturer”.',
+
+        'or_click_here_to_upload' => 'Eller klicka här för att ladda upp',
+
+        'heading_title_redesign' => 'Gör om ditt rum direkt!',
+        'heading_redesign' => 'Vårt läge Redesign passar perfekt för snabba förvandlingar och är ett smidigt sätt att få en fräsch ny look utan krångel. Välj mellan tre dynamiska undertyper – Kreativ redesign, Vacker redesign och Skiss till rendering – och ge nytt liv åt ditt hem, din fasad, trädgård eller uteplats.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Byt väder direkt med AI!',
+        'heading_sky_color' => 'Lyft dina exteriörbilder med vårt verktyg Himmelsfärger. Det är perfekt för fotografer, mäklare och designer som enkelt vill ändra himlen och vädret i sina bilder och skapa rätt stämning för varje miljö. Välj ett av de 10 väderlägena och låt vår AI göra resten.',
+
+
+        'heading_title_sketch_to_render' => 'Gör dina skisser till fotorealistisk design direkt med AI',
+        'heading_sketch_to_render' => 'Förvandla handritade skisser till imponerande, fotorealistisk design med AI:ns precision.',
+
+
+        'heading_title_precision' => 'Förvandla utrymmen med yttersta precision!',
+        'heading_precision' => 'Gör riktade ändringar i utvalda delar av ditt utrymme och behåll allt annat intakt. Oavsett om det gäller ett rum, en fasad eller en del av trädgården kan du med Precision+ ändra valda delar exakt, snabbt och enkelt.',
+
+
+        'heading_title_paint_visualizer' => 'Byt väggfärg direkt!',
+        'heading_paint_visualizer' => 'Förändra känslan i din interiör och exteriör med vårt verktyg Färgvisualisering. Byt enkelt färg på valfri vägg, inomhus eller utomhus, med våra standardval eller färger som du själv laddar upp.',
+
+
+        'heading_title_furniture_removal' => 'Töm rummet med ett klick!',
+        'heading_furniture_removal' => 'Med det här läget kan du snabbt rensa och tömma rum och få en tom duk för dina designidéer. Du kan också ta bort enskilda föremål med precision. Oavsett om det är en gammal soffa, ett felplacerat bord eller något annat oönskat tar vår AI bort det sömlöst och behåller viktiga delar som fönster och byggnadselement intakta.',
+
+
+        'heading_title_fill_spaces' => 'Fyll tomma utrymmen med möbler och dekoration!',
+        'heading_fill_spaces' => 'Möblera och inred dina tomma rum med läget Fyll utrymmen. Verktyget använder den senaste AI-tekniken för att förvandla tomma ytor till vackert inredda miljöer efter din smak. Oavsett om du inreder ett tomt vardagsrum, sovrum eller en uteplats lägger Fyll utrymmen till perfekta möbler och dekorationer på några sekunder.',
+
+
+        'heading_title_color_texture' => 'AI-driven anpassning av färg och textur',
+        'heading_color_texture' => 'Finjustera färg och textur på specifika designelement och behåll helheten i bilden. Med den här AI-modellen kan du experimentera med färger, texturer och material på möbler, väggar och dekoration, både inomhus och utomhus. Kombinera våra många standardval med dina egna instruktioner för ett verkligt personligt resultat.',
+];

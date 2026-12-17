@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Ojoj! Nenahrali ste obrázok textúry ani nevybrali farbu',
+    'masked_image' => 'Ojoj! Pred odoslaním ste na obrázku nevyznačili masku!',
+    'upload_textture_image' => 'Ojoj! Nenahrali ste obrázok textúry.',
+    'main_image_missing' => 'Chýba hlavný obrázok. Nahrajte ho, prosím',
+    'select_room_type' => 'Ojoj! Nevybrali ste typ miestnosti.',
+    'select_house_angle' => 'Ojoj! Nevybrali ste pohľad na dom.',
+    'select_garden_type' => 'Ojoj! Nevybrali ste typ záhrady.',
+    'select_design_style' => 'Ojoj! Nevybrali ste štýl návrhu.',
+    'select_mode_type' => 'Ojoj! Nevybrali ste typ režimu.',
+    'upload_custom_element' => 'Ak chcete pokračovať, nahrajte vlastné prvky.',
+    'select_sky_Color' => 'Ojoj! Nevybrali ste farbu oblohy.',
+    'select_material_type' => 'Ojoj! Nevybrali ste typ materiálu.',
+    'select_one_custom_element' => 'Ojoj! Ak chcete pokračovať, pridajte aspoň 1 vlastný prvok.',
+    'no_image_merge' => 'Žiadne obrázky na zlúčenie.',
+    'select_more_image' => 'Ojoj! Na použitie tejto funkcie vyberte jeden alebo viac obrázkov.',
+    'upload_image' => 'Ojoj! Nenahrali ste žiadny obrázok.',
+    'allowed_extension' => 'Ojoj! Povolené prípony sú: jpeg, jpg a png.',
+    'min_size_text' => 'Ojoj! Minimálna veľkosť je',
+    'update_prompts' => 'Ojoj! Nezadali ste pokyn.',
+    'no_furniture_found' => 'Nenašiel sa žiadny nábytok. Skúste to znova.',
+    'find_similar_product' => 'Stlačením tlačidla „Získať produkty“ nájdete podobné produkty.',
+    'select_image_type' => 'Ojoj! Nevybrali ste typ obrázka.',
+
+];

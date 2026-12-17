@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Ups! Nie przesłano obrazu tekstury ani nie wybrano koloru z próbnika',
+    'masked_image' => 'Ups! Przed wysłaniem nie zaznaczono maski na obrazie!',
+    'upload_textture_image' => 'Ups! Nie przesłano obrazu tekstury.',
+    'main_image_missing' => 'Brak głównego obrazu. Prześlij go',
+    'select_room_type' => 'Ups! Nie wybrano typu pomieszczenia.',
+    'select_house_angle' => 'Ups! Nie wybrano widoku domu.',
+    'select_garden_type' => 'Ups! Nie wybrano typu ogrodu.',
+    'select_design_style' => 'Ups! Nie wybrano stylu projektu.',
+    'select_mode_type' => 'Ups! Nie wybrano typu trybu.',
+    'upload_custom_element' => 'Aby kontynuować, prześlij własne elementy.',
+    'select_sky_Color' => 'Ups! Nie wybrano koloru nieba.',
+    'select_material_type' => 'Ups! Nie wybrano rodzaju materiału.',
+    'select_one_custom_element' => 'Ups! Aby kontynuować, dodaj co najmniej 1 własny element.',
+    'no_image_merge' => 'Brak obrazów do połączenia.',
+    'select_more_image' => 'Ups! Aby użyć tej funkcji, wybierz co najmniej jeden obraz.',
+    'upload_image' => 'Ups! Nie przesłano żadnego obrazu.',
+    'allowed_extension' => 'Ups! Dozwolone rozszerzenia to: jpeg, jpg i png.',
+    'min_size_text' => 'Ups! Minimalny rozmiar to',
+    'update_prompts' => 'Ups! Nie dodano polecenia.',
+    'no_furniture_found' => 'Nie znaleziono mebli. Spróbuj ponownie.',
+    'find_similar_product' => 'Kliknij „Znajdź produkty”, aby wyszukać podobne produkty.',
+    'select_image_type' => 'Ups! Nie wybrano typu obrazu.',
+
+];

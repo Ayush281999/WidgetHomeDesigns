@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Hoppsan! Du har inte laddat upp någon texturbild eller valt färg i färgväljaren',
+    'masked_image' => 'Hoppsan! Du maskerade inte bilden innan du skickade den!',
+    'upload_textture_image' => 'Hoppsan! Du har inte laddat upp din texturbild.',
+    'main_image_missing' => 'Huvudbilden saknas. Ladda upp huvudbilden',
+    'select_room_type' => 'Hoppsan! Du har inte valt rumstyp.',
+    'select_house_angle' => 'Hoppsan! Du har inte valt husvy.',
+    'select_garden_type' => 'Hoppsan! Du har inte valt trädgårdstyp.',
+    'select_design_style' => 'Hoppsan! Du har inte valt designstil.',
+    'select_mode_type' => 'Hoppsan! Du har inte valt lägestyp.',
+    'upload_custom_element' => 'Ladda upp egna element för att fortsätta.',
+    'select_sky_Color' => 'Hoppsan! Du har inte valt himmelsfärg.',
+    'select_material_type' => 'Hoppsan! Du har inte valt materialtyp.',
+    'select_one_custom_element' => 'Hoppsan! Lägg till minst 1 eget element för att fortsätta.',
+    'no_image_merge' => 'Det finns inga bilder att slå ihop.',
+    'select_more_image' => 'Hoppsan! Välj en eller flera bilder för att använda funktionen.',
+    'upload_image' => 'Hoppsan! Du har inte laddat upp någon bild.',
+    'allowed_extension' => 'Hoppsan! Tillåtna filtyper är: jpeg, jpg och png.',
+    'min_size_text' => 'Hoppsan! Minsta storlek är',
+    'update_prompts' => 'Hoppsan! Du har inte lagt till någon prompt.',
+    'no_furniture_found' => 'Inga möbler hittades. Försök igen.',
+    'find_similar_product' => 'Tryck på knappen ”Hämta produkter” för att hitta liknande produkter.',
+    'select_image_type' => 'Hoppsan! Du har inte valt bildtyp.',
+
+];

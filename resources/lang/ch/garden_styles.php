@@ -2,6 +2,7 @@
 return [
    'all_design_styles' => '所有设计风格',
     'no_style' => '无风格 - 图像改善而已',
+   'modern' => '现代',
    'city' => '城市',
    'contemporary' => '当代',
    'luxury' => '奢华',

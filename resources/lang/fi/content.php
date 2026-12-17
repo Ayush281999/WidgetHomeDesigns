@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Uudistus',
+        'precision' => 'Tarkkuus+',
+        'fill_spaces' => 'Täytä tilat',
+        'decor_staging' => 'Sisustusstailaus',
+        'colors_and_textures' => 'Värit ja tekstuurit',
+        'paint_visualizer' => 'Maalivisualisointi',
+        'furniture_removal' => 'Kalusteiden poisto',
+        'virtual_staging' => 'Virtuaalistailaus',
+        'sky_colors' => 'Taivaan värit',
+        'sketch_to_render' => 'Luonnoksesta kuvaksi',
+
+        'upload_image' => 'Lisää kuva',
+
+        'select_what_to_edit' => 'Valitse muokattava kohde',
+
+        'customise_and_generate' => 'Mukauta ja luo',
+
+        'upload_your_image' => 'Lisää kuvasi',
+
+        'drag_and_drop_your_image_here' => 'Vedä ja pudota kuvasi tähän',
+
+        'select_what_you_want_to_generate' => 'Valitse, mitä haluat luoda',
+        'select_design_style' => 'Valitse tyyli',
+        'select_mode_type' => 'Valitse muokkaustila',
+
+        'interior' => 'Sisätila',
+        'exterior' => 'Ulkotila',
+        'garden' => 'Puutarha',
+        'living_room' => 'Olohuone',
+        'bedroom' => 'Makuuhuone',
+        'bathroom' => 'Kylpyhuone',
+        'kitchen' => 'Keittiö',
+        'modern' => 'Moderni',
+        'city' => 'Kaupunki',
+        'luxury' => 'Luksus',
+        'mediterranean' => 'Välimerellinen',
+        'international' => 'Kansainvälinen',
+        'moody_colors' => 'Tunnelmalliset värit',
+        'perfect_redesign' => 'Täydellinen uudistus',
+        'beautiful_redesign' => 'Kaunis uudistus',
+        'creative_redesign' => 'Luova uudistus',
+        'eclectic' => 'Eklektinen',
+        'contemporary' => 'Nykyaikainen',
+        'transitional' => 'Siirtymätyyli',
+        'scandinavian' => 'Skandinaavinen',
+        'backyard' => 'Takapiha',
+        'patio' => 'Patio',
+        'terrace' => 'Terassi',
+        'front_yard' => 'Etupiha',
+
+        'design_style_text' => 'Tyyli',
+        'room_type_text' => 'Huonetyyppi',
+        'mode_type_text' => 'Muokkaustila',
+        'download_text' => 'Lataa',
+        'house_angle_text' => 'Talon kuvakulma',
+        'garden_type_text' => 'Puutarhatyyppi',
+        'no_designs_text' => 'Tästä osiosta ei löytynyt suunnitelmia.',
+        'show_text' => 'Näytä',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Säilytä rakenteet',
+        'ai_intervention' => 'Tekoälyn vaikutus',
+        'intervention_very_low' => 'Hyvin vähäinen',
+        'intervention_low' => 'Vähäinen',
+        'intervention_medium' => 'Kohtalainen',
+        'intervention_extreme' => 'Äärimmäinen',
+        'generate_new_designs' => 'Luo uusia suunnitelmia',
+        'preset_prompt_text' => 'Kirjoita omat ohjeesi alle, niin tekoäly huomioi ne suunnitelmia luodessaan:',
+        'custom_inst_placeholder' => 'esim. siisti olohuone, jossa on mustia ja keltaisia tekstuureja ja lehtipuinen sohvapöytä.',
+        'custom_inst_placeholder_pricion' => 'esim. skandinaavinen ruokailuhuone, kaunis, valkoiset värit',
+        'our_preset_settings' => 'Valmiit asetukset',
+        'your_custom_settings' => 'Omat asetukset',
+        'select_house_angle' => 'Valitse talon kuvakulma',
+        'side_of_house' => 'Talon sivu',
+        'front_of_house' => 'Talon etupuoli',
+        'back_of_house' => 'Talon takapuoli',
+        'select_room_type' => 'Valitse huonetyyppi',
+        'latest_designs' => 'Uusimmat suunnitelmat',
+        'latest_designs_info' => 'Katso uusimmat suunnitelmasi alta ja tallenna ne projekteihin tai suosikkeihin.',
+        'select_garden_type' => 'Valitse puutarhatyyppi',
+        'view_all' => 'Näytä kaikki',
+        'change_weather' => 'Vaihda sää',
+        'change_sky_colors' => 'Vaihda taivaan väriksi:',
+        'sunshine' => 'Auringonpaiste',
+        'rainy' => 'Sateinen',
+        'cloudy' => 'Pilvinen',
+        'clear_sky' => 'Kirkas taivas',
+        'windy' => 'Tuulinen',
+        'dawn' => 'Aamunkoitto',
+        'dusk' => 'Iltahämärä',
+        'twilight' => 'Hämärä',
+        'sunny' => 'Aurinkoinen',
+        'night' => 'Yö',
+
+        'select_automatically' => 'Valitse automaattisesti',
+        'select_manually' => 'Valitse manuaalisesti',
+        'select_manually_text' => 'Valitse kohteet automaattisesti',
+        'select_manually_content' => 'Valitse kohteet automaattisesti tai manuaalisesti tai yhdistä molemmat tavat.',
+        'continue_text' => 'Jatka',
+        'brush_edit_manually_content' => 'Muokkaa käsin siveltimellä',
+        'remove_masking' => 'Poista maskaus',
+        'add_masking' => 'Lisää maskaus',
+        'circle_brush' => 'Pyöreä sivellin',
+        'square_brush' => 'Neliösivellin',
+        'clear_all' => 'Tyhjennä kaikki',
+        'ai_strength' => 'Tekoälyn voimakkuus',
+        'standard_paints' => 'Vakiomaalit',
+        'custom_paints' => 'Omat maalit',
+        'custom_color_image' => 'Oma värikuva',
+        'color_list_text' => 'Valitse maalin väri luettelosta:',
+        'color_picker_text' => 'Avaa värivalitsin napsauttamalla:',
+        'color_picker_placeholder' => 'Ei valittua väriä',
+        'upload_paint_sample' => 'Lisää maalinäyte (.jpeg, .png)',
+        'select_elements_to_remove' => 'Valitse poistettavat elementit',
+        'preset_colors' => 'Valmiit värit',
+        'custom_colors' => 'Omat värit',
+        'what_change_text' => 'Mitä haluat muuttaa?',
+        'color' => 'Väri',
+        'material' => 'Materiaali',
+        'color_Selection_text' => 'Valitse väri luettelosta:',
+        'texture_Selection_text' => 'Valitse tekstuuri luettelosta:',
+        'fabrics' => 'Kankaat',
+        'glass' => 'Lasi',
+        'wood' => 'Puu',
+        'stone' => 'Kivi',
+        'metal' => 'Metalli',
+        'ceramics_and_porcelain' => 'Keramiikka ja posliini',
+        'plastics_and_polymers' => 'Muovit ja polymeerit',
+        'paper_and_cardboard' => 'Paperi ja pahvi',
+        'natural_fibers' => 'Luonnonkuidut',
+        'composite_materials' => 'Komposiittimateriaalit',
+        'select_material_types' => 'Valitse materiaalityypit',
+        'select_exterior_materials' => 'Valitse ulkomateriaalit',
+        'facade' => 'Julkisivu',
+        'roofing' => 'Kattomateriaalit',
+        'decking_and_walkways' => 'Terassit ja kulkuväylät',
+        'outdoor_fixtures_and_accents' => 'Ulkovarusteet ja -koristeet',
+        'select_garden_materials' => 'Valitse puutarhamateriaalit',
+        'ground_cover_materials' => 'Maanpeitemateriaalit',
+        'planters_and_edging' => 'Istutusastiat ja reunukset',
+        'outdoor_furniture_and_decor' => 'Ulkokalusteet ja -sisustus',
+        'water_features_and_structures' => 'Vesiaiheet ja rakenteet',
+        'lighting' => 'Valaistus',
+        'white_chalk_paint' => 'Valkoinen liitumaali',
+        'custom_textures' => 'Omat tekstuurit',
+        'preset_textures' => 'Valmiit tekstuurit',
+        'placholder_Orange_peel_text' => 'Appelsiininkuoripintainen seinä',
+
+
+        'right_tip_redesign_first' => 'Valitse ”Omat asetukset”, jos haluat antaa tekoälylle tarkkoja ohjeita.',
+        'right_tip_redesign_second' => 'Kaunis uudistus -tilassa tekoäly luo nopeasti kauniita tuloksia, mutta sillä on vähemmän vapautta lisätä tai poistaa esineitä.',
+        'right_tip_redesign_third' => 'Muuta piirrokset fotorealistisiksi kuviksi Luonnoksesta kuvaksi -tilassa.',
+
+
+        'right_tip_virtual_staging_first' => 'Säädä luovuuden tasoa Tekoälyn vaikutus -liukusäätimellä. Pieni arvo tuottaa hienovaraisia muutoksia, suuri arvo rohkeita ja innovatiivisia suunnitelmia.',
+        'right_tip_virtual_staging_second' => 'Ohjaa tekoälyn uudistusta kirjoittamalla ”Lisäohjeet”-valikkoon tarkkoja ohjeita, kuten ”Lisää seinille modernia taidetta” tai ”Vaihda matto minimalistiseen”.',
+        'right_tip_virtual_staging_third' => 'Tee ensin kokonaismuutokset Uudistus-työkalulla ja viimeistele yksityiskohdat Tarkkuus+-työkalulla. Vaihda työkalua helposti gallerian ”Muokkaa”-painikkeella.',
+
+
+        'right_tip_sky_color_first' => 'Tekoäly tunnistaa ja valitsee kuvan taivaan automaattisesti, joten muokkaus sujuu nopeasti. Sinun ei tarvitse valita mitään itse!',
+        'right_tip_sky_color_second' => 'Muuta kuvan tunnelmaa valitsemalla sää, kuten aurinko, pilvet, myrsky, auringonlasku tai auringonnousu.',
+        'right_tip_sky_color_third' => 'Tekoäly ei muuta ikkunoista näkyvää taivasta sisällä otetuissa kuvissa.',
+
+
+        'right_tip_sketch_render_first' => 'Aloita lisäämällä selkeä luonnos tai piirros.',
+        'right_tip_sketch_render_second' => 'Valitse haluamasi tyyli ja asetukset.',
+        'right_tip_sketch_render_third' => 'Napsauta Luo ja katso, kuinka suunnitelmasi herää eloon!',
+
+        'right_tip_pricision_first' => 'Käytä automaattista valintaa ja viimeistele se sitten siveltimellä.',
+        'right_tip_pricision_second' => 'Säädä siveltimen kokoa, muotoa ja toimintaa valitsemalla ”Tarkenna manuaalisesti”.',
+        'right_tip_pricision_third' => 'Valitse vain alue, jota haluat muuttaa. Tekoäly ei koske muihin alueisiin.',
+
+        'right_tip_paint_visualizer_first' => 'Valitse maalattavat alueet automaattisesti tai manuaalisesti.',
+        'right_tip_paint_visualizer_second' => 'Valitse valmis väri, käytä värivalitsinta tai lisää kuva haluamastasi väristä.',
+        'right_tip_paint_visualizer_third' => 'Paras tulos syntyy, kun valinta on mahdollisimman tarkka',
+
+        'right_tip_furniture_removal_first' => 'Valitse kalusteet tai sisustusesineet, jotka haluat poistaa.',
+        'right_tip_furniture_removal_second' => 'Haluatko poistaa kaiken? Valitse kaikki paitsi rakenteet ja ikkunat.',
+        'right_tip_furniture_removal_third' => 'Jos haluat poistaa vain tietyn esineen, valitse ainoastaan se.',
+
+        'right_tip_fill_spaces_first' => 'Käytä automaattista valintaa ja viimeistele se sitten siveltimellä.',
+        'right_tip_fill_spaces_second' => 'Säädä siveltimen kokoa, muotoa ja toimintaa valitsemalla ”Tarkenna manuaalisesti”.',
+        'right_tip_fill_spaces_third' => 'Valitse vain alue, jota haluat muuttaa. Tekoäly ei koske muihin alueisiin.',
+
+        'right_tip_color_texture_first' => 'Valitse muutettava kohde manuaalisesti tai automaattisesti.',
+        'right_tip_color_texture_second' => 'Tällä tekoälymallilla voit muuttaa minkä tahansa sisä- tai ulkotilan kohteen väriä tai tekstuuria.',
+        'right_tip_color_texture_third' => 'Voit lisätä omia värejä tai tekstuureja valitsemalla ”Omat värit” tai ”Omat tekstuurit”.',
+
+        'or_click_here_to_upload' => 'Tai lisää kuva napsauttamalla tästä',
+
+        'heading_title_redesign' => 'Uudista tilasi hetkessä!',
+        'heading_redesign' => 'Uudistus on helppo ja nopea tapa antaa tilalle raikas uusi ilme ilman vaivaa. Valitse jokin kolmesta vaihtoehdosta – Luova uudistus, Kaunis uudistus tai Luonnoksesta kuvaksi – ja herätä kotisi sisätilat, julkisivu, puutarha tai patio uuteen eloon.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Vaihda sää hetkessä tekoälyllä!',
+        'heading_sky_color' => 'Viimeistele ulkokuvasi Taivaan värit -työkalulla. Se sopii erinomaisesti valokuvaajille, kiinteistönvälittäjille ja suunnittelijoille: säädä kuvan taivasta ja säätä vaivattomasti ja luo juuri oikea tunnelma. Valitse yksi 10 säätilasta ja anna tekoälyn hoitaa loput.',
+
+
+        'heading_title_sketch_to_render' => 'Muuta luonnokset hetkessä fotorealistisiksi suunnitelmiksi tekoälyllä',
+        'heading_sketch_to_render' => 'Muuta käsin piirretyt luonnokset upeiksi, fotorealistisiksi suunnitelmiksi tekoälyn tarkkuudella.',
+
+
+        'heading_title_precision' => 'Muuta tiloja äärimmäisen tarkasti!',
+        'heading_precision' => 'Muuta vain haluamiasi alueita ja säilytä kaikki muu ennallaan. Olipa kyseessä huone, julkisivu tai puutarhan osa, Tarkkuus+ muokkaa valitut kohdat tarkasti, nopeasti ja helposti.',
+
+
+        'heading_title_paint_visualizer' => 'Vaihda seinien väri hetkessä!',
+        'heading_paint_visualizer' => 'Anna sisä- ja ulkotiloille uusi ilme Maalivisualisointi-työkalulla. Vaihda minkä tahansa sisä- tai ulkoseinän maalin väri vaivattomasti valmiilla tai itse lisäämilläsi väreillä.',
+
+
+        'heading_title_furniture_removal' => 'Tyhjennä tila yhdellä napsautuksella!',
+        'heading_furniture_removal' => 'Raivaa ja tyhjennä huoneet nopeasti, niin saat puhtaan pohjan ideoillesi. Voit myös poistaa tarkasti yksittäisiä esineitä: vanhan sohvan, väärässä paikassa olevan pöydän tai minkä tahansa muun turhan. Tekoäly poistaa ne huomaamattomasti ja säilyttää ikkunat ja rakenteet ennallaan.',
+
+
+        'heading_title_fill_spaces' => 'Täytä tyhjät tilat kalusteilla ja sisustuksella!',
+        'heading_fill_spaces' => 'Kalusta ja sisusta tyhjät huoneet Täytä tilat -toiminnolla. Huipputason tekoäly muuttaa tyhjät tilat kauniisti sisustetuiksi juuri sinun makusi mukaan. Olipa kyseessä olohuone, makuuhuone tai patio, Täytä tilat -toiminto lisää sopivat kalusteet ja koristeet sekunneissa.',
+
+
+        'heading_title_color_texture' => 'Värien ja tekstuurien muokkaus tekoälyllä',
+        'heading_color_texture' => 'Hienosäädä yksittäisten elementtien värejä ja tekstuureja niin, että kuva säilyy muuten ennallaan. Tekoälymallilla voit kokeilla värejä, tekstuureja ja materiaaleja kalusteisiin, seiniin ja koristeisiin sekä sisällä että ulkona. Yhdistä valmiit vaihtoehdot omiin ohjeisiisi, niin lopputulos on aidosti omannäköisesi.',
+];

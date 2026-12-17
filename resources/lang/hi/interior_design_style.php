@@ -9,7 +9,7 @@ return [
     'transitional' => 'संक्रमणात्मक',
     'scandinavian' => 'स्कैंडिनेवियाई',
     'mediterranean' => 'मेडिटेरेनियन',
-    'ikea' => 'आईkea',
+    'ikea' => 'आइकिया',
     'industrial' => 'औद्योगिक',
     'quiet_luxury' => 'शांत विलासिता',
     'kids_room' => 'बच्चों का कमरा',

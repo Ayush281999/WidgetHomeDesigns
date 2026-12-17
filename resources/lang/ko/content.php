@@ -183,7 +183,7 @@ return [
         'right_tip_fill_spaces_third' => '변경하려는 영역만 선택하세요. AI는 선택되지 않은 영역을 무시합니다.',
 
         'right_tip_color_texture_first' => '수동 또는 자동 선택을 사용하여 변경할 객체를 선택하세요.',
-        'right_tip_color_text ure_second' => '이 AI 모델을 사용하여 실내 또는 실외 객체의 색상이나 질감을 변경할 수 있습니다.',
+        'right_tip_color_texture_second' => '이 AI 모델을 사용하여 실내 또는 실외 객체의 색상이나 질감을 변경할 수 있습니다.',
         'right_tip_color_texture_third' => '"사용자 정의 색상" 또는 "사용자 정의 질감"을 클릭하여 사용자 정의 색상이나 질감을 추가할 수 있습니다.',
 
         'or_click_here_to_upload' => '또는 여기를 클릭하여 업로드하세요.',

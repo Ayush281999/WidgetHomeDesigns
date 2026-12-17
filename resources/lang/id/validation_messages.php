@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Ups! Anda belum mengunggah gambar tekstur atau memilih warna dari pemilih warna',
+    'masked_image' => 'Ups! Anda belum menambahkan masking pada gambar sebelum mengirim!',
+    'upload_textture_image' => 'Ups! Anda belum mengunggah gambar tekstur.',
+    'main_image_missing' => 'Gambar utama tidak ada, silakan unggah gambar utama',
+    'select_room_type' => 'Ups! Anda belum memilih jenis ruangan.',
+    'select_house_angle' => 'Ups! Anda belum memilih sudut rumah.',
+    'select_garden_type' => 'Ups! Anda belum memilih jenis taman.',
+    'select_design_style' => 'Ups! Anda belum memilih gaya desain.',
+    'select_mode_type' => 'Ups! Anda belum memilih jenis mode.',
+    'upload_custom_element' => 'Silakan unggah elemen kustom untuk melanjutkan.',
+    'select_sky_Color' => 'Ups! Anda belum memilih warna langit.',
+    'select_material_type' => 'Ups! Anda belum memilih jenis material.',
+    'select_one_custom_element' => 'Ups! Tambahkan minimal 1 elemen kustom untuk melanjutkan.',
+    'no_image_merge' => 'Tidak ada gambar untuk digabungkan.',
+    'select_more_image' => 'Ups! Pilih satu atau beberapa gambar untuk memakai fitur ini.',
+    'upload_image' => 'Ups! Anda belum mengunggah gambar apa pun.',
+    'allowed_extension' => 'Ups! Ekstensi yang diizinkan: jpeg, jpg, dan png.',
+    'min_size_text' => 'Ups! Ukuran minimum harus',
+    'update_prompts' => 'Ups! Anda belum menambahkan prompt.',
+    'no_furniture_found' => 'Furnitur tidak ditemukan. Silakan coba lagi.',
+    'find_similar_product' => 'Tekan tombol “Dapatkan produk” untuk menemukan produk serupa.',
+    'select_image_type' => 'Ups! Anda belum memilih jenis gambar.',
+
+];

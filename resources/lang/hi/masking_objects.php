@@ -56,7 +56,7 @@ return [
     'path' => 'पथ',
     'stairs' => 'सीढ़ियाँ',
     'runway' => 'रनवे',
-    'case_display_case_showcase_vitrine' => 'वitrine, प्रदर्शन मामला',
+    'case_display_case_showcase_vitrine' => 'डिस्प्ले केस, शोकेस',
     'pool_table_billiard_table_snooker_table' => 'पूल टेबल, बिलियर्ड टेबल, स्नूकर टेबल',
     'pillow' => 'तकिया',
     'screen_door_screen' => 'स्क्रीन दरवाज़ा, स्क्रीन',

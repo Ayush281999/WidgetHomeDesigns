@@ -196,7 +196,7 @@ return [
         'right_tip_fill_spaces_third' => 'Only select the area that you want to change. Our AI will disregard non-selected areas.',
 
         'right_tip_color_texture_first' => 'Use the manual or automatic selection to select the object that you want to change.',
-        'right_tip_color_texture_second ' => 'You can use this AI model to change the color or texture or any interior or exterior object.',
+        'right_tip_color_texture_second' => 'You can use this AI model to change the color or texture or any interior or exterior object.',
         'right_tip_color_texture_third' => 'You can add custom colors or textures by clicking on "Custom Colors" or "Custom Textures".',
 
         'or_click_here_to_upload' => 'Or click here to upload',

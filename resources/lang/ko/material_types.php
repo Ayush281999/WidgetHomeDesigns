@@ -1,6 +1,12 @@
 <?php
 
 return [
+    'select_material_types' => '재질 유형 선택',
+    'velvet' => '벨벳',
+    'leather' => '가죽',
+    'suede' => '스웨이드',
+    'tweed' => '트위드',
+    'chenille' => '셰닐',
     'jacquard' => '자카드',
     'satin' => '새틴',
     'polyester' => '폴리에스터',

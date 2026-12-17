@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Hoppá! Nem töltött fel textúraképet, és színt sem választott a színválasztóval',
+    'masked_image' => 'Hoppá! Küldés előtt nem maszkolta a képet!',
+    'upload_textture_image' => 'Hoppá! Nem töltötte fel a textúraképet.',
+    'main_image_missing' => 'Hiányzik a fő kép. Kérjük, töltse fel',
+    'select_room_type' => 'Hoppá! Nem választott szobatípust.',
+    'select_house_angle' => 'Hoppá! Nem választotta ki a ház nézetét.',
+    'select_garden_type' => 'Hoppá! Nem választott kerttípust.',
+    'select_design_style' => 'Hoppá! Nem választott stílust.',
+    'select_mode_type' => 'Hoppá! Nem választott módot.',
+    'upload_custom_element' => 'A folytatáshoz töltsön fel egyéni elemeket.',
+    'select_sky_Color' => 'Hoppá! Nem választotta ki az égbolt színét.',
+    'select_material_type' => 'Hoppá! Nem választott anyagtípust.',
+    'select_one_custom_element' => 'Hoppá! A folytatáshoz adjon hozzá legalább 1 egyéni elemet.',
+    'no_image_merge' => 'Nincsenek egyesíthető képek.',
+    'select_more_image' => 'Hoppá! A funkció használatához válasszon ki egy vagy több képet.',
+    'upload_image' => 'Hoppá! Nem töltött fel képet.',
+    'allowed_extension' => 'Hoppá! Az engedélyezett kiterjesztések: jpeg, jpg és png.',
+    'min_size_text' => 'Hoppá! A minimális méret:',
+    'update_prompts' => 'Hoppá! Nem adott meg utasítást.',
+    'no_furniture_found' => 'Nem található bútor. Próbálja újra.',
+    'find_similar_product' => 'Hasonló termékek kereséséhez nyomja meg a „Termékek lekérése” gombot.',
+    'select_image_type' => 'Hoppá! Nem választott képtípust.',
+
+];

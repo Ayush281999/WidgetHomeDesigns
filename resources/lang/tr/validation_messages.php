@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Hay aksi! Doku görseli yüklemediniz veya renk seçiciden renk seçmediniz',
+    'masked_image' => 'Hay aksi! Göndermeden önce görseli maskelemediniz!',
+    'upload_textture_image' => 'Hay aksi! Doku görselinizi yüklemediniz.',
+    'main_image_missing' => 'Ana görsel eksik. Lütfen ana görseli yükleyin',
+    'select_room_type' => 'Hay aksi! Oda tipini seçmediniz.',
+    'select_house_angle' => 'Hay aksi! Ev açısını seçmediniz.',
+    'select_garden_type' => 'Hay aksi! Bahçe tipini seçmediniz.',
+    'select_design_style' => 'Hay aksi! Tasarım stilini seçmediniz.',
+    'select_mode_type' => 'Hay aksi! Mod tipini seçmediniz.',
+    'upload_custom_element' => 'Devam etmek için lütfen özel öğeler yükleyin.',
+    'select_sky_Color' => 'Hay aksi! Gökyüzü rengini seçmediniz.',
+    'select_material_type' => 'Hay aksi! Malzeme tipini seçmediniz.',
+    'select_one_custom_element' => 'Hay aksi! Devam etmek için en az 1 özel öğe ekleyin.',
+    'no_image_merge' => 'Birleştirilecek görsel yok.',
+    'select_more_image' => 'Hay aksi! Bu işlevi kullanmak için bir veya daha fazla görsel seçin.',
+    'upload_image' => 'Hay aksi! Görsel yüklemediniz.',
+    'allowed_extension' => 'Hay aksi! İzin verilen uzantılar: jpeg, jpg ve png.',
+    'min_size_text' => 'Hay aksi! Minimum boyut:',
+    'update_prompts' => 'Hay aksi! İstem eklemediniz.',
+    'no_furniture_found' => 'Mobilya bulunamadı. Lütfen tekrar deneyin.',
+    'find_similar_product' => 'Benzer ürünleri bulmak için “Ürünleri getir” düğmesine basın.',
+    'select_image_type' => 'Hay aksi! Görsel tipini seçmediniz.',
+
+];

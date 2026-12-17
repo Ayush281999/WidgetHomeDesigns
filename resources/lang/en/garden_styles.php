@@ -2,6 +2,7 @@
 return [
    'all_design_styles' => 'All Design Styles',
    'no_style' => 'No Style - Image Improvement Only',
+   'modern' => 'Modern',
    'city' => 'City',
    'contemporary' => 'Contemporary',
    'luxury' => 'Luxury',

@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Desain ulang',
+        'precision' => 'Presisi+',
+        'fill_spaces' => 'Isi ruang',
+        'decor_staging' => 'Penataan dekorasi',
+        'colors_and_textures' => 'Warna & tekstur',
+        'paint_visualizer' => 'Visualisasi cat',
+        'furniture_removal' => 'Hapus furnitur',
+        'virtual_staging' => 'Penataan virtual',
+        'sky_colors' => 'Warna langit',
+        'sketch_to_render' => 'Sketsa ke render',
+
+        'upload_image' => 'Unggah gambar',
+
+        'select_what_to_edit' => 'Pilih yang akan diedit',
+
+        'customise_and_generate' => 'Sesuaikan dan buat',
+
+        'upload_your_image' => 'Unggah gambar Anda',
+
+        'drag_and_drop_your_image_here' => 'Seret dan lepas gambar Anda di sini',
+
+        'select_what_you_want_to_generate' => 'Pilih yang ingin dibuat',
+        'select_design_style' => 'Pilih gaya desain',
+        'select_mode_type' => 'Pilih jenis mode',
+
+        'interior' => 'Interior',
+        'exterior' => 'Eksterior',
+        'garden' => 'Taman',
+        'living_room' => 'Ruang tamu',
+        'bedroom' => 'Kamar tidur',
+        'bathroom' => 'Kamar mandi',
+        'kitchen' => 'Dapur',
+        'modern' => 'Modern',
+        'city' => 'Kota',
+        'luxury' => 'Mewah',
+        'mediterranean' => 'Mediterania',
+        'international' => 'Internasional',
+        'moody_colors' => 'Warna temaram',
+        'perfect_redesign' => 'Desain ulang sempurna',
+        'beautiful_redesign' => 'Desain ulang indah',
+        'creative_redesign' => 'Desain ulang kreatif',
+        'eclectic' => 'Eklektik',
+        'contemporary' => 'Kontemporer',
+        'transitional' => 'Transisional',
+        'scandinavian' => 'Skandinavia',
+        'backyard' => 'Halaman belakang',
+        'patio' => 'Patio',
+        'terrace' => 'Teras',
+        'front_yard' => 'Halaman depan',
+
+        'design_style_text' => 'Gaya desain',
+        'room_type_text' => 'Jenis ruangan',
+        'mode_type_text' => 'Jenis mode',
+        'download_text' => 'Unduh',
+        'house_angle_text' => 'Sudut rumah',
+        'garden_type_text' => 'Jenis taman',
+        'no_designs_text' => 'Tidak ada desain di bagian ini.',
+        'show_text' => 'Tampilkan',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Pertahankan elemen struktur',
+        'ai_intervention' => 'Intervensi AI',
+        'intervention_very_low' => 'Sangat rendah',
+        'intervention_low' => 'Rendah',
+        'intervention_medium' => 'Sedang',
+        'intervention_extreme' => 'Ekstrem',
+        'generate_new_designs' => 'Buat desain baru',
+        'preset_prompt_text' => 'Ketik instruksi khusus di bawah ini dan AI kami akan mempertimbangkannya saat membuat desain Anda:',
+        'custom_inst_placeholder' => 'mis. Ruang tamu rapi dengan tekstur hitam dan kuning serta meja kopi dari kayu keras.',
+        'custom_inst_placeholder_pricion' => 'mis. Desain ruang makan Skandinavia, indah, warna putih',
+        'our_preset_settings' => 'Pengaturan preset kami',
+        'your_custom_settings' => 'Pengaturan kustom Anda',
+        'select_house_angle' => 'Pilih sudut rumah',
+        'side_of_house' => 'Samping rumah',
+        'front_of_house' => 'Depan rumah',
+        'back_of_house' => 'Belakang rumah',
+        'select_room_type' => 'Pilih jenis ruangan',
+        'latest_designs' => 'Desain terbaru',
+        'latest_designs_info' => 'Lihat desain terbaru Anda di bawah dan simpan ke proyek atau favorit.',
+        'select_garden_type' => 'Pilih jenis taman',
+        'view_all' => 'Lihat semua',
+        'change_weather' => 'Ubah cuaca',
+        'change_sky_colors' => 'Ubah warna langit menjadi:',
+        'sunshine' => 'Sinar matahari',
+        'rainy' => 'Hujan',
+        'cloudy' => 'Berawan',
+        'clear_sky' => 'Langit cerah',
+        'windy' => 'Berangin',
+        'dawn' => 'Fajar',
+        'dusk' => 'Senja',
+        'twilight' => 'Temaram senja',
+        'sunny' => 'Cerah',
+        'night' => 'Malam',
+
+        'select_automatically' => 'Pilih otomatis',
+        'select_manually' => 'Pilih manual',
+        'select_manually_text' => 'Pilih objek secara otomatis',
+        'select_manually_content' => 'Pilih objek secara otomatis atau manual, atau gabungkan kedua cara.',
+        'continue_text' => 'Lanjutkan',
+        'brush_edit_manually_content' => 'Edit manual dengan kuas',
+        'remove_masking' => 'Hapus masking',
+        'add_masking' => 'Tambah masking',
+        'circle_brush' => 'Kuas bulat',
+        'square_brush' => 'Kuas persegi',
+        'clear_all' => 'Hapus semua',
+        'ai_strength' => 'Kekuatan AI',
+        'standard_paints' => 'Cat standar',
+        'custom_paints' => 'Cat kustom',
+        'custom_color_image' => 'Gambar warna kustom',
+        'color_list_text' => 'Pilih warna cat dari daftar:',
+        'color_picker_text' => 'Klik untuk membuka pemilih warna:',
+        'color_picker_placeholder' => 'Belum ada warna dipilih',
+        'upload_paint_sample' => 'Unggah sampel cat (.jpeg, .png)',
+        'select_elements_to_remove' => 'Pilih elemen yang akan dihapus',
+        'preset_colors' => 'Warna preset',
+        'custom_colors' => 'Warna kustom',
+        'what_change_text' => 'Apa yang ingin Anda ubah?',
+        'color' => 'Warna',
+        'material' => 'Material',
+        'color_Selection_text' => 'Pilih warna dari daftar:',
+        'texture_Selection_text' => 'Pilih tekstur dari daftar:',
+        'fabrics' => 'Kain',
+        'glass' => 'Kaca',
+        'wood' => 'Kayu',
+        'stone' => 'Batu',
+        'metal' => 'Logam',
+        'ceramics_and_porcelain' => 'Keramik dan porselen',
+        'plastics_and_polymers' => 'Plastik dan polimer',
+        'paper_and_cardboard' => 'Kertas dan karton',
+        'natural_fibers' => 'Serat alami',
+        'composite_materials' => 'Material komposit',
+        'select_material_types' => 'Pilih jenis material',
+        'select_exterior_materials' => 'Pilih material eksterior',
+        'facade' => 'Fasad',
+        'roofing' => 'Atap',
+        'decking_and_walkways' => 'Dek dan jalan setapak',
+        'outdoor_fixtures_and_accents' => 'Perlengkapan dan aksen luar ruang',
+        'select_garden_materials' => 'Pilih material taman',
+        'ground_cover_materials' => 'Material penutup tanah',
+        'planters_and_edging' => 'Pot tanaman dan pembatas',
+        'outdoor_furniture_and_decor' => 'Furnitur dan dekorasi luar ruang',
+        'water_features_and_structures' => 'Fitur air dan struktur',
+        'lighting' => 'Pencahayaan',
+        'white_chalk_paint' => 'Cat kapur putih',
+        'custom_textures' => 'Tekstur kustom',
+        'preset_textures' => 'Tekstur preset',
+        'placholder_Orange_peel_text' => 'Dinding bertekstur kulit jeruk',
+
+
+        'right_tip_redesign_first' => 'Klik “Pengaturan kustom Anda” untuk memberi instruksi spesifik kepada AI kami.',
+        'right_tip_redesign_second' => 'Dalam Desain ulang indah, AI kami memberi hasil yang cepat dan indah, tetapi lebih terbatas dalam menambah atau menghapus objek.',
+        'right_tip_redesign_third' => 'Gunakan mode Sketsa ke render untuk mengubah gambar mentah menjadi render fotorealistis.',
+
+
+        'right_tip_virtual_staging_first' => 'Gunakan penggeser Intervensi AI untuk mengatur tingkat kreativitas. Geser ke rendah untuk perubahan halus; geser ke tinggi untuk desain yang berani dan inovatif.',
+        'right_tip_virtual_staging_second' => 'Tambahkan instruksi spesifik di menu “Instruksi tambahan” untuk mengarahkan desain ulang AI, misalnya “Tambahkan seni modern di dinding” atau “Ganti karpet dengan desain minimalis”.',
+        'right_tip_virtual_staging_third' => 'Mulailah dengan Desain ulang untuk perubahan keseluruhan, lalu gunakan Presisi+ untuk menyempurnakan detail. Beralih alat dengan mudah lewat tombol “Edit” di galeri.',
+
+
+        'right_tip_sky_color_first' => 'AI akan otomatis mengenali dan memilih area langit di gambar Anda, sehingga pengeditan lancar dan efisien. Tidak perlu memilih secara manual!',
+        'right_tip_sky_color_second' => 'Pilih berbagai kondisi cuaca seperti cerah, berawan, badai, matahari terbenam, atau matahari terbit untuk mengubah suasana gambar Anda.',
+        'right_tip_sky_color_third' => 'AI kami tidak mengubah langit yang terlihat lewat jendela pada foto dari dalam ruangan.',
+
+
+        'right_tip_sketch_render_first' => 'Mulailah dengan mengunggah sketsa atau gambar yang jelas.',
+        'right_tip_sketch_render_second' => 'Pilih gaya dan pengaturan yang Anda inginkan.',
+        'right_tip_sketch_render_third' => 'Klik Buat dan lihat desain Anda menjadi nyata!',
+
+        'right_tip_pricision_first' => 'Gunakan pemilihan otomatis, lalu sempurnakan pilihan Anda dengan kuas manual.',
+        'right_tip_pricision_second' => 'Klik “Sempurnakan manual” untuk mengatur ukuran, bentuk, dan perilaku kuas.',
+        'right_tip_pricision_third' => 'Pilih hanya area yang ingin diubah. AI kami akan mengabaikan area yang tidak dipilih.',
+
+        'right_tip_paint_visualizer_first' => 'Gunakan Pilih otomatis atau Pilih manual untuk memilih area yang ingin dicat ulang.',
+        'right_tip_paint_visualizer_second' => 'Pilih warna dari preset kami, gunakan pemilih warna, atau unggah gambar dengan contoh warna Anda.',
+        'right_tip_paint_visualizer_third' => 'Pastikan pilihan seakurat mungkin untuk hasil terbaik',
+
+        'right_tip_furniture_removal_first' => 'Pilih furnitur atau dekorasi yang ingin dihapus.',
+        'right_tip_furniture_removal_second' => 'Ingin menghapus semuanya? Pilih semua kecuali elemen struktur dan jendela.',
+        'right_tip_furniture_removal_third' => 'Jika hanya ingin merapikan barang tertentu, pilih barang yang ingin dihapus saja.',
+
+        'right_tip_fill_spaces_first' => 'Gunakan pemilihan otomatis, lalu sempurnakan pilihan Anda dengan kuas manual.',
+        'right_tip_fill_spaces_second' => 'Klik “Sempurnakan manual” untuk mengatur ukuran, bentuk, dan perilaku kuas.',
+        'right_tip_fill_spaces_third' => 'Pilih hanya area yang ingin diubah. AI kami akan mengabaikan area yang tidak dipilih.',
+
+        'right_tip_color_texture_first' => 'Gunakan pemilihan manual atau otomatis untuk memilih objek yang ingin diubah.',
+        'right_tip_color_texture_second' => 'Anda dapat memakai model AI ini untuk mengubah warna atau tekstur objek interior maupun eksterior apa pun.',
+        'right_tip_color_texture_third' => 'Anda dapat menambahkan warna atau tekstur sendiri dengan mengeklik “Warna kustom” atau “Tekstur kustom”.',
+
+        'or_click_here_to_upload' => 'Atau klik di sini untuk mengunggah',
+
+        'heading_title_redesign' => 'Desain ulang ruang Anda seketika!',
+        'heading_redesign' => 'Ideal untuk perubahan cepat, mode Desain ulang adalah solusi ringkas dan mudah untuk tampilan baru tanpa repot. Pilih dari tiga subjenis dinamis, yaitu Desain ulang kreatif, Desain ulang indah, dan Sketsa ke render, untuk menyegarkan interior, eksterior, taman, atau patio rumah Anda.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Ubah cuaca seketika dengan AI!',
+        'heading_sky_color' => 'Tingkatkan visual eksterior Anda dengan alat pengubah warna langit. Cocok untuk fotografer, agen properti, dan desainer, fitur ini memudahkan Anda mengatur langit dan cuaca pada gambar untuk menciptakan suasana yang pas. Pilih satu dari 10 mode cuaca yang tersedia dan biarkan AI kami mengerjakan sisanya.',
+
+
+        'heading_title_sketch_to_render' => 'Ubah sketsa menjadi desain fotorealistis seketika dengan AI',
+        'heading_sketch_to_render' => 'Ubah sketsa tangan menjadi desain fotorealistis yang memukau dengan presisi AI.',
+
+
+        'heading_title_precision' => 'Ubah ruang dengan akurasi tinggi!',
+        'heading_precision' => 'Ubah area tertentu di ruang Anda tanpa mengusik bagian lainnya. Baik interior ruangan, fasad, maupun sudut taman, Presisi+ memungkinkan Anda mengubah bagian terpilih secara tepat, cepat, dan mudah.',
+
+
+        'heading_title_paint_visualizer' => 'Ubah warna dinding seketika!',
+        'heading_paint_visualizer' => 'Ubah tampilan interior dan eksterior Anda dengan alat Visualisasi cat. Fitur ini memudahkan Anda mengganti warna cat dinding mana pun (interior atau eksterior), dengan pilihan preset kami atau warna yang Anda unggah.',
+
+
+        'heading_title_furniture_removal' => 'Kosongkan ruang Anda dengan sekali klik!',
+        'heading_furniture_removal' => 'Mode ini membantu Anda merapikan dan mengosongkan ruangan dengan cepat, memberi kanvas bersih untuk ide desain Anda. Selain mengosongkan ruangan, alat ini dapat menghapus objek tertentu secara presisi. Baik sofa tua, meja yang salah tempat, maupun barang lain yang tidak diinginkan, AI kami menghapusnya dengan mulus tanpa mengubah elemen penting seperti jendela dan struktur.',
+
+
+        'heading_title_fill_spaces' => 'Isi ruang kosong dengan furnitur dan dekorasi!',
+        'heading_fill_spaces' => 'Lengkapi dan hias ruangan kosong Anda dengan mode Isi ruang. Dengan AI tercanggih, alat ini mengubah area kosong menjadi ruang yang tertata indah sesuai selera Anda. Baik untuk ruang tamu, kamar tidur, maupun patio kosong, Isi ruang menambahkan furnitur dan dekorasi yang pas dalam hitungan detik.',
+
+
+        'heading_title_color_texture' => 'Kustomisasi warna & tekstur dengan AI',
+        'heading_color_texture' => 'Atur perubahan warna dan tekstur pada elemen desain tertentu tanpa merusak keseluruhan gambar. Model AI ini memungkinkan Anda bereksperimen dengan warna, tekstur, dan material pada furnitur, dinding, dan dekorasi, di ruang interior maupun eksterior. Gabungkan beragam preset kami dengan instruksi khusus Anda untuk hasil yang benar-benar personal.',
+];

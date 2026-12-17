@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Redizajn',
+        'precision' => 'Preciznost+',
+        'fill_spaces' => 'Popuni prostor',
+        'decor_staging' => 'Dekoriranje',
+        'colors_and_textures' => 'Boje i teksture',
+        'paint_visualizer' => 'Vizualizator boja',
+        'furniture_removal' => 'Uklanjanje namještaja',
+        'virtual_staging' => 'Virtualno opremanje',
+        'sky_colors' => 'Boje neba',
+        'sketch_to_render' => 'Skica u render',
+
+        'upload_image' => 'Prenesi sliku',
+
+        'select_what_to_edit' => 'Odaberite što želite urediti',
+
+        'customise_and_generate' => 'Prilagodi i generiraj',
+
+        'upload_your_image' => 'Prenesite svoju sliku',
+
+        'drag_and_drop_your_image_here' => 'Povucite i ispustite sliku ovdje',
+
+        'select_what_you_want_to_generate' => 'Odaberite što želite generirati',
+        'select_design_style' => 'Odaberite stil dizajna',
+        'select_mode_type' => 'Odaberite način rada',
+
+        'interior' => 'Interijer',
+        'exterior' => 'Eksterijer',
+        'garden' => 'Vrt',
+        'living_room' => 'Dnevni boravak',
+        'bedroom' => 'Spavaća soba',
+        'bathroom' => 'Kupaonica',
+        'kitchen' => 'Kuhinja',
+        'modern' => 'Moderni',
+        'city' => 'Gradski',
+        'luxury' => 'Luksuz',
+        'mediterranean' => 'Mediteranski',
+        'international' => 'Internacionalni',
+        'moody_colors' => 'Dramatične boje',
+        'perfect_redesign' => 'Savršeni redizajn',
+        'beautiful_redesign' => 'Lijepi redizajn',
+        'creative_redesign' => 'Kreativni redizajn',
+        'eclectic' => 'Eklektični',
+        'contemporary' => 'Suvremeni',
+        'transitional' => 'Prijelazni',
+        'scandinavian' => 'Skandinavski',
+        'backyard' => 'Stražnje dvorište',
+        'patio' => 'Popločeno dvorište',
+        'terrace' => 'Terasa',
+        'front_yard' => 'Prednje dvorište',
+
+        'design_style_text' => 'Stil dizajna',
+        'room_type_text' => 'Vrsta sobe',
+        'mode_type_text' => 'Način rada',
+        'download_text' => 'Preuzmi',
+        'house_angle_text' => 'Pogled na kuću',
+        'garden_type_text' => 'Vrsta vrta',
+        'no_designs_text' => 'Nema dizajna za ovaj odjeljak.',
+        'show_text' => 'Prikaži',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Zadrži strukturne elemente',
+        'ai_intervention' => 'AI intervencija',
+        'intervention_very_low' => 'Vrlo niska',
+        'intervention_low' => 'Niska',
+        'intervention_medium' => 'Srednja',
+        'intervention_extreme' => 'Ekstremna',
+        'generate_new_designs' => 'Generiraj nove dizajne',
+        'preset_prompt_text' => 'Upišite svoje upute u nastavku, a naš AI uzet će ih u obzir pri izradi dizajna:',
+        'custom_inst_placeholder' => 'npr. Uredan dnevni boravak s crnim i žutim teksturama i stolićem od tvrdog drva.',
+        'custom_inst_placeholder_pricion' => 'npr. Skandinavska blagovaonica, lijepa, bijele boje',
+        'our_preset_settings' => 'Naše zadane postavke',
+        'your_custom_settings' => 'Vaše prilagođene postavke',
+        'select_house_angle' => 'Odaberite pogled na kuću',
+        'side_of_house' => 'Bočna strana kuće',
+        'front_of_house' => 'Prednja strana kuće',
+        'back_of_house' => 'Stražnja strana kuće',
+        'select_room_type' => 'Odaberite vrstu sobe',
+        'latest_designs' => 'Najnoviji dizajni',
+        'latest_designs_info' => 'Pogledajte svoje najnovije dizajne i spremite ih u projekte ili favorite.',
+        'select_garden_type' => 'Odaberite vrstu vrta',
+        'view_all' => 'Prikaži sve',
+        'change_weather' => 'Promijeni vrijeme',
+        'change_sky_colors' => 'Promijeni boje neba u:',
+        'sunshine' => 'Sunčeva svjetlost',
+        'rainy' => 'Kišovito',
+        'cloudy' => 'Oblačno',
+        'clear_sky' => 'Vedro nebo',
+        'windy' => 'Vjetrovito',
+        'dawn' => 'Zora',
+        'dusk' => 'Sumrak',
+        'twilight' => 'Suton',
+        'sunny' => 'Sunčano',
+        'night' => 'Noć',
+
+        'select_automatically' => 'Automatski odabir',
+        'select_manually' => 'Ručni odabir',
+        'select_manually_text' => 'Automatski odaberi objekte',
+        'select_manually_content' => 'Objekte odaberite automatski ili ručno, a možete i kombinirati oba načina.',
+        'continue_text' => 'Nastavi',
+        'brush_edit_manually_content' => 'Uredi ručno kistom',
+        'remove_masking' => 'Ukloni masku',
+        'add_masking' => 'Dodaj masku',
+        'circle_brush' => 'Okrugli kist',
+        'square_brush' => 'Kvadratni kist',
+        'clear_all' => 'Očisti sve',
+        'ai_strength' => 'Snaga AI-ja',
+        'standard_paints' => 'Standardne zidne boje',
+        'custom_paints' => 'Prilagođene zidne boje',
+        'custom_color_image' => 'Slika vlastite boje',
+        'color_list_text' => 'Odaberite boju s popisa:',
+        'color_picker_text' => 'Kliknite za otvaranje birača boja:',
+        'color_picker_placeholder' => 'Boja nije odabrana',
+        'upload_paint_sample' => 'Prenesite uzorak boje (.jpeg, .png)',
+        'select_elements_to_remove' => 'Odaberite elemente za uklanjanje',
+        'preset_colors' => 'Zadane boje',
+        'custom_colors' => 'Prilagođene boje',
+        'what_change_text' => 'Što želite promijeniti?',
+        'color' => 'Boja',
+        'material' => 'Materijal',
+        'color_Selection_text' => 'Odaberite boju s popisa:',
+        'texture_Selection_text' => 'Odaberite teksturu s popisa:',
+        'fabrics' => 'Tkanine',
+        'glass' => 'Staklo',
+        'wood' => 'Drvo',
+        'stone' => 'Kamen',
+        'metal' => 'Metal',
+        'ceramics_and_porcelain' => 'Keramika i porculan',
+        'plastics_and_polymers' => 'Plastika i polimeri',
+        'paper_and_cardboard' => 'Papir i karton',
+        'natural_fibers' => 'Prirodna vlakna',
+        'composite_materials' => 'Kompozitni materijali',
+        'select_material_types' => 'Odaberite vrste materijala',
+        'select_exterior_materials' => 'Odaberite vanjske materijale',
+        'facade' => 'Fasada',
+        'roofing' => 'Krovni pokrov',
+        'decking_and_walkways' => 'Podovi i staze',
+        'outdoor_fixtures_and_accents' => 'Vanjska oprema i detalji',
+        'select_garden_materials' => 'Odaberite vrtne materijale',
+        'ground_cover_materials' => 'Materijali za prekrivanje tla',
+        'planters_and_edging' => 'Žardinjere i rubnjaci',
+        'outdoor_furniture_and_decor' => 'Vrtni namještaj i dekor',
+        'water_features_and_structures' => 'Vodeni elementi i strukture',
+        'lighting' => 'Rasvjeta',
+        'white_chalk_paint' => 'Bijela kredna boja',
+        'custom_textures' => 'Prilagođene teksture',
+        'preset_textures' => 'Zadane teksture',
+        'placholder_Orange_peel_text' => 'Zid s teksturom narančine kore',
+
+
+        'right_tip_redesign_first' => 'Kliknite na „Vaše prilagođene postavke” kako biste našem AI-ju dali posebne upute.',
+        'right_tip_redesign_second' => 'U načinu Lijepi redizajn naš AI brzo stvara lijepe rezultate, ali ima manje slobode u dodavanju ili uklanjanju objekata.',
+        'right_tip_redesign_third' => 'Načinom Skica u render pretvorite sirove crteže u fotorealistične rendere.',
+
+
+        'right_tip_virtual_staging_first' => 'Klizačem AI intervencija određujete razinu kreativnosti. Za suptilne promjene postavite ga niže, a za smjele i inovativne dizajne pomaknite ga više.',
+        'right_tip_virtual_staging_second' => 'U izborniku „Dodatne upute” navedite posebne upute za redizajn, npr. „Dodaj modernu umjetnost na zidove” ili „Zamijeni tepih minimalističkim dizajnom”.',
+        'right_tip_virtual_staging_third' => 'Alatom Redizajn napravite opće promjene, a zatim alatom Preciznost+ dotjerajte detalje. Između alata lako prelazite gumbom „Uredi” u galeriji.',
+
+
+        'right_tip_sky_color_first' => 'AI automatski prepoznaje i odabire nebo na vašoj slici, pa je uređivanje brzo i jednostavno. Ručni odabir nije potreban!',
+        'right_tip_sky_color_second' => 'Odaberite vremenske uvjete, poput sunčanog, oblačnog ili olujnog vremena, zalaska ili izlaska sunca, i promijenite atmosferu slike.',
+        'right_tip_sky_color_third' => 'Naš AI ne mijenja nebo koje se vidi kroz prozore na fotografijama snimljenima iznutra.',
+
+
+        'right_tip_sketch_render_first' => 'Najprije prenesite jasnu skicu ili crtež.',
+        'right_tip_sketch_render_second' => 'Odaberite željeni stil i postavke.',
+        'right_tip_sketch_render_third' => 'Kliknite Generiraj i gledajte kako vaš dizajn oživljava!',
+
+        'right_tip_pricision_first' => 'Upotrijebite automatski odabir, a zatim ga dotjerajte ručnim kistom.',
+        'right_tip_pricision_second' => 'Kliknite „Dotjeraj ručno” za podešavanje veličine, oblika i ponašanja kista.',
+        'right_tip_pricision_third' => 'Odaberite samo područje koje želite promijeniti. Naš AI zanemarit će neodabrana područja.',
+
+        'right_tip_paint_visualizer_first' => 'Pomoću opcije Automatski odabir ili Ručni odabir označite područja koja želite prebojiti.',
+        'right_tip_paint_visualizer_second' => 'Odaberite jednu od zadanih boja, upotrijebite birač boja ili prenesite sliku s uzorkom boje.',
+        'right_tip_paint_visualizer_third' => 'Za najbolje rezultate odabir treba biti što precizniji.',
+
+        'right_tip_furniture_removal_first' => 'Odaberite komade namještaja ili dekora koje želite ukloniti.',
+        'right_tip_furniture_removal_second' => 'Želite ukloniti sve? Odaberite sve osim strukturnih elemenata i prozora.',
+        'right_tip_furniture_removal_third' => 'Ako želite ukloniti samo određene stvari, odaberite samo predmet koji želite izbrisati.',
+
+        'right_tip_fill_spaces_first' => 'Upotrijebite automatski odabir, a zatim ga dotjerajte ručnim kistom.',
+        'right_tip_fill_spaces_second' => 'Kliknite „Dotjeraj ručno” za podešavanje veličine, oblika i ponašanja kista.',
+        'right_tip_fill_spaces_third' => 'Odaberite samo područje koje želite promijeniti. Naš AI zanemarit će neodabrana područja.',
+
+        'right_tip_color_texture_first' => 'Ručnim ili automatskim odabirom označite objekt koji želite promijeniti.',
+        'right_tip_color_texture_second' => 'Ovim AI modelom možete promijeniti boju ili teksturu bilo kojeg objekta u interijeru ili eksterijeru.',
+        'right_tip_color_texture_third' => 'Vlastite boje ili teksture dodajte klikom na „Prilagođene boje” ili „Prilagođene teksture”.',
+
+        'or_click_here_to_upload' => 'Ili kliknite ovdje za prijenos',
+
+        'heading_title_redesign' => 'Redizajnirajte prostor u trenu!',
+        'heading_redesign' => 'Redizajn je idealan za brza preuređenja: jednostavno i bez muke dajte prostoru potpuno nov izgled. Odaberite jednu od tri podvrste – Kreativni redizajn, Lijepi redizajn ili Skica u render – i udahnite novi život interijeru, eksterijeru, vrtu ili terasi.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Promijenite vrijeme u trenu uz AI!',
+        'heading_sky_color' => 'Uljepšajte slike eksterijera alatom Boje neba. Savršen je za fotografe, agente za nekretnine i dizajnere: s lakoćom prilagodite nebo i vrijeme na slikama i stvorite savršen ugođaj. Odaberite jedan od 10 vremenskih uvjeta, a naš AI učinit će ostalo.',
+
+
+        'heading_title_sketch_to_render' => 'Pretvorite skice u fotorealistične dizajne u trenu uz AI',
+        'heading_sketch_to_render' => 'Pretvorite ručno crtane skice u zadivljujuće fotorealistične dizajne uz preciznost AI-ja.',
+
+
+        'heading_title_precision' => 'Preobrazite prostor s vrhunskom preciznošću!',
+        'heading_precision' => 'Promijenite samo određene dijelove prostora, a sve ostalo ostavite netaknuto. Bilo da je riječ o sobi, fasadi ili dijelu vrta, Preciznost+ omogućuje brzu, laku i preciznu izmjenu odabranih dijelova.',
+
+
+        'heading_title_paint_visualizer' => 'Promijenite boju zidova u trenu!',
+        'heading_paint_visualizer' => 'Preobrazite izgled i ugođaj interijera i eksterijera alatom Vizualizator boja. S lakoćom promijenite boju bilo kojeg zida, unutarnjeg ili vanjskog, pomoću naših zadanih boja ili onih koje sami prenesete.',
+
+
+        'heading_title_furniture_removal' => 'Ispraznite prostor jednim klikom!',
+        'heading_furniture_removal' => 'Ovim načinom brzo raščistite i ispraznite sobe te dobijete čistu podlogu za svoje ideje. Osim pražnjenja soba, alat precizno uklanja i pojedine predmete. Bilo da je riječ o starom kauču, stolu koji smeta ili nekom drugom neželjenom predmetu, naš AI uklonit će ga bez traga, a prozori i strukturni elementi ostat će netaknuti.',
+
+
+        'heading_title_fill_spaces' => 'Ispunite prazan prostor namještajem i dekorom!',
+        'heading_fill_spaces' => 'Namjestite i ukrasite prazne sobe načinom Popuni prostor. Uz najsuvremeniji AI pretvorite prazna područja u lijepo uređene prostore po svom ukusu. Bilo da uređujete prazan dnevni boravak, spavaću sobu ili terasu, Popuni prostor u nekoliko sekundi dodaje savršen namještaj i dekor.',
+
+
+        'heading_title_color_texture' => 'Prilagodba boja i tekstura uz AI',
+        'heading_color_texture' => 'Precizno mijenjajte boje i teksture pojedinih elemenata, a da ostatak slike ostane netaknut. Ovaj AI model omogućuje isprobavanje boja, tekstura i materijala na namještaju, zidovima i dekoru, u interijeru i eksterijeru. Spojite naše brojne zadane opcije s vlastitim uputama za zaista osobne rezultate.',
+];

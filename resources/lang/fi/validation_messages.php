@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Hups! Et lisännyt tekstuurikuvaa tai valinnut väriä värivalitsimesta',
+    'masked_image' => 'Hups! Et maskannut kuvaa ennen lähettämistä!',
+    'upload_textture_image' => 'Hups! Et lisännyt tekstuurikuvaa.',
+    'main_image_missing' => 'Pääkuva puuttuu. Lisää pääkuva',
+    'select_room_type' => 'Hups! Et valinnut huonetyyppiä.',
+    'select_house_angle' => 'Hups! Et valinnut talon kuvakulmaa.',
+    'select_garden_type' => 'Hups! Et valinnut puutarhatyyppiä.',
+    'select_design_style' => 'Hups! Et valinnut tyyliä.',
+    'select_mode_type' => 'Hups! Et valinnut muokkaustilaa.',
+    'upload_custom_element' => 'Jatka lisäämällä omia elementtejä.',
+    'select_sky_Color' => 'Hups! Et valinnut taivaan väriä.',
+    'select_material_type' => 'Hups! Et valinnut materiaalityyppiä.',
+    'select_one_custom_element' => 'Hups! Jatka lisäämällä vähintään 1 oma elementti.',
+    'no_image_merge' => 'Ei yhdistettäviä kuvia.',
+    'select_more_image' => 'Hups! Valitse vähintään yksi kuva käyttääksesi tätä toimintoa.',
+    'upload_image' => 'Hups! Et lisännyt kuvaa.',
+    'allowed_extension' => 'Hups! Sallitut tiedostopäätteet ovat jpeg, jpg ja png.',
+    'min_size_text' => 'Hups! Vähimmäiskoko on',
+    'update_prompts' => 'Hups! Et lisännyt kehotetta.',
+    'no_furniture_found' => 'Kalusteita ei löytynyt. Yritä uudelleen.',
+    'find_similar_product' => 'Etsi samankaltaisia tuotteita painamalla ”Hae tuotteet”.',
+    'select_image_type' => 'Hups! Et valinnut kuvatyyppiä.',
+
+];

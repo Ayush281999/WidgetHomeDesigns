@@ -2,6 +2,7 @@
 return [
    'all_design_styles' => 'Todos los Estilos de Diseño',
    'no_style' => 'Sin Estilo - Solo Mejora de Imagen',
+   'modern' => 'Moderno',
    'city' => 'Ciudad',
    'contemporary' => 'Contemporáneo',
    'luxury' => 'Lujo',

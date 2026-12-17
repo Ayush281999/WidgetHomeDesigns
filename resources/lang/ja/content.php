@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'リデザイン',
+        'precision' => 'プレシジョン+',
+        'fill_spaces' => '空間を埋める',
+        'decor_staging' => '装飾ステージング',
+        'colors_and_textures' => 'カラー＆テクスチャ',
+        'paint_visualizer' => '塗装シミュレーター',
+        'furniture_removal' => '家具の削除',
+        'virtual_staging' => 'バーチャルステージング',
+        'sky_colors' => '空の色',
+        'sketch_to_render' => 'スケッチからレンダリング',
+
+        'upload_image' => '画像をアップロード',
+
+        'select_what_to_edit' => '編集する対象を選択',
+
+        'customise_and_generate' => 'カスタマイズして生成',
+
+        'upload_your_image' => '画像をアップロード',
+
+        'drag_and_drop_your_image_here' => 'ここに画像をドラッグ＆ドロップ',
+
+        'select_what_you_want_to_generate' => '生成する内容を選択',
+        'select_design_style' => 'デザインスタイルを選択',
+        'select_mode_type' => 'モードを選択',
+
+        'interior' => 'インテリア',
+        'exterior' => 'エクステリア',
+        'garden' => 'ガーデン',
+        'living_room' => 'リビングルーム',
+        'bedroom' => '寝室',
+        'bathroom' => 'バスルーム',
+        'kitchen' => 'キッチン',
+        'modern' => 'モダン',
+        'city' => 'シティ',
+        'luxury' => 'ラグジュアリー',
+        'mediterranean' => '地中海風',
+        'international' => 'インターナショナル',
+        'moody_colors' => 'ムーディーカラー',
+        'perfect_redesign' => 'パーフェクトリデザイン',
+        'beautiful_redesign' => 'ビューティフルリデザイン',
+        'creative_redesign' => 'クリエイティブリデザイン',
+        'eclectic' => 'エクレクティック',
+        'contemporary' => 'コンテンポラリー',
+        'transitional' => 'トランジショナル',
+        'scandinavian' => '北欧風',
+        'backyard' => '裏庭',
+        'patio' => 'パティオ',
+        'terrace' => 'テラス',
+        'front_yard' => '前庭',
+
+        'design_style_text' => 'デザインスタイル',
+        'room_type_text' => '部屋の種類',
+        'mode_type_text' => 'モードの種類',
+        'download_text' => 'ダウンロード',
+        'house_angle_text' => '家のアングル',
+        'garden_type_text' => '庭の種類',
+        'no_designs_text' => 'このセクションにデザインはありません。',
+        'show_text' => '表示',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => '構造要素を維持',
+        'ai_intervention' => 'AI介入度',
+        'intervention_very_low' => '最低',
+        'intervention_low' => '低',
+        'intervention_medium' => '中',
+        'intervention_extreme' => '最高',
+        'generate_new_designs' => '新しいデザインを生成',
+        'preset_prompt_text' => '下にカスタム指示を入力すると、AIがデザイン生成時に反映します：',
+        'custom_inst_placeholder' => '例：黒と黄色のテクスチャと無垢材のコーヒーテーブルがある、すっきりしたリビングルーム。',
+        'custom_inst_placeholder_pricion' => '例：北欧風のダイニングルーム、美しい、白を基調',
+        'our_preset_settings' => 'プリセット設定',
+        'your_custom_settings' => 'カスタム設定',
+        'select_house_angle' => '家のアングルを選択',
+        'side_of_house' => '家の側面',
+        'front_of_house' => '家の正面',
+        'back_of_house' => '家の裏側',
+        'select_room_type' => '部屋の種類を選択',
+        'latest_designs' => '最新のデザイン',
+        'latest_designs_info' => '最新のデザインを確認し、プロジェクトやお気に入りに保存できます。',
+        'select_garden_type' => '庭の種類を選択',
+        'view_all' => 'すべて表示',
+        'change_weather' => '天気を変更',
+        'change_sky_colors' => '空の色の変更先：',
+        'sunshine' => '日差し',
+        'rainy' => '雨',
+        'cloudy' => '曇り',
+        'clear_sky' => '快晴',
+        'windy' => '強風',
+        'dawn' => '夜明け',
+        'dusk' => '夕暮れ',
+        'twilight' => 'トワイライト',
+        'sunny' => '晴れ',
+        'night' => '夜',
+
+        'select_automatically' => '自動選択',
+        'select_manually' => '手動選択',
+        'select_manually_text' => 'オブジェクトを自動選択',
+        'select_manually_content' => 'オブジェクトを自動または手動で選択できます。両方の併用も可能です。',
+        'continue_text' => '続ける',
+        'brush_edit_manually_content' => 'ブラシで手動編集',
+        'remove_masking' => 'マスクを解除',
+        'add_masking' => 'マスクを追加',
+        'circle_brush' => '円形ブラシ',
+        'square_brush' => '四角ブラシ',
+        'clear_all' => 'すべてクリア',
+        'ai_strength' => 'AI強度',
+        'standard_paints' => '標準の塗料',
+        'custom_paints' => 'カスタム塗料',
+        'custom_color_image' => 'カスタムカラー画像',
+        'color_list_text' => 'リストから塗料の色を選択：',
+        'color_picker_text' => 'クリックしてカラーピッカーを開く：',
+        'color_picker_placeholder' => '色が未選択です',
+        'upload_paint_sample' => '塗料サンプルをアップロード（.jpeg、.png）',
+        'select_elements_to_remove' => '削除する要素を選択',
+        'preset_colors' => 'プリセットカラー',
+        'custom_colors' => 'カスタムカラー',
+        'what_change_text' => '何を変更しますか？',
+        'color' => 'カラー',
+        'material' => '素材',
+        'color_Selection_text' => 'リストから色を選択：',
+        'texture_Selection_text' => 'リストからテクスチャを選択：',
+        'fabrics' => '布地',
+        'glass' => 'ガラス',
+        'wood' => '木材',
+        'stone' => '石材',
+        'metal' => '金属',
+        'ceramics_and_porcelain' => '陶器・磁器',
+        'plastics_and_polymers' => 'プラスチック・ポリマー',
+        'paper_and_cardboard' => '紙・段ボール',
+        'natural_fibers' => '天然繊維',
+        'composite_materials' => '複合素材',
+        'select_material_types' => '素材の種類を選択',
+        'select_exterior_materials' => '外装材を選択',
+        'facade' => '外壁',
+        'roofing' => '屋根材',
+        'decking_and_walkways' => 'デッキ・通路',
+        'outdoor_fixtures_and_accents' => '屋外設備・アクセント',
+        'select_garden_materials' => 'ガーデン素材を選択',
+        'ground_cover_materials' => 'グランドカバー材',
+        'planters_and_edging' => 'プランター・縁取り',
+        'outdoor_furniture_and_decor' => '屋外家具・装飾',
+        'water_features_and_structures' => '水景・構造物',
+        'lighting' => '照明',
+        'white_chalk_paint' => 'ホワイトチョークペイント',
+        'custom_textures' => 'カスタムテクスチャ',
+        'preset_textures' => 'プリセットテクスチャ',
+        'placholder_Orange_peel_text' => 'ゆず肌テクスチャの壁',
+
+
+        'right_tip_redesign_first' => '「カスタム設定」をクリックすると、AIに具体的な指示を出せます。',
+        'right_tip_redesign_second' => 'ビューティフルリデザインでは、AIが美しい結果をすばやく生成しますが、物の追加や削除の自由度は低くなります。',
+        'right_tip_redesign_third' => '「スケッチからレンダリング」モードで、ラフな図面をフォトリアルなレンダリング画像に変換できます。',
+
+
+        'right_tip_virtual_staging_first' => 'AI介入度のスライダーで創造性のレベルを調整します。控えめな変更なら低く、大胆で革新的なデザインなら高く設定してください。',
+        'right_tip_virtual_staging_second' => '「追加の指示」メニューに「壁にモダンアートを追加」「ラグをミニマルなデザインに変更」など具体的な指示を入力して、リデザインを調整できます。',
+        'right_tip_virtual_staging_third' => 'まずリデザインで全体を変更し、次にプレシジョン+で細部を仕上げましょう。ギャラリーの「編集」ボタンでツールをスムーズに切り替えられます。',
+
+
+        'right_tip_sky_color_first' => 'AIが画像内の空を自動で認識して選択するため、スムーズに効率よく編集できます。手動選択は不要です！',
+        'right_tip_sky_color_second' => '晴れ、曇り、嵐、夕焼け、日の出などの天気を選んで、画像の雰囲気を変えられます。',
+        'right_tip_sky_color_third' => '室内で撮影した写真の窓越しに見える空は、AIによって変更されません。',
+
+
+        'right_tip_sketch_render_first' => 'まず、鮮明なスケッチや図面をアップロードします。',
+        'right_tip_sketch_render_second' => 'お好みのスタイルと設定を選択します。',
+        'right_tip_sketch_render_third' => '「生成」をクリックすると、デザインが形になります！',
+
+        'right_tip_pricision_first' => '自動選択を使ってから、手動ブラシで選択範囲を微調整します。',
+        'right_tip_pricision_second' => '「手動で調整」をクリックすると、ブラシのサイズ、形、動作を調整できます。',
+        'right_tip_pricision_third' => '変更したい部分だけを選択してください。選択していない部分はAIの対象外です。',
+
+        'right_tip_paint_visualizer_first' => '自動選択または手動選択で、塗り替えたい部分を選択します。',
+        'right_tip_paint_visualizer_second' => 'プリセットから色を選ぶか、カラーピッカーを使うか、サンプルカラーの画像をアップロードします。',
+        'right_tip_paint_visualizer_third' => '最良の結果を得るには、できるだけ正確に選択してください',
+
+        'right_tip_furniture_removal_first' => '削除したい家具や装飾を選択します。',
+        'right_tip_furniture_removal_second' => 'すべて削除したい場合は、構造要素と窓以外をすべて選択してください。',
+        'right_tip_furniture_removal_third' => '特定の物だけを片付けたい場合は、消したい物だけを選択してください。',
+
+        'right_tip_fill_spaces_first' => '自動選択を使ってから、手動ブラシで選択範囲を微調整します。',
+        'right_tip_fill_spaces_second' => '「手動で調整」をクリックすると、ブラシのサイズ、形、動作を調整できます。',
+        'right_tip_fill_spaces_third' => '変更したい部分だけを選択してください。選択していない部分はAIの対象外です。',
+
+        'right_tip_color_texture_first' => '手動選択または自動選択で、変更したいオブジェクトを選択します。',
+        'right_tip_color_texture_second' => 'このAIモデルでは、屋内外のあらゆる物の色やテクスチャを変更できます。',
+        'right_tip_color_texture_third' => '「カスタムカラー」または「カスタムテクスチャ」をクリックすると、独自の色やテクスチャを追加できます。',
+
+        'or_click_here_to_upload' => 'またはここをクリックしてアップロード',
+
+        'heading_title_redesign' => '空間を瞬時にリデザイン！',
+        'heading_redesign' => '手軽な模様替えに最適なリデザインモードは、シンプルで使いやすく、手間なく空間を一新できます。クリエイティブリデザイン、ビューティフルリデザイン、スケッチからレンダリングの三つのサブタイプから選び、家の内装、外観、庭、パティオに新たな息吹を吹き込みましょう。',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'AIで天気を瞬時に調整！',
+        'heading_sky_color' => '空の色の変更ツールで、外観写真をさらに魅力的に。写真家、不動産業者、デザイナーに最適で、画像の空と天気を簡単に調整し、どんな場面にもぴったりの雰囲気を作れます。10種類の天気モードから選ぶだけで、あとはAIにお任せください。',
+
+
+        'heading_title_sketch_to_render' => 'AIでスケッチを瞬時にフォトリアルなデザインに',
+        'heading_sketch_to_render' => '手描きのスケッチを、AIの精度で美しくフォトリアルなデザインに変換します。',
+
+
+        'heading_title_precision' => 'ピンポイントの精度で空間を変える！',
+        'heading_precision' => 'ほかの部分はそのままに、空間の特定の場所だけを変更できます。部屋の内装、建物の外観、庭の一角など、プレシジョン+なら選択した部分をすばやく簡単に、正確に変更できます。',
+
+
+        'heading_title_paint_visualizer' => '壁の色を瞬時に変更！',
+        'heading_paint_visualizer' => '塗装シミュレーターで、内装や外観の印象を一新しましょう。プリセットまたはアップロードした色を使って、内壁も外壁も塗装の色を簡単に変更できます。',
+
+
+        'heading_title_furniture_removal' => 'ワンクリックで空間をすっきり！',
+        'heading_furniture_removal' => '部屋をすばやく片付けて空にし、デザインのアイデアを試せるまっさらな空間を用意するモードです。部屋全体だけでなく、特定の物だけを正確に削除することもできます。古いソファ、場違いなテーブルなど、不要な物をAIが自然に取り除き、窓や構造部分などの重要な要素はそのまま残します。',
+
+
+        'heading_title_fill_spaces' => '空いた空間を家具と装飾で満たそう！',
+        'heading_fill_spaces' => '「空間を埋める」モードで、空の部屋に家具や装飾を配置しましょう。最先端のAIが、空いた場所をお好みに合わせた美しい空間に変えます。リビングルーム、寝室、パティオなど、ぴったりの家具と装飾を数秒で追加します。',
+
+
+        'heading_title_color_texture' => 'AIによるカラー＆テクスチャのカスタマイズ',
+        'heading_color_texture' => '画像全体の印象を保ちながら、特定のデザイン要素の色やテクスチャを細かく変更できます。このAIモデルでは、屋内外の家具、壁、装飾の色、テクスチャ、素材を自由に試せます。豊富なプリセットとカスタム指示を組み合わせて、自分だけの仕上がりを実現しましょう。',
+];

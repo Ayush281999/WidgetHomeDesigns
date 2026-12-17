@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Metamorfoza',
+        'precision' => 'Precyzja+',
+        'fill_spaces' => 'Wypełnij przestrzeń',
+        'decor_staging' => 'Aranżacja dekoracji',
+        'colors_and_textures' => 'Kolory i tekstury',
+        'paint_visualizer' => 'Wizualizator farb',
+        'furniture_removal' => 'Usuwanie mebli',
+        'virtual_staging' => 'Wirtualna aranżacja',
+        'sky_colors' => 'Kolory nieba',
+        'sketch_to_render' => 'Od szkicu do renderu',
+
+        'upload_image' => 'Prześlij obraz',
+
+        'select_what_to_edit' => 'Wybierz, co edytować',
+
+        'customise_and_generate' => 'Dostosuj i generuj',
+
+        'upload_your_image' => 'Prześlij swój obraz',
+
+        'drag_and_drop_your_image_here' => 'Przeciągnij i upuść obraz tutaj',
+
+        'select_what_you_want_to_generate' => 'Wybierz, co chcesz wygenerować',
+        'select_design_style' => 'Wybierz styl projektu',
+        'select_mode_type' => 'Wybierz typ trybu',
+
+        'interior' => 'Wnętrze',
+        'exterior' => 'Elewacja',
+        'garden' => 'Ogród',
+        'living_room' => 'Salon',
+        'bedroom' => 'Sypialnia',
+        'bathroom' => 'Łazienka',
+        'kitchen' => 'Kuchnia',
+        'modern' => 'Nowoczesny',
+        'city' => 'Miejski',
+        'luxury' => 'Luksus',
+        'mediterranean' => 'Śródziemnomorski',
+        'international' => 'Międzynarodowy',
+        'moody_colors' => 'Nastrojowe kolory',
+        'perfect_redesign' => 'Idealna metamorfoza',
+        'beautiful_redesign' => 'Piękna metamorfoza',
+        'creative_redesign' => 'Kreatywna metamorfoza',
+        'eclectic' => 'Eklektyczny',
+        'contemporary' => 'Współczesny',
+        'transitional' => 'Przejściowy',
+        'scandinavian' => 'Skandynawski',
+        'backyard' => 'Ogród za domem',
+        'patio' => 'Patio',
+        'terrace' => 'Taras',
+        'front_yard' => 'Przedogródek',
+
+        'design_style_text' => 'Styl projektu',
+        'room_type_text' => 'Typ pomieszczenia',
+        'mode_type_text' => 'Typ trybu',
+        'download_text' => 'Pobierz',
+        'house_angle_text' => 'Widok domu',
+        'garden_type_text' => 'Typ ogrodu',
+        'no_designs_text' => 'Brak aranżacji w tej sekcji.',
+        'show_text' => 'Pokaż',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Zachowaj elementy konstrukcji',
+        'ai_intervention' => 'Ingerencja AI',
+        'intervention_very_low' => 'Bardzo niska',
+        'intervention_low' => 'Niska',
+        'intervention_medium' => 'Średnia',
+        'intervention_extreme' => 'Ekstremalna',
+        'generate_new_designs' => 'Generuj nowe aranżacje',
+        'preset_prompt_text' => 'Wpisz poniżej własne instrukcje, a nasza AI uwzględni je podczas generowania aranżacji:',
+        'custom_inst_placeholder' => 'np. Schludny salon z czarno-żółtymi teksturami i stolikiem kawowym z twardego drewna.',
+        'custom_inst_placeholder_pricion' => 'np. Skandynawska jadalnia, piękna, w białych kolorach',
+        'our_preset_settings' => 'Gotowe ustawienia',
+        'your_custom_settings' => 'Własne ustawienia',
+        'select_house_angle' => 'Wybierz widok domu',
+        'side_of_house' => 'Bok domu',
+        'front_of_house' => 'Przód domu',
+        'back_of_house' => 'Tył domu',
+        'select_room_type' => 'Wybierz typ pomieszczenia',
+        'latest_designs' => 'Najnowsze aranżacje',
+        'latest_designs_info' => 'Zobacz poniżej najnowsze aranżacje i zapisz je w projektach lub ulubionych.',
+        'select_garden_type' => 'Wybierz typ ogrodu',
+        'view_all' => 'Pokaż wszystko',
+        'change_weather' => 'Zmień pogodę',
+        'change_sky_colors' => 'Zmień kolory nieba na:',
+        'sunshine' => 'Blask słońca',
+        'rainy' => 'Deszczowo',
+        'cloudy' => 'Pochmurno',
+        'clear_sky' => 'Czyste niebo',
+        'windy' => 'Wietrznie',
+        'dawn' => 'Świt',
+        'dusk' => 'Zmierzch',
+        'twilight' => 'Półmrok',
+        'sunny' => 'Słonecznie',
+        'night' => 'Noc',
+
+        'select_automatically' => 'Zaznacz automatycznie',
+        'select_manually' => 'Zaznacz ręcznie',
+        'select_manually_text' => 'Zaznacz obiekty automatycznie',
+        'select_manually_content' => 'Zaznaczaj obiekty automatycznie lub ręcznie albo połącz obie metody.',
+        'continue_text' => 'Dalej',
+        'brush_edit_manually_content' => 'Edytuj ręcznie pędzlem',
+        'remove_masking' => 'Usuń maskę',
+        'add_masking' => 'Dodaj maskę',
+        'circle_brush' => 'Okrągły pędzel',
+        'square_brush' => 'Kwadratowy pędzel',
+        'clear_all' => 'Wyczyść wszystko',
+        'ai_strength' => 'Siła AI',
+        'standard_paints' => 'Farby standardowe',
+        'custom_paints' => 'Własne farby',
+        'custom_color_image' => 'Obraz własnego koloru',
+        'color_list_text' => 'Wybierz kolor farby z listy:',
+        'color_picker_text' => 'Kliknij, aby otworzyć próbnik kolorów:',
+        'color_picker_placeholder' => 'Nie wybrano koloru',
+        'upload_paint_sample' => 'Prześlij próbkę farby (.jpeg, .png)',
+        'select_elements_to_remove' => 'Wybierz elementy do usunięcia',
+        'preset_colors' => 'Gotowe kolory',
+        'custom_colors' => 'Własne kolory',
+        'what_change_text' => 'Co chcesz zmienić?',
+        'color' => 'Kolor',
+        'material' => 'Materiał',
+        'color_Selection_text' => 'Wybierz kolor z listy:',
+        'texture_Selection_text' => 'Wybierz teksturę z listy:',
+        'fabrics' => 'Tkaniny',
+        'glass' => 'Szkło',
+        'wood' => 'Drewno',
+        'stone' => 'Kamień',
+        'metal' => 'Metal',
+        'ceramics_and_porcelain' => 'Ceramika i porcelana',
+        'plastics_and_polymers' => 'Tworzywa sztuczne i polimery',
+        'paper_and_cardboard' => 'Papier i tektura',
+        'natural_fibers' => 'Włókna naturalne',
+        'composite_materials' => 'Materiały kompozytowe',
+        'select_material_types' => 'Wybierz rodzaj materiału',
+        'select_exterior_materials' => 'Wybierz materiały zewnętrzne',
+        'facade' => 'Elewacja',
+        'roofing' => 'Pokrycie dachu',
+        'decking_and_walkways' => 'Tarasy i ścieżki',
+        'outdoor_fixtures_and_accents' => 'Elementy zewnętrzne i dodatki',
+        'select_garden_materials' => 'Wybierz materiały ogrodowe',
+        'ground_cover_materials' => 'Materiały na podłoże',
+        'planters_and_edging' => 'Donice i obrzeża',
+        'outdoor_furniture_and_decor' => 'Meble i dekoracje ogrodowe',
+        'water_features_and_structures' => 'Elementy wodne i konstrukcje',
+        'lighting' => 'Oświetlenie',
+        'white_chalk_paint' => 'Biała farba kredowa',
+        'custom_textures' => 'Własne tekstury',
+        'preset_textures' => 'Gotowe tekstury',
+        'placholder_Orange_peel_text' => 'Ściana o fakturze skórki pomarańczy',
+
+
+        'right_tip_redesign_first' => 'Kliknij „Własne ustawienia”, aby przekazać naszej AI konkretne instrukcje.',
+        'right_tip_redesign_second' => 'W trybie „Piękna metamorfoza” nasza AI szybko tworzy piękne efekty, ale ma mniej swobody w dodawaniu i usuwaniu obiektów.',
+        'right_tip_redesign_third' => 'Użyj trybu „Od szkicu do renderu”, aby zmienić surowe rysunki w fotorealistyczne rendery.',
+
+
+        'right_tip_virtual_staging_first' => 'Suwakiem „Ingerencja AI” ustawisz poziom kreatywności. Aby uzyskać subtelne zmiany, przesuń go niżej, a dla śmiałych, nowatorskich projektów – wyżej.',
+        'right_tip_virtual_staging_second' => 'W menu „Dodatkowe instrukcje” dodaj konkretne wskazówki dla AI, np. „Dodaj nowoczesną sztukę na ścianach” lub „Zamień dywan na minimalistyczny”.',
+        'right_tip_virtual_staging_third' => 'Zacznij od narzędzia „Metamorfoza”, aby wprowadzić ogólne zmiany, a potem dopracuj szczegóły narzędziem „Precyzja+”. Między narzędziami łatwo przełączysz się przyciskiem „Edytuj” w galerii.',
+
+
+        'right_tip_sky_color_first' => 'AI automatycznie rozpozna i zaznaczy niebo na obrazie, dzięki czemu edycja będzie płynna i szybka. Nie musisz nic zaznaczać ręcznie!',
+        'right_tip_sky_color_second' => 'Wybierz warunki pogodowe, np. słońce, chmury, burzę, zachód lub wschód słońca, aby odmienić atmosferę obrazu.',
+        'right_tip_sky_color_third' => 'Nasza AI nie zmienia nieba widocznego przez okna na zdjęciach zrobionych we wnętrzach.',
+
+
+        'right_tip_sketch_render_first' => 'Zacznij od przesłania wyraźnego szkicu lub rysunku.',
+        'right_tip_sketch_render_second' => 'Wybierz preferowany styl i ustawienia.',
+        'right_tip_sketch_render_third' => 'Kliknij „Generuj”, aby zobaczyć, jak Twój projekt ożywa!',
+
+        'right_tip_pricision_first' => 'Użyj automatycznego zaznaczania, a potem dopracuj zaznaczenie ręcznie pędzlem.',
+        'right_tip_pricision_second' => 'Kliknij „Dopracuj ręcznie”, aby zmienić rozmiar, kształt i działanie pędzla.',
+        'right_tip_pricision_third' => 'Zaznacz tylko obszar, który chcesz zmienić. Nasza AI pominie niezaznaczone miejsca.',
+
+        'right_tip_paint_visualizer_first' => 'Zaznacz automatycznie lub ręcznie obszary, które chcesz pomalować.',
+        'right_tip_paint_visualizer_second' => 'Wybierz gotowy kolor, użyj próbnika kolorów lub prześlij obraz z próbką koloru.',
+        'right_tip_paint_visualizer_third' => 'Aby uzyskać najlepsze efekty, zaznacz obszar jak najdokładniej',
+
+        'right_tip_furniture_removal_first' => 'Zaznacz meble lub dekoracje, które chcesz usunąć.',
+        'right_tip_furniture_removal_second' => 'Chcesz usunąć wszystko? Zaznacz całość oprócz elementów konstrukcji i okien.',
+        'right_tip_furniture_removal_third' => 'Jeśli chcesz usunąć konkretny przedmiot, zaznacz tylko ten element.',
+
+        'right_tip_fill_spaces_first' => 'Użyj automatycznego zaznaczania, a potem dopracuj zaznaczenie ręcznie pędzlem.',
+        'right_tip_fill_spaces_second' => 'Kliknij „Dopracuj ręcznie”, aby zmienić rozmiar, kształt i działanie pędzla.',
+        'right_tip_fill_spaces_third' => 'Zaznacz tylko obszar, który chcesz zmienić. Nasza AI pominie niezaznaczone miejsca.',
+
+        'right_tip_color_texture_first' => 'Zaznacz ręcznie lub automatycznie obiekt, który chcesz zmienić.',
+        'right_tip_color_texture_second' => 'Ten model AI zmienia kolor lub teksturę dowolnego obiektu we wnętrzu i na zewnątrz.',
+        'right_tip_color_texture_third' => 'Własne kolory lub tekstury dodasz, klikając „Własne kolory” lub „Własne tekstury”.',
+
+        'or_click_here_to_upload' => 'Lub kliknij tutaj, aby przesłać',
+
+        'heading_title_redesign' => 'Odmień swoją przestrzeń w mgnieniu oka!',
+        'heading_redesign' => 'Tryb „Metamorfoza” to idealny sposób na szybką przemianę: prosty w użyciu i bez zbędnego wysiłku. Wybierz jeden z trzech podtypów – „Kreatywna metamorfoza”, „Piękna metamorfoza” lub „Od szkicu do renderu” – i tchnij nowe życie we wnętrza, elewacje, ogrody i patia.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Błyskawiczna zmiana pogody dzięki AI!',
+        'heading_sky_color' => 'Ulepsz zdjęcia budynków dzięki narzędziu „Kolory nieba”. To idealna funkcja dla fotografów, agentów nieruchomości i projektantów: z łatwością zmienisz niebo i pogodę na obrazie i stworzysz doskonały nastrój. Wybierz jeden z 10 trybów pogody, a nasza AI zrobi resztę.',
+
+
+        'heading_title_sketch_to_render' => 'Błyskawicznie zmień szkice w fotorealistyczne projekty dzięki AI',
+        'heading_sketch_to_render' => 'Zmień odręczne szkice w zachwycające, fotorealistyczne projekty z precyzją AI.',
+
+
+        'heading_title_precision' => 'Odmieniaj przestrzeń z chirurgiczną precyzją!',
+        'heading_precision' => 'Zmieniaj wybrane fragmenty przestrzeni, a resztę pozostaw bez zmian. Niezależnie od tego, czy to wnętrze pokoju, elewacja czy część ogrodu, „Precyzja+” pozwala szybko i łatwo zmodyfikować zaznaczone miejsca.',
+
+
+        'heading_title_paint_visualizer' => 'Błyskawicznie zmień kolor ścian!',
+        'heading_paint_visualizer' => 'Odmień wygląd i klimat wnętrz oraz elewacji dzięki narzędziu „Wizualizator farb”. Z łatwością zmienisz kolor dowolnej ściany (wewnątrz lub na zewnątrz), korzystając z gotowych opcji albo własnych kolorów.',
+
+
+        'heading_title_furniture_removal' => 'Opróżnij przestrzeń jednym kliknięciem!',
+        'heading_furniture_removal' => 'Ten tryb pozwala szybko uporządkować i opróżnić pokoje, tworząc czyste płótno dla Twoich pomysłów. Możesz też precyzyjnie usuwać pojedyncze obiekty. Stara kanapa, źle ustawiony stół czy inny zbędny przedmiot – nasza AI usunie je bez śladu, zachowując okna i elementy konstrukcji.',
+
+
+        'heading_title_fill_spaces' => 'Wypełnij puste przestrzenie meblami i dekoracjami!',
+        'heading_fill_spaces' => 'Umebluj i udekoruj puste pokoje w trybie „Wypełnij przestrzeń”. Dzięki najnowszej AI zmienisz puste miejsca w pięknie urządzone przestrzenie dopasowane do Twoich upodobań. Niezależnie od tego, czy projektujesz salon, sypialnię czy patio, idealne meble i dekoracje pojawią się w kilka sekund.',
+
+
+        'heading_title_color_texture' => 'Zmiana kolorów i tekstur dzięki AI',
+        'heading_color_texture' => 'Precyzyjnie zmieniaj kolory i tekstury wybranych elementów bez naruszania całości obrazu. Ten model AI pozwala eksperymentować z kolorami, teksturami i materiałami mebli, ścian i dekoracji, we wnętrzach i na zewnątrz. Połącz bogaty zestaw gotowych opcji z własnymi instrukcjami, aby uzyskać naprawdę osobisty efekt.',
+];

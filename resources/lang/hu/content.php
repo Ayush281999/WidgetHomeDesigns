@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Áttervezés',
+        'precision' => 'Precízió+',
+        'fill_spaces' => 'Terek kitöltése',
+        'decor_staging' => 'Dekorációs berendezés',
+        'colors_and_textures' => 'Színek és textúrák',
+        'paint_visualizer' => 'Festésvizualizáló',
+        'furniture_removal' => 'Bútorok eltávolítása',
+        'virtual_staging' => 'Virtuális berendezés',
+        'sky_colors' => 'Égbolt színei',
+        'sketch_to_render' => 'Vázlatból látványterv',
+
+        'upload_image' => 'Kép feltöltése',
+
+        'select_what_to_edit' => 'Mit szeretne szerkeszteni?',
+
+        'customise_and_generate' => 'Testreszabás és generálás',
+
+        'upload_your_image' => 'Töltse fel a képét',
+
+        'drag_and_drop_your_image_here' => 'Húzza ide a képét',
+
+        'select_what_you_want_to_generate' => 'Válassza ki, mit szeretne generálni',
+        'select_design_style' => 'Válasszon stílust',
+        'select_mode_type' => 'Válasszon módot',
+
+        'interior' => 'Beltér',
+        'exterior' => 'Kültér',
+        'garden' => 'Kert',
+        'living_room' => 'Nappali',
+        'bedroom' => 'Hálószoba',
+        'bathroom' => 'Fürdőszoba',
+        'kitchen' => 'Konyha',
+        'modern' => 'Modern',
+        'city' => 'Város',
+        'luxury' => 'Luxus',
+        'mediterranean' => 'Mediterrán',
+        'international' => 'Nemzetközi',
+        'moody_colors' => 'Hangulatos színek',
+        'perfect_redesign' => 'Tökéletes áttervezés',
+        'beautiful_redesign' => 'Szép áttervezés',
+        'creative_redesign' => 'Kreatív áttervezés',
+        'eclectic' => 'Eklektikus',
+        'contemporary' => 'Kortárs',
+        'transitional' => 'Átmeneti',
+        'scandinavian' => 'Skandináv',
+        'backyard' => 'Hátsó kert',
+        'patio' => 'Kerti terasz',
+        'terrace' => 'Terasz',
+        'front_yard' => 'Előkert',
+
+        'design_style_text' => 'Stílus',
+        'room_type_text' => 'Szobatípus',
+        'mode_type_text' => 'Mód',
+        'download_text' => 'Letöltés',
+        'house_angle_text' => 'Ház nézete',
+        'garden_type_text' => 'Kerttípus',
+        'no_designs_text' => 'Ebben a részben nincsenek tervek.',
+        'show_text' => 'Megjelenítés',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Szerkezeti elemek megtartása',
+        'ai_intervention' => 'AI-beavatkozás',
+        'intervention_very_low' => 'Nagyon alacsony',
+        'intervention_low' => 'Alacsony',
+        'intervention_medium' => 'Közepes',
+        'intervention_extreme' => 'Extrém',
+        'generate_new_designs' => 'Új tervek generálása',
+        'preset_prompt_text' => 'Írja be alább az egyéni utasításait, és az AI figyelembe veszi őket a tervek készítésekor:',
+        'custom_inst_placeholder' => 'pl. letisztult nappali fekete és sárga textúrákkal és keményfa dohányzóasztallal.',
+        'custom_inst_placeholder_pricion' => 'pl. skandináv étkező, gyönyörű, fehér színek',
+        'our_preset_settings' => 'Kész beállítások',
+        'your_custom_settings' => 'Egyéni beállítások',
+        'select_house_angle' => 'Válassza ki a ház nézetét',
+        'side_of_house' => 'A ház oldala',
+        'front_of_house' => 'A ház eleje',
+        'back_of_house' => 'A ház hátulja',
+        'select_room_type' => 'Válasszon szobatípust',
+        'latest_designs' => 'Legújabb tervek',
+        'latest_designs_info' => 'Nézze meg alább a legújabb terveit, és mentse őket a projektek vagy a kedvencek közé.',
+        'select_garden_type' => 'Válasszon kerttípust',
+        'view_all' => 'Összes megtekintése',
+        'change_weather' => 'Időjárás módosítása',
+        'change_sky_colors' => 'Az égbolt új színe:',
+        'sunshine' => 'Napsütés',
+        'rainy' => 'Esős',
+        'cloudy' => 'Felhős',
+        'clear_sky' => 'Tiszta égbolt',
+        'windy' => 'Szeles',
+        'dawn' => 'Hajnal',
+        'dusk' => 'Alkonyat',
+        'twilight' => 'Szürkület',
+        'sunny' => 'Napos',
+        'night' => 'Éjszaka',
+
+        'select_automatically' => 'Automatikus kijelölés',
+        'select_manually' => 'Kézi kijelölés',
+        'select_manually_text' => 'Objektumok automatikus kijelölése',
+        'select_manually_content' => 'Jelölje ki az objektumokat automatikusan vagy kézzel, akár a két módszert kombinálva.',
+        'continue_text' => 'Folytatás',
+        'brush_edit_manually_content' => 'Kézi szerkesztés ecsettel',
+        'remove_masking' => 'Maszk eltávolítása',
+        'add_masking' => 'Maszk hozzáadása',
+        'circle_brush' => 'Kör alakú ecset',
+        'square_brush' => 'Négyzetes ecset',
+        'clear_all' => 'Összes törlése',
+        'ai_strength' => 'AI-erősség',
+        'standard_paints' => 'Alapfestékek',
+        'custom_paints' => 'Egyéni festékek',
+        'custom_color_image' => 'Egyéni színminta',
+        'color_list_text' => 'Válasszon festékszínt a listából:',
+        'color_picker_text' => 'Kattintson a színválasztó megnyitásához:',
+        'color_picker_placeholder' => 'Nincs kiválasztott szín',
+        'upload_paint_sample' => 'Festékminta feltöltése (.jpeg, .png)',
+        'select_elements_to_remove' => 'Jelölje ki az eltávolítandó elemeket',
+        'preset_colors' => 'Kész színek',
+        'custom_colors' => 'Egyéni színek',
+        'what_change_text' => 'Mit szeretne módosítani?',
+        'color' => 'Szín',
+        'material' => 'Anyag',
+        'color_Selection_text' => 'Válasszon színt a listából:',
+        'texture_Selection_text' => 'Válasszon textúrát a listából:',
+        'fabrics' => 'Szövetek',
+        'glass' => 'Üveg',
+        'wood' => 'Fa',
+        'stone' => 'Kő',
+        'metal' => 'Fém',
+        'ceramics_and_porcelain' => 'Kerámia és porcelán',
+        'plastics_and_polymers' => 'Műanyagok és polimerek',
+        'paper_and_cardboard' => 'Papír és karton',
+        'natural_fibers' => 'Természetes szálak',
+        'composite_materials' => 'Kompozit anyagok',
+        'select_material_types' => 'Válasszon anyagtípust',
+        'select_exterior_materials' => 'Válasszon kültéri anyagot',
+        'facade' => 'Homlokzat',
+        'roofing' => 'Tetőfedés',
+        'decking_and_walkways' => 'Teraszok és járdák',
+        'outdoor_fixtures_and_accents' => 'Kültéri elemek és díszek',
+        'select_garden_materials' => 'Válasszon kerti anyagot',
+        'ground_cover_materials' => 'Talajtakaró anyagok',
+        'planters_and_edging' => 'Virágládák és szegélyek',
+        'outdoor_furniture_and_decor' => 'Kültéri bútorok és dekoráció',
+        'water_features_and_structures' => 'Vízi elemek és építmények',
+        'lighting' => 'Világítás',
+        'white_chalk_paint' => 'Fehér krétafesték',
+        'custom_textures' => 'Egyéni textúrák',
+        'preset_textures' => 'Kész textúrák',
+        'placholder_Orange_peel_text' => 'Narancshéj textúrájú fal',
+
+
+        'right_tip_redesign_first' => 'Kattintson az „Egyéni beállítások” lehetőségre, ha konkrét utasításokat szeretne adni az AI-nak.',
+        'right_tip_redesign_second' => 'A Szép áttervezés módban az AI gyors és szép eredményeket ad, de kevésbé szabadon adhat hozzá vagy távolíthat el tárgyakat.',
+        'right_tip_redesign_third' => 'A Vázlatból látványterv móddal a nyers rajzokból fotorealisztikus látványterveket készíthet.',
+
+
+        'right_tip_virtual_staging_first' => 'Az AI-beavatkozás csúszkával szabályozhatja a kreativitás szintjét. Finom változtatásokhoz állítsa alacsonyabbra, merész, újszerű tervekhez magasabbra.',
+        'right_tip_virtual_staging_second' => 'A „További utasítások” menüben konkrét kérésekkel szabhatja testre az áttervezést, például: „Tegyél modern műalkotásokat a falakra” vagy „Cseréld a szőnyeget minimalista darabra”.',
+        'right_tip_virtual_staging_third' => 'Az átfogó változtatásokhoz kezdje az Áttervezés eszközzel, majd finomítsa a részleteket a Precízió+ eszközzel. Az eszközök között a galéria „Szerkesztés” gombjával válthat.',
+
+
+        'right_tip_sky_color_first' => 'Az AI automatikusan felismeri és kijelöli az égboltot a képen, így a szerkesztés gördülékeny és hatékony. Nincs szükség kézi kijelölésre!',
+        'right_tip_sky_color_second' => 'Alakítsa át a kép hangulatát különféle időjárási viszonyokkal: napos, felhős, viharos, naplemente vagy napfelkelte.',
+        'right_tip_sky_color_third' => 'Az AI nem módosítja az ablakon át látszó égboltot a beltéri fotókon.',
+
+
+        'right_tip_sketch_render_first' => 'Kezdésként töltsön fel egy tiszta vázlatot vagy rajzot.',
+        'right_tip_sketch_render_second' => 'Válassza ki a kívánt stílust és beállításokat.',
+        'right_tip_sketch_render_third' => 'Kattintson a Generálás gombra, és a terve életre kel!',
+
+        'right_tip_pricision_first' => 'Használja az automatikus kijelölést, majd finomítsa az ecsettel.',
+        'right_tip_pricision_second' => 'Az ecset méretének, alakjának és működésének beállításához kattintson a „Kézi finomítás” gombra.',
+        'right_tip_pricision_third' => 'Csak a módosítani kívánt területet jelölje ki. Az AI a többi területet figyelmen kívül hagyja.',
+
+        'right_tip_paint_visualizer_first' => 'Az átfesteni kívánt területeket automatikus vagy kézi kijelöléssel jelölheti ki.',
+        'right_tip_paint_visualizer_second' => 'Válasszon a kész színek közül, használja a színválasztót, vagy töltsön fel egy képet a színmintával.',
+        'right_tip_paint_visualizer_third' => 'A legjobb eredményhez a lehető legpontosabban jelölje ki a területet',
+
+        'right_tip_furniture_removal_first' => 'Jelölje ki az eltávolítandó bútorokat vagy dekorációt.',
+        'right_tip_furniture_removal_second' => 'Mindent eltávolítana? A szerkezeti elemek és az ablakok kivételével jelöljön ki mindent.',
+        'right_tip_furniture_removal_third' => 'Ha csak egy adott tárgyat távolítana el, kizárólag azt jelölje ki.',
+
+        'right_tip_fill_spaces_first' => 'Használja az automatikus kijelölést, majd finomítsa az ecsettel.',
+        'right_tip_fill_spaces_second' => 'Az ecset méretének, alakjának és működésének beállításához kattintson a „Kézi finomítás” gombra.',
+        'right_tip_fill_spaces_third' => 'Csak a módosítani kívánt területet jelölje ki. Az AI a többi területet figyelmen kívül hagyja.',
+
+        'right_tip_color_texture_first' => 'Kézi vagy automatikus kijelöléssel válassza ki a módosítandó objektumot.',
+        'right_tip_color_texture_second' => 'Ezzel az AI-modellel bármely beltéri vagy kültéri objektum színét vagy textúráját módosíthatja.',
+        'right_tip_color_texture_third' => 'Egyéni színeket vagy textúrákat az „Egyéni színek” vagy az „Egyéni textúrák” lehetőségre kattintva adhat hozzá.',
+
+        'or_click_here_to_upload' => 'Vagy kattintson ide a feltöltéshez',
+
+        'heading_title_redesign' => 'Tervezze át a terét azonnal!',
+        'heading_redesign' => 'Az Áttervezés mód ideális a gyors átalakításokhoz: egyszerűen, gond nélkül ad friss, új külsőt. Három altípus közül választhat – Kreatív áttervezés, Szép áttervezés és Vázlatból látványterv –, hogy új életet leheljen otthona belső tereibe, homlokzatába, kertjébe vagy teraszába.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Azonnali időjárás-módosítás AI-jal!',
+        'heading_sky_color' => 'Dobja fel kültéri képeit az Égbolt színei eszközzel! Fotósoknak, ingatlanközvetítőknek és tervezőknek egyaránt ideális: könnyedén módosíthatja az égboltot és az időjárást, és tökéletes hangulatot teremthet. Válasszon a 10 időjárási mód közül, a többit bízza az AI-ra.',
+
+
+        'heading_title_sketch_to_render' => 'Vázlataiból azonnal fotorealisztikus terveket készíthet az AI-jal',
+        'heading_sketch_to_render' => 'Alakítsa kézzel rajzolt vázlatait lenyűgöző, fotorealisztikus tervekké az AI pontosságával.',
+
+
+        'heading_title_precision' => 'Alakítsa át a tereket hajszálpontosan!',
+        'heading_precision' => 'Módosítsa a tér kiválasztott részeit úgy, hogy minden más érintetlen marad. Legyen szó szobáról, homlokzatról vagy kertrészletről, a Precízió+ eszközzel gyorsan, könnyen és pontosan alakíthatja át a kijelölt részeket.',
+
+
+        'heading_title_paint_visualizer' => 'Változtassa meg a falak színét azonnal!',
+        'heading_paint_visualizer' => 'Adjon új külsőt bel- és kültereinek a Festésvizualizáló eszközzel. Könnyedén módosíthatja bármely belső vagy külső fal színét a kész színekkel vagy a saját feltöltött színeivel.',
+
+
+        'heading_title_furniture_removal' => 'Ürítse ki a terét egy kattintással!',
+        'heading_furniture_removal' => 'Ezzel a móddal gyorsan kiürítheti a szobákat, hogy tiszta lappal induljon a tervezés. Egyes tárgyakat is pontosan eltávolíthat: legyen az egy régi kanapé, egy rossz helyen lévő asztal vagy bármi más, az AI nyomtalanul eltünteti, az ablakokat és a szerkezeti elemeket pedig érintetlenül hagyja.',
+
+
+        'heading_title_fill_spaces' => 'Töltse meg az üres tereket bútorral és dekorációval!',
+        'heading_fill_spaces' => 'Rendezze be és díszítse üres szobáit a Terek kitöltése móddal. A legmodernebb AI segítségével az üres helyiségeket az ízlésére szabott, szépen berendezett terekké alakíthatja. Legyen szó nappaliról, hálószobáról vagy teraszról, a Terek kitöltése másodpercek alatt hozzáadja a tökéletes bútorokat és dekorációt.',
+
+
+        'heading_title_color_texture' => 'AI-alapú szín- és textúraszerkesztés',
+        'heading_color_texture' => 'Finomítsa egyes elemek színét és textúráját úgy, hogy a kép egésze változatlan marad. Ezzel az AI-modellel színeket, textúrákat és anyagokat próbálhat ki bútorokon, falakon és dekoráción, bel- és kültérben egyaránt. Kombinálja a kész lehetőségeket egyéni utasításaival, és érjen el igazán személyre szabott eredményt.',
+];

@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Hopa! Nu ați încărcat o imagine cu textură și nu ați ales nicio culoare din selectorul de culori',
+    'masked_image' => 'Hopa! Nu ați mascat imaginea înainte de trimitere!',
+    'upload_textture_image' => 'Hopa! Nu ați încărcat imaginea cu textura.',
+    'main_image_missing' => 'Lipsește imaginea principală. Încărcați imaginea principală',
+    'select_room_type' => 'Hopa! Nu ați selectat tipul de cameră.',
+    'select_house_angle' => 'Hopa! Nu ați selectat unghiul casei.',
+    'select_garden_type' => 'Hopa! Nu ați selectat tipul de grădină.',
+    'select_design_style' => 'Hopa! Nu ați selectat stilul de design.',
+    'select_mode_type' => 'Hopa! Nu ați selectat tipul de mod.',
+    'upload_custom_element' => 'Încărcați elemente personalizate pentru a continua.',
+    'select_sky_Color' => 'Hopa! Nu ați selectat culoarea cerului.',
+    'select_material_type' => 'Hopa! Nu ați selectat tipul de material.',
+    'select_one_custom_element' => 'Hopa! Adăugați cel puțin 1 element personalizat pentru a continua.',
+    'no_image_merge' => 'Nu există imagini de îmbinat.',
+    'select_more_image' => 'Hopa! Selectați una sau mai multe imagini pentru a folosi această funcție.',
+    'upload_image' => 'Hopa! Nu ați încărcat nicio imagine.',
+    'allowed_extension' => 'Hopa! Extensiile permise sunt: jpeg, jpg și png.',
+    'min_size_text' => 'Hopa! Dimensiunea minimă trebuie să fie',
+    'update_prompts' => 'Hopa! Nu ați adăugat un prompt.',
+    'no_furniture_found' => 'Nu s-a găsit mobilier. Încercați din nou.',
+    'find_similar_product' => 'Apăsați butonul „Obțineți produse” pentru a găsi produse similare.',
+    'select_image_type' => 'Hopa! Nu ați selectat tipul de imagine.',
+
+];

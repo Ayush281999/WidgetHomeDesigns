@@ -207,5 +207,12 @@ return [
         'heading_paint_visualizer' => 'Transformez l’apparence de vos intérieurs et extérieurs avec notre outil Paint Visualizer. Ce mode vous permet de modifier facilement la couleur de peinture de n’importe quel mur (intérieur ou extérieur), en utilisant nos options prédéfinies ou en téléchargeant vos propres couleurs.',
 
         'heading_title_furniture_removal' => 'Désencombrez votre espace en un clic !',
+        'heading_furniture_removal' => 'Ce mode vous permet de désencombrer et de vider rapidement vos pièces, pour offrir une toile vierge à vos idées. Il peut aussi supprimer des objets précis : un vieux canapé, une table mal placée ou tout autre élément indésirable. Notre IA les efface sans laisser de trace, tout en préservant les fenêtres et les éléments structurels.',
+
+        'heading_title_fill_spaces' => 'Remplissez vos espaces vides de meubles et de décorations !',
+        'heading_fill_spaces' => 'Meublez et décorez vos pièces vides avec notre mode Remplir les espaces. Grâce à une IA de pointe, cet outil transforme les zones vides en espaces élégants, adaptés à vos goûts. Salon, chambre ou patio : il ajoute les meubles et la décoration parfaits en quelques secondes.',
+
+        'heading_title_color_texture' => 'Personnalisation des couleurs et textures par IA',
+        'heading_color_texture' => 'Modifiez avec précision les couleurs et textures de certains éléments, tout en préservant l’ensemble de votre image. Ce modèle d’IA vous permet d’essayer des couleurs, textures et matériaux sur les meubles, les murs et la décoration, en intérieur comme en extérieur. Combinez nos nombreux préréglages à vos instructions pour un résultat vraiment personnalisé.',
 
 ];

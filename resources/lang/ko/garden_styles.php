@@ -2,6 +2,7 @@
 return [
    'all_design_styles' => '모든 디자인 스타일',
    'no_style' => '스타일 없음 - 이미지 개선만',
+   'modern' => '모던',
    'city' => '도시',
    'contemporary' => '컨템포러리',
    'luxury' => '럭셔리',

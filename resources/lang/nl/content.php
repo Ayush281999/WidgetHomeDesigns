@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Herontwerp',
+        'precision' => 'Precisie+',
+        'fill_spaces' => 'Ruimtes vullen',
+        'decor_staging' => 'Decoratiestyling',
+        'colors_and_textures' => 'Kleuren en texturen',
+        'paint_visualizer' => 'Verfvisualisatie',
+        'furniture_removal' => 'Meubels verwijderen',
+        'virtual_staging' => 'Virtuele styling',
+        'sky_colors' => 'Luchtkleuren',
+        'sketch_to_render' => 'Schets naar render',
+
+        'upload_image' => 'Afbeelding uploaden',
+
+        'select_what_to_edit' => 'Kies wat je wilt bewerken',
+
+        'customise_and_generate' => 'Aanpassen en genereren',
+
+        'upload_your_image' => 'Upload je afbeelding',
+
+        'drag_and_drop_your_image_here' => 'Sleep je afbeelding hierheen',
+
+        'select_what_you_want_to_generate' => 'Kies wat je wilt genereren',
+        'select_design_style' => 'Kies ontwerpstijl',
+        'select_mode_type' => 'Kies modustype',
+
+        'interior' => 'Interieur',
+        'exterior' => 'Exterieur',
+        'garden' => 'Tuin',
+        'living_room' => 'Woonkamer',
+        'bedroom' => 'Slaapkamer',
+        'bathroom' => 'Badkamer',
+        'kitchen' => 'Keuken',
+        'modern' => 'Modern',
+        'city' => 'Stad',
+        'luxury' => 'Luxe',
+        'mediterranean' => 'Mediterraan',
+        'international' => 'Internationaal',
+        'moody_colors' => 'Sfeervolle kleuren',
+        'perfect_redesign' => 'Perfect herontwerp',
+        'beautiful_redesign' => 'Mooi herontwerp',
+        'creative_redesign' => 'Creatief herontwerp',
+        'eclectic' => 'Eclectisch',
+        'contemporary' => 'Eigentijds',
+        'transitional' => 'Overgangsstijl',
+        'scandinavian' => 'Scandinavisch',
+        'backyard' => 'Achtertuin',
+        'patio' => 'Patio',
+        'terrace' => 'Terras',
+        'front_yard' => 'Voortuin',
+
+        'design_style_text' => 'Ontwerpstijl',
+        'room_type_text' => 'Kamertype',
+        'mode_type_text' => 'Modustype',
+        'download_text' => 'Downloaden',
+        'house_angle_text' => 'Huisaanzicht',
+        'garden_type_text' => 'Tuintype',
+        'no_designs_text' => 'Geen ontwerpen gevonden voor dit onderdeel.',
+        'show_text' => 'Tonen',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Structurele elementen behouden',
+        'ai_intervention' => 'AI-interventie',
+        'intervention_very_low' => 'Zeer laag',
+        'intervention_low' => 'Laag',
+        'intervention_medium' => 'Gemiddeld',
+        'intervention_extreme' => 'Extreem',
+        'generate_new_designs' => 'Nieuwe ontwerpen genereren',
+        'preset_prompt_text' => 'Typ hieronder je eigen instructies. Onze AI houdt er rekening mee bij het genereren van je ontwerpen:',
+        'custom_inst_placeholder' => 'bijv. Een strakke woonkamer met zwarte en gele texturen en een salontafel van hardhout.',
+        'custom_inst_placeholder_pricion' => 'bijv. Scandinavische eetkamer, mooi, witte kleuren',
+        'our_preset_settings' => 'Onze standaardinstellingen',
+        'your_custom_settings' => 'Je eigen instellingen',
+        'select_house_angle' => 'Kies huisaanzicht',
+        'side_of_house' => 'Zijkant van huis',
+        'front_of_house' => 'Voorkant van huis',
+        'back_of_house' => 'Achterkant van huis',
+        'select_room_type' => 'Kies kamertype',
+        'latest_designs' => 'Nieuwste ontwerpen',
+        'latest_designs_info' => 'Bekijk hieronder je nieuwste ontwerpen en bewaar ze in projecten of favorieten.',
+        'select_garden_type' => 'Kies tuintype',
+        'view_all' => 'Alles bekijken',
+        'change_weather' => 'Weer wijzigen',
+        'change_sky_colors' => 'Luchtkleuren wijzigen in:',
+        'sunshine' => 'Zonneschijn',
+        'rainy' => 'Regenachtig',
+        'cloudy' => 'Bewolkt',
+        'clear_sky' => 'Heldere lucht',
+        'windy' => 'Winderig',
+        'dawn' => 'Dageraad',
+        'dusk' => 'Avondschemering',
+        'twilight' => 'Schemering',
+        'sunny' => 'Zonnig',
+        'night' => 'Nacht',
+
+        'select_automatically' => 'Automatisch selecteren',
+        'select_manually' => 'Handmatig selecteren',
+        'select_manually_text' => 'Objecten automatisch selecteren',
+        'select_manually_content' => 'Selecteer objecten automatisch of handmatig, of combineer beide methoden.',
+        'continue_text' => 'Doorgaan',
+        'brush_edit_manually_content' => 'Handmatig bewerken met het penseel',
+        'remove_masking' => 'Masker verwijderen',
+        'add_masking' => 'Masker toevoegen',
+        'circle_brush' => 'Rond penseel',
+        'square_brush' => 'Vierkant penseel',
+        'clear_all' => 'Alles wissen',
+        'ai_strength' => 'AI-sterkte',
+        'standard_paints' => 'Standaardverf',
+        'custom_paints' => 'Eigen verf',
+        'custom_color_image' => 'Eigen kleurafbeelding',
+        'color_list_text' => 'Kies een verfkleur uit de lijst:',
+        'color_picker_text' => 'Klik om de kleurkiezer te openen:',
+        'color_picker_placeholder' => 'Geen kleur gekozen',
+        'upload_paint_sample' => 'Upload een verfstaal (.jpeg, .png)',
+        'select_elements_to_remove' => 'Kies elementen om te verwijderen',
+        'preset_colors' => 'Standaardkleuren',
+        'custom_colors' => 'Eigen kleuren',
+        'what_change_text' => 'Wat wil je veranderen?',
+        'color' => 'Kleur',
+        'material' => 'Materiaal',
+        'color_Selection_text' => 'Kies een kleur uit de lijst:',
+        'texture_Selection_text' => 'Kies een textuur uit de lijst:',
+        'fabrics' => 'Stoffen',
+        'glass' => 'Glas',
+        'wood' => 'Hout',
+        'stone' => 'Steen',
+        'metal' => 'Metaal',
+        'ceramics_and_porcelain' => 'Keramiek en porselein',
+        'plastics_and_polymers' => 'Kunststoffen en polymeren',
+        'paper_and_cardboard' => 'Papier en karton',
+        'natural_fibers' => 'Natuurvezels',
+        'composite_materials' => 'Composietmaterialen',
+        'select_material_types' => 'Kies materiaalsoorten',
+        'select_exterior_materials' => 'Kies buitenmaterialen',
+        'facade' => 'Gevel',
+        'roofing' => 'Dakbedekking',
+        'decking_and_walkways' => 'Vlonders en paden',
+        'outdoor_fixtures_and_accents' => 'Buitenelementen en accenten',
+        'select_garden_materials' => 'Kies tuinmaterialen',
+        'ground_cover_materials' => 'Bodembedekking',
+        'planters_and_edging' => 'Plantenbakken en randen',
+        'outdoor_furniture_and_decor' => 'Tuinmeubelen en -decoratie',
+        'water_features_and_structures' => 'Waterpartijen en bouwwerken',
+        'lighting' => 'Verlichting',
+        'white_chalk_paint' => 'Witte krijtverf',
+        'custom_textures' => 'Eigen texturen',
+        'preset_textures' => 'Standaardtexturen',
+        'placholder_Orange_peel_text' => 'Muur met sinaasappelstructuur',
+
+
+        'right_tip_redesign_first' => 'Klik op ‘Je eigen instellingen’ om onze AI specifieke instructies te geven.',
+        'right_tip_redesign_second' => 'Met Mooi herontwerp maakt onze AI snel fraaie resultaten, maar met minder vrijheid om objecten toe te voegen of te verwijderen.',
+        'right_tip_redesign_third' => 'Gebruik de modus Schets naar render om ruwe tekeningen om te zetten in fotorealistische renders.',
+
+
+        'right_tip_virtual_staging_first' => 'Bepaal met de schuifregelaar AI-interventie het niveau van creativiteit. Zet hem lager voor subtiele wijzigingen en hoger voor gedurfde, vernieuwende ontwerpen.',
+        'right_tip_virtual_staging_second' => 'Voeg specifieke instructies toe in het menu ‘Extra instructies’ om het herontwerp af te stemmen, zoals ‘Hang moderne kunst aan de muren’ of ‘Vervang het vloerkleed door een minimalistisch ontwerp’.',
+        'right_tip_virtual_staging_third' => 'Begin met Herontwerp voor algemene wijzigingen en verfijn daarna de details met Precisie+. Wissel moeiteloos van tool met de knop ‘Bewerken’ in de galerij.',
+
+
+        'right_tip_sky_color_first' => 'De AI herkent en selecteert automatisch de lucht in je afbeelding, zodat bewerken soepel en snel gaat. Handmatig selecteren is niet nodig!',
+        'right_tip_sky_color_second' => 'Kies uit verschillende weersomstandigheden, zoals zonnig, bewolkt, stormachtig, zonsondergang of zonsopgang, om de sfeer van je afbeelding te veranderen.',
+        'right_tip_sky_color_third' => 'Onze AI past de lucht niet aan die door ramen te zien is op foto’s die binnen zijn gemaakt.',
+
+
+        'right_tip_sketch_render_first' => 'Upload eerst een duidelijke schets of tekening.',
+        'right_tip_sketch_render_second' => 'Kies de gewenste stijl en instellingen.',
+        'right_tip_sketch_render_third' => 'Klik op Genereren en zie je ontwerp tot leven komen!',
+
+        'right_tip_pricision_first' => 'Gebruik de automatische selectie en verfijn die daarna met het handmatige penseel.',
+        'right_tip_pricision_second' => 'Klik op ‘Handmatig verfijnen’ om de grootte, vorm en werking van het penseel aan te passen.',
+        'right_tip_pricision_third' => 'Selecteer alleen het gebied dat je wilt veranderen. Onze AI negeert niet-geselecteerde gebieden.',
+
+        'right_tip_paint_visualizer_first' => 'Selecteer automatisch of handmatig de gebieden die je wilt overschilderen.',
+        'right_tip_paint_visualizer_second' => 'Kies een van onze standaardkleuren, gebruik de kleurkiezer of upload een afbeelding met je kleurstaal.',
+        'right_tip_paint_visualizer_third' => 'Selecteer zo nauwkeurig mogelijk voor het beste resultaat',
+
+        'right_tip_furniture_removal_first' => 'Selecteer de meubels of decoratie die je wilt verwijderen.',
+        'right_tip_furniture_removal_second' => 'Alles verwijderen? Selecteer dan alles behalve structurele elementen en ramen.',
+        'right_tip_furniture_removal_third' => 'Wil je gericht opruimen? Selecteer dan alleen het item dat je wilt wissen.',
+
+        'right_tip_fill_spaces_first' => 'Gebruik de automatische selectie en verfijn die daarna met het handmatige penseel.',
+        'right_tip_fill_spaces_second' => 'Klik op ‘Handmatig verfijnen’ om de grootte, vorm en werking van het penseel aan te passen.',
+        'right_tip_fill_spaces_third' => 'Selecteer alleen het gebied dat je wilt veranderen. Onze AI negeert niet-geselecteerde gebieden.',
+
+        'right_tip_color_texture_first' => 'Selecteer handmatig of automatisch het object dat je wilt veranderen.',
+        'right_tip_color_texture_second' => 'Met dit AI-model verander je de kleur of textuur van elk object, binnen of buiten.',
+        'right_tip_color_texture_third' => 'Voeg eigen kleuren of texturen toe door op ‘Eigen kleuren’ of ‘Eigen texturen’ te klikken.',
+
+        'or_click_here_to_upload' => 'Of klik hier om te uploaden',
+
+        'heading_title_redesign' => 'Geef je ruimte direct een nieuw ontwerp!',
+        'heading_redesign' => 'Onze modus Herontwerp is ideaal voor een snelle make-over: een eenvoudige oplossing voor een frisse nieuwe look, zonder gedoe. Kies uit drie dynamische subtypen (Creatief herontwerp, Mooi herontwerp en Schets naar render) en blaas je interieur, gevel, tuin of patio nieuw leven in.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Direct ander weer met AI!',
+        'heading_sky_color' => 'Til je buitenbeelden naar een hoger niveau met onze tool Luchtkleuren. Perfect voor fotografen, makelaars en ontwerpers: pas moeiteloos de lucht en het weer in je afbeeldingen aan en creëer de juiste sfeer voor elke omgeving. Kies een van de 10 weermodi en laat onze AI de rest doen.',
+
+
+        'heading_title_sketch_to_render' => 'Zet je schetsen met AI direct om in fotorealistische ontwerpen',
+        'heading_sketch_to_render' => 'Zet handgetekende schetsen met de precisie van AI om in prachtige, fotorealistische ontwerpen.',
+
+
+        'heading_title_precision' => 'Verander ruimtes met uiterste precisie!',
+        'heading_precision' => 'Breng gerichte wijzigingen aan in specifieke delen van je ruimte en laat de rest intact. Of het nu gaat om een kamer, een gevel of een deel van de tuin: met Precisie+ pas je geselecteerde delen snel, eenvoudig en nauwkeurig aan.',
+
+
+        'heading_title_paint_visualizer' => 'Verander muurkleuren direct!',
+        'heading_paint_visualizer' => 'Geef je interieur en exterieur een heel andere uitstraling met onze tool Verfvisualisatie. Verander moeiteloos de verfkleur van elke muur, binnen of buiten, met onze standaardopties of met kleuren die je zelf uploadt.',
+
+
+        'heading_title_furniture_removal' => 'Maak je ruimte leeg met één klik!',
+        'heading_furniture_removal' => 'Met deze modus kun je kamers snel opruimen en leegmaken, zodat je een schone lei hebt voor je ontwerpideeën. Je kunt ook heel precies specifieke objecten verwijderen. Of het nu gaat om een oude bank, een verkeerd geplaatste tafel of een ander ongewenst item: onze AI verwijdert het naadloos en laat belangrijke elementen zoals ramen en constructiedelen intact.',
+
+
+        'heading_title_fill_spaces' => 'Vul lege ruimtes met meubels en decoratie!',
+        'heading_fill_spaces' => 'Richt je lege kamers in met onze modus Ruimtes vullen. Deze tool gebruikt geavanceerde AI om lege ruimtes om te toveren tot prachtig ingerichte ruimtes die bij je smaak passen. Of je nu een lege woonkamer, slaapkamer of patio inricht, Ruimtes vullen voegt in enkele seconden de perfecte meubels en decoratie toe.',
+
+
+        'heading_title_color_texture' => 'Kleuren en texturen aanpassen met AI',
+        'heading_color_texture' => 'Verfijn de kleur en textuur van specifieke ontwerpelementen en houd de rest van je afbeelding intact. Met dit AI-model experimenteer je met kleuren, texturen en materialen op meubels, muren en decoratie, zowel binnen als buiten. Combineer onze uitgebreide standaardopties met je eigen instructies voor een echt persoonlijk resultaat.',
+];

@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Ups! Niste prenijeli sliku teksture ni odabrali boju u biraču boja',
+    'masked_image' => 'Ups! Niste maskirali sliku prije slanja!',
+    'upload_textture_image' => 'Ups! Niste prenijeli sliku teksture.',
+    'main_image_missing' => 'Nedostaje glavna slika. Prenesite glavnu sliku',
+    'select_room_type' => 'Ups! Niste odabrali vrstu sobe.',
+    'select_house_angle' => 'Ups! Niste odabrali pogled na kuću.',
+    'select_garden_type' => 'Ups! Niste odabrali vrstu vrta.',
+    'select_design_style' => 'Ups! Niste odabrali stil dizajna.',
+    'select_mode_type' => 'Ups! Niste odabrali način rada.',
+    'upload_custom_element' => 'Za nastavak prenesite prilagođene elemente.',
+    'select_sky_Color' => 'Ups! Niste odabrali boju neba.',
+    'select_material_type' => 'Ups! Niste odabrali vrstu materijala.',
+    'select_one_custom_element' => 'Ups! Za nastavak dodajte barem 1 prilagođeni element.',
+    'no_image_merge' => 'Nema slika za spajanje.',
+    'select_more_image' => 'Ups! Za ovu funkciju odaberite jednu ili više slika.',
+    'upload_image' => 'Ups! Niste prenijeli nijednu sliku.',
+    'allowed_extension' => 'Ups! Dopuštene ekstenzije su: jpeg, jpg i png.',
+    'min_size_text' => 'Ups! Minimalna veličina treba biti',
+    'update_prompts' => 'Ups! Niste dodali upit.',
+    'no_furniture_found' => 'Namještaj nije pronađen. Pokušajte ponovno.',
+    'find_similar_product' => 'Pritisnite gumb „Dohvati proizvode” da biste pronašli slične proizvode.',
+    'select_image_type' => 'Ups! Niste odabrali vrstu slike.',
+
+];

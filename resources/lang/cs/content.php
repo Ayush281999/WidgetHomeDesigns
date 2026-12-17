@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Proměna',
+        'precision' => 'Přesnost+',
+        'fill_spaces' => 'Vyplnit prostor',
+        'decor_staging' => 'Aranžování dekorací',
+        'colors_and_textures' => 'Barvy a textury',
+        'paint_visualizer' => 'Vizualizace nátěrů',
+        'furniture_removal' => 'Odstranění nábytku',
+        'virtual_staging' => 'Virtuální zařizování',
+        'sky_colors' => 'Barvy oblohy',
+        'sketch_to_render' => 'Od skici k renderu',
+
+        'upload_image' => 'Nahrát obrázek',
+
+        'select_what_to_edit' => 'Vyberte, co upravit',
+
+        'customise_and_generate' => 'Přizpůsobit a generovat',
+
+        'upload_your_image' => 'Nahrajte svůj obrázek',
+
+        'drag_and_drop_your_image_here' => 'Přetáhněte sem svůj obrázek',
+
+        'select_what_you_want_to_generate' => 'Vyberte, co chcete vygenerovat',
+        'select_design_style' => 'Vyberte styl návrhu',
+        'select_mode_type' => 'Vyberte typ režimu',
+
+        'interior' => 'Interiér',
+        'exterior' => 'Exteriér',
+        'garden' => 'Zahrada',
+        'living_room' => 'Obývací pokoj',
+        'bedroom' => 'Ložnice',
+        'bathroom' => 'Koupelna',
+        'kitchen' => 'Kuchyně',
+        'modern' => 'Moderní',
+        'city' => 'Městský',
+        'luxury' => 'Luxus',
+        'mediterranean' => 'Středomořský',
+        'international' => 'Mezinárodní',
+        'moody_colors' => 'Dramatické barvy',
+        'perfect_redesign' => 'Dokonalá proměna',
+        'beautiful_redesign' => 'Krásná proměna',
+        'creative_redesign' => 'Kreativní proměna',
+        'eclectic' => 'Eklektický',
+        'contemporary' => 'Současný',
+        'transitional' => 'Přechodový',
+        'scandinavian' => 'Skandinávský',
+        'backyard' => 'Zahrada za domem',
+        'patio' => 'Patio',
+        'terrace' => 'Terasa',
+        'front_yard' => 'Předzahrádka',
+
+        'design_style_text' => 'Styl návrhu',
+        'room_type_text' => 'Typ místnosti',
+        'mode_type_text' => 'Typ režimu',
+        'download_text' => 'Stáhnout',
+        'house_angle_text' => 'Pohled na dům',
+        'garden_type_text' => 'Typ zahrady',
+        'no_designs_text' => 'V této sekci nejsou žádné návrhy.',
+        'show_text' => 'Zobrazit',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Zachovat konstrukční prvky',
+        'ai_intervention' => 'Zásah AI',
+        'intervention_very_low' => 'Velmi nízký',
+        'intervention_low' => 'Nízký',
+        'intervention_medium' => 'Střední',
+        'intervention_extreme' => 'Extrémní',
+        'generate_new_designs' => 'Generovat nové návrhy',
+        'preset_prompt_text' => 'Níže zadejte vlastní pokyny a naše AI je při generování návrhů zohlední:',
+        'custom_inst_placeholder' => 'např. Úhledný obývací pokoj s černými a žlutými texturami a konferenčním stolkem z tvrdého dřeva.',
+        'custom_inst_placeholder_pricion' => 'např. Skandinávská jídelna, krásná, v bílých barvách',
+        'our_preset_settings' => 'Naše přednastavení',
+        'your_custom_settings' => 'Vlastní nastavení',
+        'select_house_angle' => 'Vyberte pohled na dům',
+        'side_of_house' => 'Boční strana domu',
+        'front_of_house' => 'Přední strana domu',
+        'back_of_house' => 'Zadní strana domu',
+        'select_room_type' => 'Vyberte typ místnosti',
+        'latest_designs' => 'Nejnovější návrhy',
+        'latest_designs_info' => 'Prohlédněte si níže nejnovější návrhy a uložte si je do projektů nebo oblíbených.',
+        'select_garden_type' => 'Vyberte typ zahrady',
+        'view_all' => 'Zobrazit vše',
+        'change_weather' => 'Změnit počasí',
+        'change_sky_colors' => 'Změnit barvy oblohy na:',
+        'sunshine' => 'Sluneční svit',
+        'rainy' => 'Deštivo',
+        'cloudy' => 'Oblačno',
+        'clear_sky' => 'Jasná obloha',
+        'windy' => 'Větrno',
+        'dawn' => 'Úsvit',
+        'dusk' => 'Soumrak',
+        'twilight' => 'Šero',
+        'sunny' => 'Slunečno',
+        'night' => 'Noc',
+
+        'select_automatically' => 'Vybrat automaticky',
+        'select_manually' => 'Vybrat ručně',
+        'select_manually_text' => 'Vybrat objekty automaticky',
+        'select_manually_content' => 'Vybírejte objekty automaticky nebo ručně, případně oba způsoby zkombinujte.',
+        'continue_text' => 'Pokračovat',
+        'brush_edit_manually_content' => 'Upravit ručně štětcem',
+        'remove_masking' => 'Odebrat masku',
+        'add_masking' => 'Přidat masku',
+        'circle_brush' => 'Kulatý štětec',
+        'square_brush' => 'Čtvercový štětec',
+        'clear_all' => 'Vymazat vše',
+        'ai_strength' => 'Síla AI',
+        'standard_paints' => 'Standardní nátěry',
+        'custom_paints' => 'Vlastní nátěry',
+        'custom_color_image' => 'Obrázek vlastní barvy',
+        'color_list_text' => 'Vyberte barvu nátěru ze seznamu:',
+        'color_picker_text' => 'Kliknutím otevřete výběr barvy:',
+        'color_picker_placeholder' => 'Není vybrána barva',
+        'upload_paint_sample' => 'Nahrajte vzorek barvy (.jpeg, .png)',
+        'select_elements_to_remove' => 'Vyberte prvky k odstranění',
+        'preset_colors' => 'Přednastavené barvy',
+        'custom_colors' => 'Vlastní barvy',
+        'what_change_text' => 'Co chcete změnit?',
+        'color' => 'Barva',
+        'material' => 'Materiál',
+        'color_Selection_text' => 'Vyberte barvu ze seznamu:',
+        'texture_Selection_text' => 'Vyberte texturu ze seznamu:',
+        'fabrics' => 'Textilie',
+        'glass' => 'Sklo',
+        'wood' => 'Dřevo',
+        'stone' => 'Kámen',
+        'metal' => 'Kov',
+        'ceramics_and_porcelain' => 'Keramika a porcelán',
+        'plastics_and_polymers' => 'Plasty a polymery',
+        'paper_and_cardboard' => 'Papír a lepenka',
+        'natural_fibers' => 'Přírodní vlákna',
+        'composite_materials' => 'Kompozitní materiály',
+        'select_material_types' => 'Vyberte typ materiálu',
+        'select_exterior_materials' => 'Vyberte exteriérové materiály',
+        'facade' => 'Fasáda',
+        'roofing' => 'Střešní krytina',
+        'decking_and_walkways' => 'Terasy a chodníky',
+        'outdoor_fixtures_and_accents' => 'Venkovní prvky a doplňky',
+        'select_garden_materials' => 'Vyberte zahradní materiály',
+        'ground_cover_materials' => 'Půdokryvné materiály',
+        'planters_and_edging' => 'Květináče a obrubníky',
+        'outdoor_furniture_and_decor' => 'Zahradní nábytek a dekorace',
+        'water_features_and_structures' => 'Vodní prvky a stavby',
+        'lighting' => 'Osvětlení',
+        'white_chalk_paint' => 'Bílá křídová barva',
+        'custom_textures' => 'Vlastní textury',
+        'preset_textures' => 'Přednastavené textury',
+        'placholder_Orange_peel_text' => 'Stěna s texturou pomerančové kůry',
+
+
+        'right_tip_redesign_first' => 'Kliknutím na „Vlastní nastavení“ zadáte naší AI konkrétní pokyny.',
+        'right_tip_redesign_second' => 'V režimu „Krásná proměna“ naše AI rychle vytváří krásné výsledky, ale má méně volnosti při přidávání a odebírání objektů.',
+        'right_tip_redesign_third' => 'Pomocí režimu „Od skici k renderu“ proměníte hrubé kresby ve fotorealistické rendery.',
+
+
+        'right_tip_virtual_staging_first' => 'Posuvníkem „Zásah AI“ nastavíte míru kreativity. Pro jemné změny ho posuňte níže, pro odvážné a inovativní návrhy výše.',
+        'right_tip_virtual_staging_second' => 'V nabídce „Další pokyny“ přidejte konkrétní pokyny pro AI, např. „Přidej na stěny moderní umění“ nebo „Nahraď koberec minimalistickým“.',
+        'right_tip_virtual_staging_third' => 'Začněte nástrojem „Proměna“ pro celkové změny a detaily pak dolaďte pomocí „Přesnost+“. Mezi nástroji snadno přepnete tlačítkem „Upravit“ v galerii.',
+
+
+        'right_tip_sky_color_first' => 'AI na obrázku automaticky rozpozná a vybere oblohu, takže úpravy jsou plynulé a rychlé. Nic nemusíte vybírat ručně!',
+        'right_tip_sky_color_second' => 'Vyberte počasí, např. slunečno, oblačno, bouřku, západ nebo východ slunce, a proměňte atmosféru obrázku.',
+        'right_tip_sky_color_third' => 'Naše AI nemění oblohu viditelnou přes okna na fotkách pořízených uvnitř.',
+
+
+        'right_tip_sketch_render_first' => 'Začněte nahráním zřetelné skici nebo kresby.',
+        'right_tip_sketch_render_second' => 'Vyberte požadovaný styl a nastavení.',
+        'right_tip_sketch_render_third' => 'Klikněte na „Generovat“ a sledujte, jak váš návrh ožívá!',
+
+        'right_tip_pricision_first' => 'Použijte automatický výběr a pak ho dolaďte ručně štětcem.',
+        'right_tip_pricision_second' => 'Kliknutím na „Doladit ručně“ upravíte velikost, tvar a chování štětce.',
+        'right_tip_pricision_third' => 'Vyberte jen oblast, kterou chcete změnit. Naše AI nevybrané oblasti ignoruje.',
+
+        'right_tip_paint_visualizer_first' => 'Automatickým nebo ručním výběrem označte oblasti, které chcete přetřít.',
+        'right_tip_paint_visualizer_second' => 'Vyberte přednastavenou barvu, použijte výběr barvy nebo nahrajte obrázek se vzorkem barvy.',
+        'right_tip_paint_visualizer_third' => 'Pro nejlepší výsledky vybírejte co nejpřesněji',
+
+        'right_tip_furniture_removal_first' => 'Vyberte kusy nábytku nebo dekorace, které chcete odstranit.',
+        'right_tip_furniture_removal_second' => 'Chcete odstranit vše? Vyberte všechno kromě konstrukčních prvků a oken.',
+        'right_tip_furniture_removal_third' => 'Pokud chcete odstranit jen konkrétní věc, vyberte pouze ji.',
+
+        'right_tip_fill_spaces_first' => 'Použijte automatický výběr a pak ho dolaďte ručně štětcem.',
+        'right_tip_fill_spaces_second' => 'Kliknutím na „Doladit ručně“ upravíte velikost, tvar a chování štětce.',
+        'right_tip_fill_spaces_third' => 'Vyberte jen oblast, kterou chcete změnit. Naše AI nevybrané oblasti ignoruje.',
+
+        'right_tip_color_texture_first' => 'Objekt, který chcete změnit, vyberte ručně nebo automaticky.',
+        'right_tip_color_texture_second' => 'Tento model AI změní barvu nebo texturu jakéhokoli objektu v interiéru i exteriéru.',
+        'right_tip_color_texture_third' => 'Vlastní barvy nebo textury přidáte kliknutím na „Vlastní barvy“ nebo „Vlastní textury“.',
+
+        'or_click_here_to_upload' => 'Nebo klikněte sem a nahrajte',
+
+        'heading_title_redesign' => 'Okamžitě proměňte svůj prostor!',
+        'heading_redesign' => 'Režim „Proměna“ je ideální pro rychlé změny: jednoduché řešení pro svěží nový vzhled bez starostí. Vyberte si ze tří podtypů – „Kreativní proměna“, „Krásná proměna“ a „Od skici k renderu“ – a vdechněte nový život interiérům, exteriérům, zahradám i patiím.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Okamžitá změna počasí s AI!',
+        'heading_sky_color' => 'Vylepšete snímky exteriérů nástrojem „Barvy oblohy“. Je ideální pro fotografy, realitní makléře a designéry: snadno upravíte oblohu a počasí na obrázku a vytvoříte dokonalou atmosféru. Vyberte jeden z 10 režimů počasí a naše AI se postará o zbytek.',
+
+
+        'heading_title_sketch_to_render' => 'S AI okamžitě proměníte skici ve fotorealistické návrhy',
+        'heading_sketch_to_render' => 'Proměňte ručně kreslené skici v úžasné fotorealistické návrhy s přesností AI.',
+
+
+        'heading_title_precision' => 'Měňte prostory s dokonalou přesností!',
+        'heading_precision' => 'Upravte konkrétní části prostoru a vše ostatní ponechte beze změny. Ať jde o interiér místnosti, fasádu nebo část zahrady, „Přesnost+“ umožňuje rychle, snadno a přesně upravit vybrané části.',
+
+
+        'heading_title_paint_visualizer' => 'Okamžitě změňte barvu stěn!',
+        'heading_paint_visualizer' => 'Proměňte vzhled a atmosféru interiérů i exteriérů nástrojem „Vizualizace nátěrů“. Snadno změníte barvu jakékoli stěny (uvnitř i venku) pomocí přednastavených možností nebo vlastních nahraných barev.',
+
+
+        'heading_title_furniture_removal' => 'Vykliďte prostor jedním kliknutím!',
+        'heading_furniture_removal' => 'Tento režim umožňuje rychle uklidit a vyprázdnit místnosti a vytvořit čisté plátno pro vaše nápady. Navíc dokáže přesně odstranit i jednotlivé objekty. Ať je to stará pohovka, nevhodně umístěný stůl nebo jiná nežádoucí věc, naše AI ji hladce odstraní a zachová okna i konstrukční prvky.',
+
+
+        'heading_title_fill_spaces' => 'Vyplňte prázdné prostory nábytkem a dekoracemi!',
+        'heading_fill_spaces' => 'Zařiďte a vyzdobte prázdné místnosti v režimu „Vyplnit prostor“. Díky nejmodernější AI proměníte prázdná místa v krásně zařízené prostory podle svých představ. Ať navrhujete obývací pokoj, ložnici nebo patio, ideální nábytek a dekorace přibudou během několika sekund.',
+
+
+        'heading_title_color_texture' => 'Úprava barev a textur s AI',
+        'heading_color_texture' => 'Dolaďte barvy a textury konkrétních prvků a zachovejte celistvost celého obrázku. Tento model AI vám umožní experimentovat s barvami, texturami a materiály nábytku, stěn a dekorací v interiéru i exteriéru. Spojte širokou nabídku předvoleb s vlastními pokyny a získejte skutečně osobní výsledky.',
+];

@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Ops! Du har ikke lastet opp et teksturbilde eller valgt en farge i fargevelgeren',
+    'masked_image' => 'Ops! Du maskerte ikke bildet før du sendte det inn!',
+    'upload_textture_image' => 'Ops! Du har ikke lastet opp teksturbildet.',
+    'main_image_missing' => 'Hovedbildet mangler. Last opp hovedbildet',
+    'select_room_type' => 'Ops! Du har ikke valgt romtype.',
+    'select_house_angle' => 'Ops! Du har ikke valgt husvinkel.',
+    'select_garden_type' => 'Ops! Du har ikke valgt hagetype.',
+    'select_design_style' => 'Ops! Du har ikke valgt designstil.',
+    'select_mode_type' => 'Ops! Du har ikke valgt modustype.',
+    'upload_custom_element' => 'Last opp egne elementer for å fortsette.',
+    'select_sky_Color' => 'Ops! Du har ikke valgt himmelfarge.',
+    'select_material_type' => 'Ops! Du har ikke valgt materialtype.',
+    'select_one_custom_element' => 'Ops! Legg til minst 1 eget element for å fortsette.',
+    'no_image_merge' => 'Ingen bilder å slå sammen.',
+    'select_more_image' => 'Ops! Velg ett eller flere bilder for å bruke denne funksjonen.',
+    'upload_image' => 'Ops! Du har ikke lastet opp noe bilde.',
+    'allowed_extension' => 'Ops! Tillatte filtyper er: jpeg, jpg og png.',
+    'min_size_text' => 'Ops! Minste størrelse er',
+    'update_prompts' => 'Ops! Du har ikke lagt til en ledetekst.',
+    'no_furniture_found' => 'Fant ingen møbler. Prøv igjen.',
+    'find_similar_product' => 'Trykk på knappen «Hent produkter» for å finne lignende produkter.',
+    'select_image_type' => 'Ops! Du har ikke valgt bildetype.',
+
+];

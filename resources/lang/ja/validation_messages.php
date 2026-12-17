@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'テクスチャ画像がアップロードされていないか、カラーピッカーで色が選択されていません',
+    'masked_image' => '送信前に画像にマスクを追加してください！',
+    'upload_textture_image' => 'テクスチャ画像がアップロードされていません。',
+    'main_image_missing' => 'メイン画像がありません。アップロードしてください',
+    'select_room_type' => '部屋の種類が選択されていません。',
+    'select_house_angle' => '家のアングルが選択されていません。',
+    'select_garden_type' => '庭の種類が選択されていません。',
+    'select_design_style' => 'デザインスタイルが選択されていません。',
+    'select_mode_type' => 'モードの種類が選択されていません。',
+    'upload_custom_element' => '続けるには、カスタム要素をアップロードしてください。',
+    'select_sky_Color' => '空の色が選択されていません。',
+    'select_material_type' => '素材の種類が選択されていません。',
+    'select_one_custom_element' => '続けるには、カスタム要素を1つ以上追加してください。',
+    'no_image_merge' => '結合する画像がありません。',
+    'select_more_image' => 'この機能を使うには、画像を一枚以上選択してください。',
+    'upload_image' => '画像がアップロードされていません。',
+    'allowed_extension' => '使用できる拡張子は jpeg、jpg、png です。',
+    'min_size_text' => '最小サイズ：',
+    'update_prompts' => 'プロンプトが入力されていません。',
+    'no_furniture_found' => '家具が見つかりませんでした。もう一度お試しください。',
+    'find_similar_product' => '「商品を取得」ボタンを押すと、似た商品を検索できます。',
+    'select_image_type' => '画像の種類が選択されていません。',
+
+];

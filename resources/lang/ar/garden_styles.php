@@ -2,6 +2,7 @@
 return [
    'all_design_styles' => 'جميع أنماط التصميم',
    'no_style' => 'بدون نمط - تحسين الصورة فقط',
+   'modern' => 'حديث',
    'city' => 'مدينة',
    'contemporary' => 'معاصر',
    'luxury' => 'فاخر',

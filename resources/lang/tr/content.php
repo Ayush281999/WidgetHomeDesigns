@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Yeniden tasarım',
+        'precision' => 'Hassasiyet+',
+        'fill_spaces' => 'Alanları doldur',
+        'decor_staging' => 'Dekor düzenleme',
+        'colors_and_textures' => 'Renkler ve dokular',
+        'paint_visualizer' => 'Boya görselleştirici',
+        'furniture_removal' => 'Mobilya kaldırma',
+        'virtual_staging' => 'Sanal dekorasyon',
+        'sky_colors' => 'Gökyüzü renkleri',
+        'sketch_to_render' => 'Eskizden görsele',
+
+        'upload_image' => 'Görsel yükle',
+
+        'select_what_to_edit' => 'Düzenlenecek öğeyi seçin',
+
+        'customise_and_generate' => 'Özelleştir ve oluştur',
+
+        'upload_your_image' => 'Görselinizi yükleyin',
+
+        'drag_and_drop_your_image_here' => 'Görselinizi buraya sürükleyip bırakın',
+
+        'select_what_you_want_to_generate' => 'Ne oluşturmak istediğinizi seçin',
+        'select_design_style' => 'Tasarım stili seçin',
+        'select_mode_type' => 'Mod tipi seçin',
+
+        'interior' => 'İç mekan',
+        'exterior' => 'Dış mekan',
+        'garden' => 'Bahçe',
+        'living_room' => 'Oturma odası',
+        'bedroom' => 'Yatak odası',
+        'bathroom' => 'Banyo',
+        'kitchen' => 'Mutfak',
+        'modern' => 'Modern',
+        'city' => 'Şehir',
+        'luxury' => 'Lüks',
+        'mediterranean' => 'Akdeniz',
+        'international' => 'Uluslararası',
+        'moody_colors' => 'Dramatik renkler',
+        'perfect_redesign' => 'Kusursuz yeniden tasarım',
+        'beautiful_redesign' => 'Güzel yeniden tasarım',
+        'creative_redesign' => 'Yaratıcı yeniden tasarım',
+        'eclectic' => 'Eklektik',
+        'contemporary' => 'Çağdaş',
+        'transitional' => 'Geçiş stili',
+        'scandinavian' => 'İskandinav',
+        'backyard' => 'Arka bahçe',
+        'patio' => 'Bahçe terası',
+        'terrace' => 'Teras',
+        'front_yard' => 'Ön bahçe',
+
+        'design_style_text' => 'Tasarım stili',
+        'room_type_text' => 'Oda tipi',
+        'mode_type_text' => 'Mod tipi',
+        'download_text' => 'İndir',
+        'house_angle_text' => 'Ev açısı',
+        'garden_type_text' => 'Bahçe tipi',
+        'no_designs_text' => 'Bu bölümde tasarım bulunamadı.',
+        'show_text' => 'Göster',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Yapısal öğeleri koru',
+        'ai_intervention' => 'Yapay zeka müdahalesi',
+        'intervention_very_low' => 'Çok düşük',
+        'intervention_low' => 'Düşük',
+        'intervention_medium' => 'Orta',
+        'intervention_extreme' => 'Aşırı',
+        'generate_new_designs' => 'Yeni tasarımlar oluştur',
+        'preset_prompt_text' => 'Özel talimatlarınızı aşağıya yazın; yapay zekamız tasarımlarınızı oluştururken bunları dikkate alır:',
+        'custom_inst_placeholder' => 'örn. siyah ve sarı dokulu, sert ahşap sehpalı, sade görünümlü bir oturma odası.',
+        'custom_inst_placeholder_pricion' => 'örn. İskandinav yemek odası tasarımı, güzel, beyaz renkler',
+        'our_preset_settings' => 'Hazır ayarlarımız',
+        'your_custom_settings' => 'Özel ayarlarınız',
+        'select_house_angle' => 'Ev açısı seçin',
+        'side_of_house' => 'Evin yan cephesi',
+        'front_of_house' => 'Evin ön cephesi',
+        'back_of_house' => 'Evin arka cephesi',
+        'select_room_type' => 'Oda tipi seçin',
+        'latest_designs' => 'Son tasarımlar',
+        'latest_designs_info' => 'Son tasarımlarınıza aşağıdan göz atın; projelere veya favorilere kaydedin.',
+        'select_garden_type' => 'Bahçe tipi seçin',
+        'view_all' => 'Tümünü gör',
+        'change_weather' => 'Havayı değiştir',
+        'change_sky_colors' => 'Yeni gökyüzü rengi:',
+        'sunshine' => 'Güneş ışığı',
+        'rainy' => 'Yağmurlu',
+        'cloudy' => 'Bulutlu',
+        'clear_sky' => 'Açık gökyüzü',
+        'windy' => 'Rüzgarlı',
+        'dawn' => 'Şafak',
+        'dusk' => 'Akşam karanlığı',
+        'twilight' => 'Alacakaranlık',
+        'sunny' => 'Güneşli',
+        'night' => 'Gece',
+
+        'select_automatically' => 'Otomatik seç',
+        'select_manually' => 'Manuel seç',
+        'select_manually_text' => 'Nesneleri otomatik seç',
+        'select_manually_content' => 'Nesneleri otomatik veya manuel olarak seçin ya da iki yöntemi birlikte kullanın.',
+        'continue_text' => 'Devam et',
+        'brush_edit_manually_content' => 'Fırçayla manuel düzenle',
+        'remove_masking' => 'Maskeyi kaldır',
+        'add_masking' => 'Maske ekle',
+        'circle_brush' => 'Yuvarlak fırça',
+        'square_brush' => 'Kare fırça',
+        'clear_all' => 'Tümünü temizle',
+        'ai_strength' => 'Yapay zeka gücü',
+        'standard_paints' => 'Standart boyalar',
+        'custom_paints' => 'Özel boyalar',
+        'custom_color_image' => 'Özel renk görseli',
+        'color_list_text' => 'Listeden boya rengi seçin:',
+        'color_picker_text' => 'Renk seçiciyi açmak için tıklayın:',
+        'color_picker_placeholder' => 'Renk seçilmedi',
+        'upload_paint_sample' => 'Boya örneği yükle (.jpeg, .png)',
+        'select_elements_to_remove' => 'Kaldırılacak öğeleri seçin',
+        'preset_colors' => 'Hazır renkler',
+        'custom_colors' => 'Özel renkler',
+        'what_change_text' => 'Neyi değiştirmek istiyorsunuz?',
+        'color' => 'Renk',
+        'material' => 'Malzeme',
+        'color_Selection_text' => 'Listeden bir renk seçin:',
+        'texture_Selection_text' => 'Listeden bir doku seçin:',
+        'fabrics' => 'Kumaşlar',
+        'glass' => 'Cam',
+        'wood' => 'Ahşap',
+        'stone' => 'Taş',
+        'metal' => 'Metal',
+        'ceramics_and_porcelain' => 'Seramik ve porselen',
+        'plastics_and_polymers' => 'Plastikler ve polimerler',
+        'paper_and_cardboard' => 'Kağıt ve karton',
+        'natural_fibers' => 'Doğal lifler',
+        'composite_materials' => 'Kompozit malzemeler',
+        'select_material_types' => 'Malzeme tiplerini seçin',
+        'select_exterior_materials' => 'Dış mekan malzemelerini seçin',
+        'facade' => 'Cephe',
+        'roofing' => 'Çatı kaplama',
+        'decking_and_walkways' => 'Deck ve yürüyüş yolları',
+        'outdoor_fixtures_and_accents' => 'Dış mekan donanım ve aksesuarları',
+        'select_garden_materials' => 'Bahçe malzemelerini seçin',
+        'ground_cover_materials' => 'Zemin örtüsü malzemeleri',
+        'planters_and_edging' => 'Saksılar ve bordürler',
+        'outdoor_furniture_and_decor' => 'Dış mekan mobilya ve dekoru',
+        'water_features_and_structures' => 'Su öğeleri ve yapılar',
+        'lighting' => 'Aydınlatma',
+        'white_chalk_paint' => 'Beyaz tebeşir boyası',
+        'custom_textures' => 'Özel dokular',
+        'preset_textures' => 'Hazır dokular',
+        'placholder_Orange_peel_text' => 'Portakal kabuğu dokulu duvar',
+
+
+        'right_tip_redesign_first' => 'Yapay zekamıza ayrıntılı talimat vermek için “Özel ayarlarınız” seçeneğine tıklayın.',
+        'right_tip_redesign_second' => 'Güzel yeniden tasarım modunda yapay zekamız hızlı ve güzel sonuçlar üretir, ancak nesne ekleme veya kaldırma özgürlüğü daha azdır.',
+        'right_tip_redesign_third' => 'Ham çizimleri fotogerçekçi görsellere dönüştürmek için Eskizden görsele modunu kullanın.',
+
+
+        'right_tip_virtual_staging_first' => 'Yaratıcılık düzeyini Yapay zeka müdahalesi kaydırıcısıyla ayarlayın. İnce değişiklikler için düşük, cesur ve yenilikçi tasarımlar için yüksek bir değer seçin.',
+        'right_tip_virtual_staging_second' => 'Yeniden tasarımı yönlendirmek için “Ek talimatlar” menüsüne “Duvarlara modern sanat eserleri ekle” veya “Halıyı minimalist bir tasarımla değiştir” gibi özel talimatlar ekleyin.',
+        'right_tip_virtual_staging_third' => 'Genel değişiklikler için Yeniden tasarım aracıyla başlayın, ardından ayrıntılara Hassasiyet+ ile ince ayar yapın. Galerideki “Düzenle” düğmesiyle araçlar arasında kolayca geçiş yapın.',
+
+
+        'right_tip_sky_color_first' => 'Yapay zeka, görselinizdeki gökyüzünü otomatik olarak belirleyip seçer; düzenleme akıcı ve verimli olur. Manuel seçim gerekmez!',
+        'right_tip_sky_color_second' => 'Görselinizin atmosferini değiştirmek için güneşli, bulutlu, fırtınalı, gün batımı veya gün doğumu gibi hava koşullarından birini seçin.',
+        'right_tip_sky_color_third' => 'Yapay zekamız, iç mekanda çekilen fotoğraflarda pencereden görünen gökyüzünü değiştirmez.',
+
+
+        'right_tip_sketch_render_first' => 'Net bir eskiz veya çizim yükleyerek başlayın.',
+        'right_tip_sketch_render_second' => 'Tercih ettiğiniz stili ve ayarları seçin.',
+        'right_tip_sketch_render_third' => 'Tasarımınızın hayata geçişini görmek için Oluştur’a tıklayın!',
+
+        'right_tip_pricision_first' => 'Otomatik seçimi kullanın, ardından seçiminize fırçayla ince ayar yapın.',
+        'right_tip_pricision_second' => 'Fırçanın boyutunu, şeklini ve davranışını ayarlamak için “Manuel iyileştir” seçeneğine tıklayın.',
+        'right_tip_pricision_third' => 'Yalnızca değiştirmek istediğiniz alanı seçin. Yapay zekamız seçilmeyen alanları dikkate almaz.',
+
+        'right_tip_paint_visualizer_first' => 'Boyamak istediğiniz alanları otomatik veya manuel olarak seçin.',
+        'right_tip_paint_visualizer_second' => 'Hazır renklerden birini seçin, renk seçiciyi kullanın veya örnek renginizin görselini yükleyin.',
+        'right_tip_paint_visualizer_third' => 'En iyi sonuçlar için seçimin olabildiğince doğru olmasına dikkat edin',
+
+        'right_tip_furniture_removal_first' => 'Kaldırmak istediğiniz mobilya veya dekor parçalarını seçin.',
+        'right_tip_furniture_removal_second' => 'Her şeyi mi kaldırmak istiyorsunuz? Yapısal öğeler ve pencereler dışında her şeyi seçin.',
+        'right_tip_furniture_removal_third' => 'Yalnızca belirli bir eşyayı kaldırmak istiyorsanız sadece onu seçin.',
+
+        'right_tip_fill_spaces_first' => 'Otomatik seçimi kullanın, ardından seçiminize fırçayla ince ayar yapın.',
+        'right_tip_fill_spaces_second' => 'Fırçanın boyutunu, şeklini ve davranışını ayarlamak için “Manuel iyileştir” seçeneğine tıklayın.',
+        'right_tip_fill_spaces_third' => 'Yalnızca değiştirmek istediğiniz alanı seçin. Yapay zekamız seçilmeyen alanları dikkate almaz.',
+
+        'right_tip_color_texture_first' => 'Değiştirmek istediğiniz nesneyi manuel veya otomatik seçimle belirleyin.',
+        'right_tip_color_texture_second' => 'Bu yapay zeka modeliyle iç veya dış mekandaki her nesnenin rengini veya dokusunu değiştirebilirsiniz.',
+        'right_tip_color_texture_third' => '“Özel renkler” veya “Özel dokular” seçeneğine tıklayarak özel renk veya doku ekleyebilirsiniz.',
+
+        'or_click_here_to_upload' => 'Veya yüklemek için buraya tıklayın',
+
+        'heading_title_redesign' => 'Mekanınızı anında yeniden tasarlayın!',
+        'heading_redesign' => 'Hızlı yenilemeler için ideal olan Yeniden tasarım modu, mekanınıza zahmetsizce yepyeni bir görünüm kazandırır. Evinizin içine, dış cephesine, bahçenize veya terasınıza hayat katmak için üç alt tipten birini seçin: Yaratıcı yeniden tasarım, Güzel yeniden tasarım ve Eskizden görsele.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Yapay zekayla havayı anında değiştirin!',
+        'heading_sky_color' => 'Gökyüzü renkleri aracımızla dış mekan görsellerinizi öne çıkarın. Fotoğrafçılar, emlakçılar ve tasarımcılar için ideal olan bu özellikle görsellerinizdeki gökyüzünü ve havayı zahmetsizce değiştirip her ortama uygun atmosferi yaratın. 10 hava modundan birini seçin, gerisini yapay zekamıza bırakın.',
+
+
+        'heading_title_sketch_to_render' => 'Yapay zekayla eskizlerinizi anında fotogerçekçi tasarımlara dönüştürün',
+        'heading_sketch_to_render' => 'Elle çizilmiş eskizleri yapay zekanın hassasiyetiyle göz alıcı, fotogerçekçi tasarımlara dönüştürün.',
+
+
+        'heading_title_precision' => 'Mekanları nokta atışı hassasiyetle dönüştürün!',
+        'heading_precision' => 'Mekanınızın belirli alanlarını değiştirirken geri kalan her şeyi olduğu gibi koruyun. İster oda, ister dış cephe, ister bahçenin bir bölümü olsun, Hassasiyet+ seçili kısımları hızla, kolayca ve tam istediğiniz gibi değiştirmenizi sağlar.',
+
+
+        'heading_title_paint_visualizer' => 'Duvar renklerini anında değiştirin!',
+        'heading_paint_visualizer' => 'Boya görselleştirici aracımızla iç ve dış mekanlarınızın havasını değiştirin. Hazır seçeneklerimizi veya yüklediğiniz renkleri kullanarak iç ya da dış tüm duvarların boya rengini zahmetsizce değiştirin.',
+
+
+        'heading_title_furniture_removal' => 'Mekanınızı tek tıkla boşaltın!',
+        'heading_furniture_removal' => 'Bu modla odaları hızla toparlayıp boşaltabilir, tasarım fikirleriniz için temiz bir zemin hazırlayabilirsiniz. Belirli nesneleri de hassasça kaldırabilirsiniz: eski bir kanepe, yanlış yerdeki bir masa veya istemediğiniz başka bir eşya. Yapay zekamız bunları iz bırakmadan kaldırır, pencereleri ve yapısal öğeleri korur.',
+
+
+        'heading_title_fill_spaces' => 'Boş alanları mobilya ve dekorla doldurun!',
+        'heading_fill_spaces' => 'Alanları doldur modumuzla boş odalarınızı döşeyip dekore edin. En yeni yapay zeka teknolojisini kullanan bu araç, boş alanları zevkinize uygun, şık mekanlara dönüştürür. İster oturma odası, ister yatak odası, ister bahçe terası tasarlayın, Alanları doldur modu en uygun mobilya ve dekoru saniyeler içinde ekler.',
+
+
+        'heading_title_color_texture' => 'Yapay zeka destekli renk ve doku özelleştirme',
+        'heading_color_texture' => 'Görselinizin bütünlüğünü koruyarak belirli tasarım öğelerinin rengine ve dokusuna ince ayar yapın. Bu yapay zeka modeliyle iç ve dış mekanlarda mobilya, duvar ve dekor üzerinde farklı renk, doku ve malzemeler deneyebilirsiniz. Gerçekten kişisel sonuçlar için zengin hazır seçeneklerimizi özel talimatlarınızla birleştirin.',
+];

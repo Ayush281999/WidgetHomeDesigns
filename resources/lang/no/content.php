@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Redesign',
+        'precision' => 'Presisjon+',
+        'fill_spaces' => 'Fyll rom',
+        'decor_staging' => 'Dekorstyling',
+        'colors_and_textures' => 'Farger og teksturer',
+        'paint_visualizer' => 'Malingsvisualisering',
+        'furniture_removal' => 'Fjern møbler',
+        'virtual_staging' => 'Virtuell styling',
+        'sky_colors' => 'Himmelfarger',
+        'sketch_to_render' => 'Skisse til rendering',
+
+        'upload_image' => 'Last opp bilde',
+
+        'select_what_to_edit' => 'Velg hva du vil redigere',
+
+        'customise_and_generate' => 'Tilpass og generer',
+
+        'upload_your_image' => 'Last opp bildet ditt',
+
+        'drag_and_drop_your_image_here' => 'Dra og slipp bildet ditt her',
+
+        'select_what_you_want_to_generate' => 'Velg hva du vil generere',
+        'select_design_style' => 'Velg designstil',
+        'select_mode_type' => 'Velg modustype',
+
+        'interior' => 'Interiør',
+        'exterior' => 'Eksteriør',
+        'garden' => 'Hage',
+        'living_room' => 'Stue',
+        'bedroom' => 'Soverom',
+        'bathroom' => 'Bad',
+        'kitchen' => 'Kjøkken',
+        'modern' => 'Moderne',
+        'city' => 'By',
+        'luxury' => 'Luksus',
+        'mediterranean' => 'Middelhavsstil',
+        'international' => 'Internasjonal',
+        'moody_colors' => 'Stemningsfulle farger',
+        'perfect_redesign' => 'Perfekt redesign',
+        'beautiful_redesign' => 'Vakkert redesign',
+        'creative_redesign' => 'Kreativt redesign',
+        'eclectic' => 'Eklektisk',
+        'contemporary' => 'Nåtidig',
+        'transitional' => 'Overgangsstil',
+        'scandinavian' => 'Skandinavisk',
+        'backyard' => 'Bakhage',
+        'patio' => 'Uteplass',
+        'terrace' => 'Terrasse',
+        'front_yard' => 'Forhage',
+
+        'design_style_text' => 'Designstil',
+        'room_type_text' => 'Romtype',
+        'mode_type_text' => 'Modustype',
+        'download_text' => 'Last ned',
+        'house_angle_text' => 'Husvinkel',
+        'garden_type_text' => 'Hagetype',
+        'no_designs_text' => 'Fant ingen design i denne delen.',
+        'show_text' => 'Vis',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Behold bygningselementer',
+        'ai_intervention' => 'KI-påvirkning',
+        'intervention_very_low' => 'Svært lav',
+        'intervention_low' => 'Lav',
+        'intervention_medium' => 'Middels',
+        'intervention_extreme' => 'Ekstrem',
+        'generate_new_designs' => 'Generer nye design',
+        'preset_prompt_text' => 'Skriv dine egne instruksjoner nedenfor, så tar KI-en vår hensyn til dem når designene dine genereres:',
+        'custom_inst_placeholder' => 'f.eks. En stilren stue med svarte og gule teksturer og et salongbord i hardtre.',
+        'custom_inst_placeholder_pricion' => 'f.eks. Skandinavisk spisestue, vakker, hvite farger',
+        'our_preset_settings' => 'Våre standardinnstillinger',
+        'your_custom_settings' => 'Dine egne innstillinger',
+        'select_house_angle' => 'Velg husvinkel',
+        'side_of_house' => 'Siden av huset',
+        'front_of_house' => 'Forsiden av huset',
+        'back_of_house' => 'Baksiden av huset',
+        'select_room_type' => 'Velg romtype',
+        'latest_designs' => 'Nyeste design',
+        'latest_designs_info' => 'Se de nyeste designene dine nedenfor, og lagre dem i prosjekter eller favoritter.',
+        'select_garden_type' => 'Velg hagetype',
+        'view_all' => 'Vis alle',
+        'change_weather' => 'Endre vær',
+        'change_sky_colors' => 'Endre himmelfarge til:',
+        'sunshine' => 'Solskinn',
+        'rainy' => 'Regn',
+        'cloudy' => 'Overskyet',
+        'clear_sky' => 'Klar himmel',
+        'windy' => 'Vind',
+        'dawn' => 'Daggry',
+        'dusk' => 'Skumring',
+        'twilight' => 'Tussmørke',
+        'sunny' => 'Sol',
+        'night' => 'Natt',
+
+        'select_automatically' => 'Velg automatisk',
+        'select_manually' => 'Velg manuelt',
+        'select_manually_text' => 'Velg objekter automatisk',
+        'select_manually_content' => 'Velg objekter automatisk eller manuelt, eller kombiner begge metodene.',
+        'continue_text' => 'Fortsett',
+        'brush_edit_manually_content' => 'Rediger manuelt med penselen',
+        'remove_masking' => 'Fjern maske',
+        'add_masking' => 'Legg til maske',
+        'circle_brush' => 'Rund pensel',
+        'square_brush' => 'Firkantet pensel',
+        'clear_all' => 'Fjern alt',
+        'ai_strength' => 'KI-styrke',
+        'standard_paints' => 'Standardmaling',
+        'custom_paints' => 'Egen maling',
+        'custom_color_image' => 'Eget fargebilde',
+        'color_list_text' => 'Velg en malingsfarge fra listen:',
+        'color_picker_text' => 'Klikk for å åpne fargevelgeren:',
+        'color_picker_placeholder' => 'Ingen farge valgt',
+        'upload_paint_sample' => 'Last opp malingsprøve (.jpeg, .png)',
+        'select_elements_to_remove' => 'Velg elementer som skal fjernes',
+        'preset_colors' => 'Standardfarger',
+        'custom_colors' => 'Egne farger',
+        'what_change_text' => 'Hva vil du endre?',
+        'color' => 'Farge',
+        'material' => 'Materiale',
+        'color_Selection_text' => 'Velg en farge fra listen:',
+        'texture_Selection_text' => 'Velg en tekstur fra listen:',
+        'fabrics' => 'Stoffer',
+        'glass' => 'Glass',
+        'wood' => 'Tre',
+        'stone' => 'Stein',
+        'metal' => 'Metall',
+        'ceramics_and_porcelain' => 'Keramikk og porselen',
+        'plastics_and_polymers' => 'Plast og polymerer',
+        'paper_and_cardboard' => 'Papir og papp',
+        'natural_fibers' => 'Naturfibre',
+        'composite_materials' => 'Komposittmaterialer',
+        'select_material_types' => 'Velg materialtyper',
+        'select_exterior_materials' => 'Velg eksteriørmaterialer',
+        'facade' => 'Fasade',
+        'roofing' => 'Tak',
+        'decking_and_walkways' => 'Terrassegulv og gangveier',
+        'outdoor_fixtures_and_accents' => 'Uteinventar og detaljer',
+        'select_garden_materials' => 'Velg hagematerialer',
+        'ground_cover_materials' => 'Bunndekkematerialer',
+        'planters_and_edging' => 'Plantekasser og kanter',
+        'outdoor_furniture_and_decor' => 'Hagemøbler og pynt',
+        'water_features_and_structures' => 'Vannelementer og konstruksjoner',
+        'lighting' => 'Belysning',
+        'white_chalk_paint' => 'Hvit krittmaling',
+        'custom_textures' => 'Egne teksturer',
+        'preset_textures' => 'Standardteksturer',
+        'placholder_Orange_peel_text' => 'Vegg med appelsinskallstruktur',
+
+
+        'right_tip_redesign_first' => 'Klikk på «Dine egne innstillinger» for å gi KI-en vår spesifikke instruksjoner.',
+        'right_tip_redesign_second' => 'I Vakkert redesign lager KI-en vår raske og vakre resultater, men har mindre frihet til å legge til eller fjerne objekter.',
+        'right_tip_redesign_third' => 'Bruk modusen Skisse til rendering for å gjøre enkle tegninger om til fotorealistiske renderinger.',
+
+
+        'right_tip_virtual_staging_first' => 'Styr graden av kreativitet med glidebryteren KI-påvirkning. Velg et lavere nivå for små endringer og et høyere nivå for dristige, nyskapende design.',
+        'right_tip_virtual_staging_second' => 'Legg til spesifikke instruksjoner i menyen «Flere instruksjoner» for å tilpasse KI-ens redesign, for eksempel «Heng moderne kunst på veggene» eller «Bytt ut teppet med et minimalistisk design».',
+        'right_tip_virtual_staging_third' => 'Start med verktøyet Redesign for å gjøre overordnede endringer, og finjuster deretter detaljene med Presisjon+. Bytt enkelt mellom verktøyene med knappen «Rediger» i galleriet.',
+
+
+        'right_tip_sky_color_first' => 'KI-en finner og markerer automatisk himmelen i bildet, slik at redigeringen går raskt og smidig. Du trenger ikke å markere noe manuelt!',
+        'right_tip_sky_color_second' => 'Velg blant ulike værforhold, som sol, skyer, storm, solnedgang eller soloppgang, for å endre stemningen i bildet.',
+        'right_tip_sky_color_third' => 'KI-en vår endrer ikke himmel som er synlig gjennom vinduer på bilder tatt innendørs.',
+
+
+        'right_tip_sketch_render_first' => 'Start med å laste opp en tydelig skisse eller tegning.',
+        'right_tip_sketch_render_second' => 'Velg ønsket stil og innstillinger.',
+        'right_tip_sketch_render_third' => 'Klikk på Generer og se designet ditt komme til live!',
+
+        'right_tip_pricision_first' => 'Bruk den automatiske markeringen, og finjuster deretter med den manuelle penselen.',
+        'right_tip_pricision_second' => 'Klikk på «Finjuster manuelt» for å justere størrelsen, formen og virkemåten til penselen.',
+        'right_tip_pricision_third' => 'Marker bare området du vil endre. KI-en vår ser bort fra områder som ikke er markert.',
+
+        'right_tip_paint_visualizer_first' => 'Marker automatisk eller manuelt områdene du vil male over.',
+        'right_tip_paint_visualizer_second' => 'Velg en av standardfargene våre, bruk fargevelgeren eller last opp et bilde med fargeprøven din.',
+        'right_tip_paint_visualizer_third' => 'Marker så nøyaktig som mulig for best resultat',
+
+        'right_tip_furniture_removal_first' => 'Marker møblene eller pynten du vil fjerne.',
+        'right_tip_furniture_removal_second' => 'Vil du fjerne alt? Marker alt unntatt bygningselementer og vinduer.',
+        'right_tip_furniture_removal_third' => 'Vil du bare rydde bort noe bestemt? Marker kun gjenstanden du vil fjerne.',
+
+        'right_tip_fill_spaces_first' => 'Bruk den automatiske markeringen, og finjuster deretter med den manuelle penselen.',
+        'right_tip_fill_spaces_second' => 'Klikk på «Finjuster manuelt» for å justere størrelsen, formen og virkemåten til penselen.',
+        'right_tip_fill_spaces_third' => 'Marker bare området du vil endre. KI-en vår ser bort fra områder som ikke er markert.',
+
+        'right_tip_color_texture_first' => 'Marker manuelt eller automatisk objektet du vil endre.',
+        'right_tip_color_texture_second' => 'Med denne KI-modellen kan du endre farge eller tekstur på alle objekter, inne og ute.',
+        'right_tip_color_texture_third' => 'Du kan legge til egne farger eller teksturer ved å klikke på «Egne farger» eller «Egne teksturer».',
+
+        'or_click_here_to_upload' => 'Eller klikk her for å laste opp',
+
+        'heading_title_redesign' => 'Gi rommet nytt design på et øyeblikk!',
+        'heading_redesign' => 'Redesign-modusen vår er ideell for raske forvandlinger og gir deg en enkel løsning for et friskt nytt uttrykk uten styr. Velg mellom tre dynamiske undertyper – Kreativt redesign, Vakkert redesign og Skisse til rendering – og gi nytt liv til interiøret, fasaden, hagen eller uteplassen.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Endre været på et øyeblikk med KI!',
+        'heading_sky_color' => 'Løft eksteriørbildene dine med verktøyet Himmelfarger. Det er perfekt for fotografer, eiendomsmeglere og designere som enkelt vil justere himmelen og været i bildene og skape den rette stemningen. Velg en av de 10 værmodusene, og la KI-en vår gjøre resten.',
+
+
+        'heading_title_sketch_to_render' => 'Gjør skissene dine om til fotorealistiske design på et øyeblikk med KI',
+        'heading_sketch_to_render' => 'Forvandle håndtegnede skisser til imponerende, fotorealistiske design med presisjonen til KI.',
+
+
+        'heading_title_precision' => 'Forvandle rom med full presisjon!',
+        'heading_precision' => 'Gjør målrettede endringer i bestemte deler av rommet, og behold alt annet som det er. Enten det gjelder et rom, en fasade eller en del av hagen, lar Presisjon+ deg endre valgte deler nøyaktig, raskt og enkelt.',
+
+
+        'heading_title_paint_visualizer' => 'Endre veggfarge på et øyeblikk!',
+        'heading_paint_visualizer' => 'Gi interiøret og eksteriøret et nytt uttrykk med verktøyet Malingsvisualisering. Endre enkelt malingsfargen på en hvilken som helst vegg, inne eller ute, med standardvalgene våre eller farger du laster opp selv.',
+
+
+        'heading_title_furniture_removal' => 'Tøm rommet med ett klikk!',
+        'heading_furniture_removal' => 'Med denne modusen kan du raskt rydde og tømme rom, så du får et blankt lerret for designideene dine. Du kan også fjerne enkeltobjekter med presisjon. Enten det er en gammel sofa, et feilplassert bord eller noe annet uønsket, fjerner KI-en vår det sømløst og bevarer viktige elementer som vinduer og bygningsdeler.',
+
+
+        'heading_title_fill_spaces' => 'Fyll tomme rom med møbler og pynt!',
+        'heading_fill_spaces' => 'Møbler og innred de tomme rommene dine med modusen Fyll rom. Verktøyet bruker den nyeste KI-teknologien til å gjøre tomme områder om til vakkert innredede rom etter din smak. Enten du skal innrede en tom stue, et soverom eller en uteplass, legger Fyll rom til de perfekte møblene og pynten på sekunder.',
+
+
+        'heading_title_color_texture' => 'KI-drevet tilpasning av farger og teksturer',
+        'heading_color_texture' => 'Finjuster farge og tekstur på bestemte designelementer, og bevar helheten i bildet. Med denne KI-modellen kan du eksperimentere med farger, teksturer og materialer på møbler, vegger og pynt, både inne og ute. Kombiner de mange standardvalgene våre med dine egne instruksjoner for et virkelig personlig resultat.',
+];

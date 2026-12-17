@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Reamenajare',
+        'precision' => 'Precizie+',
+        'fill_spaces' => 'Completare spații',
+        'decor_staging' => 'Decorare',
+        'colors_and_textures' => 'Culori și texturi',
+        'paint_visualizer' => 'Vizualizator vopsea',
+        'furniture_removal' => 'Eliminare mobilier',
+        'virtual_staging' => 'Amenajare virtuală',
+        'sky_colors' => 'Culorile cerului',
+        'sketch_to_render' => 'Schiță în randare',
+
+        'upload_image' => 'Încărcați imaginea',
+
+        'select_what_to_edit' => 'Selectați ce doriți să editați',
+
+        'customise_and_generate' => 'Personalizați și generați',
+
+        'upload_your_image' => 'Încărcați imaginea dvs.',
+
+        'drag_and_drop_your_image_here' => 'Trageți și plasați imaginea aici',
+
+        'select_what_you_want_to_generate' => 'Selectați ce doriți să generați',
+        'select_design_style' => 'Selectați stilul de design',
+        'select_mode_type' => 'Selectați tipul de mod',
+
+        'interior' => 'Interior',
+        'exterior' => 'Exterior',
+        'garden' => 'Grădină',
+        'living_room' => 'Living',
+        'bedroom' => 'Dormitor',
+        'bathroom' => 'Baie',
+        'kitchen' => 'Bucătărie',
+        'modern' => 'Modern',
+        'city' => 'Urban',
+        'luxury' => 'Lux',
+        'mediterranean' => 'Mediteranean',
+        'international' => 'Internațional',
+        'moody_colors' => 'Culori dramatice',
+        'perfect_redesign' => 'Reamenajare perfectă',
+        'beautiful_redesign' => 'Reamenajare frumoasă',
+        'creative_redesign' => 'Reamenajare creativă',
+        'eclectic' => 'Eclectic',
+        'contemporary' => 'Contemporan',
+        'transitional' => 'De tranziție',
+        'scandinavian' => 'Scandinav',
+        'backyard' => 'Curte din spate',
+        'patio' => 'Patio',
+        'terrace' => 'Terasă',
+        'front_yard' => 'Curte din față',
+
+        'design_style_text' => 'Stil de design',
+        'room_type_text' => 'Tip de cameră',
+        'mode_type_text' => 'Tip de mod',
+        'download_text' => 'Descărcați',
+        'house_angle_text' => 'Unghiul casei',
+        'garden_type_text' => 'Tip de grădină',
+        'no_designs_text' => 'Niciun design găsit în această secțiune.',
+        'show_text' => 'Afișați',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Păstrați elementele structurale',
+        'ai_intervention' => 'Intervenție AI',
+        'intervention_very_low' => 'Foarte redusă',
+        'intervention_low' => 'Redusă',
+        'intervention_medium' => 'Medie',
+        'intervention_extreme' => 'Extremă',
+        'generate_new_designs' => 'Generați designuri noi',
+        'preset_prompt_text' => 'Scrieți mai jos instrucțiunile dvs., iar AI-ul nostru va ține cont de ele la generarea designurilor:',
+        'custom_inst_placeholder' => 'de ex. Un living cu aspect curat, cu texturi negre și galbene și o măsuță de cafea din lemn de esență tare.',
+        'custom_inst_placeholder_pricion' => 'de ex. Sufragerie în stil scandinav, frumoasă, culori albe',
+        'our_preset_settings' => 'Setările noastre presetate',
+        'your_custom_settings' => 'Setările dvs. personalizate',
+        'select_house_angle' => 'Selectați unghiul casei',
+        'side_of_house' => 'Lateralul casei',
+        'front_of_house' => 'Fața casei',
+        'back_of_house' => 'Spatele casei',
+        'select_room_type' => 'Selectați tipul de cameră',
+        'latest_designs' => 'Cele mai recente designuri',
+        'latest_designs_info' => 'Vedeți mai jos cele mai recente designuri și salvați-le în proiecte sau la favorite.',
+        'select_garden_type' => 'Selectați tipul de grădină',
+        'view_all' => 'Vedeți tot',
+        'change_weather' => 'Schimbați vremea',
+        'change_sky_colors' => 'Schimbați culorile cerului în:',
+        'sunshine' => 'Lumina soarelui',
+        'rainy' => 'Ploios',
+        'cloudy' => 'Înnorat',
+        'clear_sky' => 'Cer senin',
+        'windy' => 'Vântos',
+        'dawn' => 'Zori',
+        'dusk' => 'Amurg',
+        'twilight' => 'Crepuscul',
+        'sunny' => 'Însorit',
+        'night' => 'Noapte',
+
+        'select_automatically' => 'Selectare automată',
+        'select_manually' => 'Selectare manuală',
+        'select_manually_text' => 'Selectați automat obiectele',
+        'select_manually_content' => 'Selectați obiectele automat sau manual ori combinați ambele metode.',
+        'continue_text' => 'Continuați',
+        'brush_edit_manually_content' => 'Editați manual cu pensula',
+        'remove_masking' => 'Eliminați masca',
+        'add_masking' => 'Adăugați o mască',
+        'circle_brush' => 'Pensulă rotundă',
+        'square_brush' => 'Pensulă pătrată',
+        'clear_all' => 'Ștergeți tot',
+        'ai_strength' => 'Intensitate AI',
+        'standard_paints' => 'Vopsele standard',
+        'custom_paints' => 'Vopsele personalizate',
+        'custom_color_image' => 'Imagine cu culoarea dvs.',
+        'color_list_text' => 'Selectați o culoare de vopsea din listă:',
+        'color_picker_text' => 'Faceți clic pentru selectorul de culori:',
+        'color_picker_placeholder' => 'Nicio culoare selectată',
+        'upload_paint_sample' => 'Încărcați o mostră de vopsea (.jpeg, .png)',
+        'select_elements_to_remove' => 'Selectați elementele de eliminat',
+        'preset_colors' => 'Culori presetate',
+        'custom_colors' => 'Culori personalizate',
+        'what_change_text' => 'Ce doriți să schimbați?',
+        'color' => 'Culoare',
+        'material' => 'Material',
+        'color_Selection_text' => 'Selectați o culoare din listă:',
+        'texture_Selection_text' => 'Alegeți o textură din listă:',
+        'fabrics' => 'Țesături',
+        'glass' => 'Sticlă',
+        'wood' => 'Lemn',
+        'stone' => 'Piatră',
+        'metal' => 'Metal',
+        'ceramics_and_porcelain' => 'Ceramică și porțelan',
+        'plastics_and_polymers' => 'Plastic și polimeri',
+        'paper_and_cardboard' => 'Hârtie și carton',
+        'natural_fibers' => 'Fibre naturale',
+        'composite_materials' => 'Materiale compozite',
+        'select_material_types' => 'Selectați tipurile de material',
+        'select_exterior_materials' => 'Selectați materialele de exterior',
+        'facade' => 'Fațadă',
+        'roofing' => 'Acoperiș',
+        'decking_and_walkways' => 'Deckuri și alei',
+        'outdoor_fixtures_and_accents' => 'Accesorii și accente de exterior',
+        'select_garden_materials' => 'Selectați materialele de grădină',
+        'ground_cover_materials' => 'Materiale de acoperire a solului',
+        'planters_and_edging' => 'Jardiniere și borduri',
+        'outdoor_furniture_and_decor' => 'Mobilier și decor de exterior',
+        'water_features_and_structures' => 'Elemente și structuri de apă',
+        'lighting' => 'Iluminat',
+        'white_chalk_paint' => 'Vopsea cretă albă',
+        'custom_textures' => 'Texturi personalizate',
+        'preset_textures' => 'Texturi presetate',
+        'placholder_Orange_peel_text' => 'Perete cu textură coajă de portocală',
+
+
+        'right_tip_redesign_first' => 'Faceți clic pe „Setările dvs. personalizate” pentru a-i da AI-ului nostru instrucțiuni specifice.',
+        'right_tip_redesign_second' => 'În modul Reamenajare frumoasă, AI-ul nostru generează rezultate rapide și frumoase, dar are mai puțină libertate de a adăuga sau elimina obiecte.',
+        'right_tip_redesign_third' => 'Folosiți modul Schiță în randare pentru a transforma desenele brute în randări fotorealiste.',
+
+
+        'right_tip_virtual_staging_first' => 'Folosiți cursorul Intervenție AI pentru a controla nivelul de creativitate. Pentru schimbări subtile, setați-l mai jos; pentru designuri îndrăznețe și inovatoare, mutați-l mai sus.',
+        'right_tip_virtual_staging_second' => 'Adăugați instrucțiuni specifice în meniul „Instrucțiuni suplimentare” pentru a ghida reamenajarea, de exemplu „Adaugă artă modernă pe pereți” sau „Înlocuiește covorul cu un design minimalist”.',
+        'right_tip_virtual_staging_third' => 'Începeți cu instrumentul Reamenajare pentru schimbări generale, apoi folosiți Precizie+ pentru a ajusta detaliile. Treceți ușor de la un instrument la altul cu butonul „Editați” din galerie.',
+
+
+        'right_tip_sky_color_first' => 'AI-ul identifică și selectează automat cerul din imaginea dvs., pentru o editare ușoară și eficientă. Nu este nevoie de selectare manuală!',
+        'right_tip_sky_color_second' => 'Alegeți dintre diverse condiții meteo, cum ar fi însorit, înnorat, furtunos, apus sau răsărit, pentru a transforma atmosfera din imagine.',
+        'right_tip_sky_color_third' => 'AI-ul nostru nu modifică cerul vizibil prin ferestre în fotografiile făcute din interior.',
+
+
+        'right_tip_sketch_render_first' => 'Începeți prin a încărca o schiță sau un desen clar.',
+        'right_tip_sketch_render_second' => 'Alegeți stilul și setările preferate.',
+        'right_tip_sketch_render_third' => 'Faceți clic pe Generați și vedeți cum prinde viață designul dvs.!',
+
+        'right_tip_pricision_first' => 'Folosiți selectarea automată, apoi ajustați selecția cu pensula manuală.',
+        'right_tip_pricision_second' => 'Faceți clic pe „Rafinați manual” pentru a ajusta dimensiunea, forma și comportamentul pensulei.',
+        'right_tip_pricision_third' => 'Selectați doar zona pe care doriți să o schimbați. AI-ul nostru va ignora zonele neselectate.',
+
+        'right_tip_paint_visualizer_first' => 'Folosiți Selectare automată sau Selectare manuală pentru a alege zonele pe care doriți să le vopsiți.',
+        'right_tip_paint_visualizer_second' => 'Alegeți o culoare presetată, folosiți selectorul de culori sau încărcați o imagine cu mostra de culoare.',
+        'right_tip_paint_visualizer_third' => 'Pentru cele mai bune rezultate, selecția trebuie să fie cât mai precisă',
+
+        'right_tip_furniture_removal_first' => 'Selectați piesele de mobilier sau decor pe care doriți să le eliminați.',
+        'right_tip_furniture_removal_second' => 'Doriți o eliminare completă? Selectați totul, în afară de elementele structurale și ferestre.',
+        'right_tip_furniture_removal_third' => 'Dacă doriți să eliminați doar anumite lucruri, selectați numai obiectul pe care vreți să îl ștergeți.',
+
+        'right_tip_fill_spaces_first' => 'Folosiți selectarea automată, apoi ajustați selecția cu pensula manuală.',
+        'right_tip_fill_spaces_second' => 'Faceți clic pe „Rafinați manual” pentru a ajusta dimensiunea, forma și comportamentul pensulei.',
+        'right_tip_fill_spaces_third' => 'Selectați doar zona pe care doriți să o schimbați. AI-ul nostru va ignora zonele neselectate.',
+
+        'right_tip_color_texture_first' => 'Folosiți selectarea manuală sau automată pentru a alege obiectul pe care doriți să îl schimbați.',
+        'right_tip_color_texture_second' => 'Cu acest model AI puteți schimba culoarea sau textura oricărui obiect de interior sau exterior.',
+        'right_tip_color_texture_third' => 'Puteți adăuga propriile culori sau texturi făcând clic pe „Culori personalizate” sau „Texturi personalizate”.',
+
+        'or_click_here_to_upload' => 'Sau faceți clic aici pentru a încărca',
+
+        'heading_title_redesign' => 'Reamenajați-vă spațiul instantaneu!',
+        'heading_redesign' => 'Ideal pentru transformări rapide, modul Reamenajare este o soluție simplă pentru un aspect nou, fără bătăi de cap. Alegeți dintre trei subtipuri – Reamenajare creativă, Reamenajare frumoasă și Schiță în randare – și dați o nouă viață interioarelor, exterioarelor, grădinilor sau teraselor.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Schimbați vremea instantaneu cu AI!',
+        'heading_sky_color' => 'Puneți în valoare imaginile de exterior cu instrumentul Culorile cerului. Perfect pentru fotografi, agenți imobiliari și designeri, vă permite să ajustați ușor cerul și vremea din imagini și să creați atmosfera potrivită. Alegeți unul dintre cele 10 moduri meteo și lăsați restul în seama AI-ului nostru.',
+
+
+        'heading_title_sketch_to_render' => 'Transformați schițele în designuri fotorealiste instantaneu, cu AI',
+        'heading_sketch_to_render' => 'Transformați schițele desenate de mână în designuri fotorealiste uimitoare, cu precizia AI-ului.',
+
+
+        'heading_title_precision' => 'Transformați spațiile cu precizie maximă!',
+        'heading_precision' => 'Faceți modificări doar în anumite zone ale spațiului și păstrați restul intact. Fie că este vorba de o cameră, o fațadă sau o parte din grădină, Precizie+ vă permite să modificați exact porțiunile selectate, rapid și ușor.',
+
+
+        'heading_title_paint_visualizer' => 'Schimbați culoarea pereților instantaneu!',
+        'heading_paint_visualizer' => 'Transformați aspectul și atmosfera interioarelor și exterioarelor cu instrumentul Vizualizator vopsea. Schimbați ușor culoarea oricărui perete, interior sau exterior, folosind opțiunile presetate sau culorile încărcate de dvs.',
+
+
+        'heading_title_furniture_removal' => 'Eliberați-vă spațiul cu un clic!',
+        'heading_furniture_removal' => 'Acest mod vă permite să degajați și să goliți rapid camerele, oferind o bază curată pentru ideile dvs. de design. Pe lângă golirea camerelor, instrumentul elimină cu precizie și obiecte anume. Fie că este o canapea veche, o masă nepotrivită sau alt obiect nedorit, AI-ul nostru îl elimină fără urme, păstrând intacte ferestrele și elementele structurale.',
+
+
+        'heading_title_fill_spaces' => 'Umpleți spațiile goale cu mobilier și decor!',
+        'heading_fill_spaces' => 'Mobilați și decorați camerele goale cu modul Completare spații. Cu AI de ultimă generație, acest instrument transformă zonele goale în spații frumos amenajate, pe gustul dvs. Fie că amenajați un living, un dormitor sau un patio gol, Completare spații adaugă mobilierul și decorul perfect în câteva secunde.',
+
+
+        'heading_title_color_texture' => 'Personalizare de culori și texturi cu AI',
+        'heading_color_texture' => 'Ajustați culoarea și textura anumitor elemente, păstrând intactă imaginea de ansamblu. Acest model AI vă permite să experimentați cu diverse culori, texturi și materiale pentru mobilier, pereți și decor, la interior și la exterior. Combinați numeroasele noastre presetări cu instrucțiunile dvs. pentru rezultate cu adevărat personalizate.',
+];

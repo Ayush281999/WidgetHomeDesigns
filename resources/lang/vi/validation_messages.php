@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Rất tiếc! Bạn chưa tải ảnh kết cấu lên hoặc chưa chọn màu trong bảng chọn màu',
+    'masked_image' => 'Rất tiếc! Bạn chưa đánh dấu vùng chọn trên ảnh trước khi gửi!',
+    'upload_textture_image' => 'Rất tiếc! Bạn chưa tải ảnh kết cấu lên.',
+    'main_image_missing' => 'Thiếu ảnh chính, vui lòng tải ảnh chính lên',
+    'select_room_type' => 'Rất tiếc! Bạn chưa chọn loại phòng.',
+    'select_house_angle' => 'Rất tiếc! Bạn chưa chọn góc nhà.',
+    'select_garden_type' => 'Rất tiếc! Bạn chưa chọn loại vườn.',
+    'select_design_style' => 'Rất tiếc! Bạn chưa chọn phong cách thiết kế.',
+    'select_mode_type' => 'Rất tiếc! Bạn chưa chọn loại chế độ.',
+    'upload_custom_element' => 'Vui lòng tải lên thành phần tùy chỉnh để tiếp tục.',
+    'select_sky_Color' => 'Rất tiếc! Bạn chưa chọn màu bầu trời.',
+    'select_material_type' => 'Rất tiếc! Bạn chưa chọn loại vật liệu.',
+    'select_one_custom_element' => 'Rất tiếc! Vui lòng thêm ít nhất 1 thành phần tùy chỉnh để tiếp tục.',
+    'no_image_merge' => 'Không có ảnh để ghép.',
+    'select_more_image' => 'Rất tiếc! Vui lòng chọn một hoặc nhiều ảnh để dùng tính năng này.',
+    'upload_image' => 'Rất tiếc! Bạn chưa tải ảnh nào lên.',
+    'allowed_extension' => 'Rất tiếc! Chỉ chấp nhận tệp jpeg, jpg và png.',
+    'min_size_text' => 'Rất tiếc! Kích thước tối thiểu phải là',
+    'update_prompts' => 'Rất tiếc! Bạn chưa thêm câu lệnh.',
+    'no_furniture_found' => 'Không tìm thấy nội thất. Vui lòng thử lại.',
+    'find_similar_product' => 'Nhấn nút “Lấy sản phẩm” để tìm sản phẩm tương tự.',
+    'select_image_type' => 'Rất tiếc! Bạn chưa chọn loại ảnh.',
+
+];

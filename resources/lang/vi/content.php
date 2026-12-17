@@ -1,0 +1,227 @@
+<?php
+
+return [
+        'redesign' => 'Thiết kế lại',
+        'precision' => 'Chính xác+',
+        'fill_spaces' => 'Lấp đầy không gian',
+        'decor_staging' => 'Bài trí nội thất',
+        'colors_and_textures' => 'Màu sắc & kết cấu',
+        'paint_visualizer' => 'Phối màu sơn',
+        'furniture_removal' => 'Xóa nội thất',
+        'virtual_staging' => 'Bài trí ảo',
+        'sky_colors' => 'Màu bầu trời',
+        'sketch_to_render' => 'Phác thảo thành phối cảnh',
+
+        'upload_image' => 'Tải ảnh lên',
+
+        'select_what_to_edit' => 'Chọn phần cần chỉnh sửa',
+
+        'customise_and_generate' => 'Tùy chỉnh và tạo',
+
+        'upload_your_image' => 'Tải ảnh của bạn lên',
+
+        'drag_and_drop_your_image_here' => 'Kéo và thả ảnh vào đây',
+
+        'select_what_you_want_to_generate' => 'Chọn nội dung muốn tạo',
+        'select_design_style' => 'Chọn phong cách thiết kế',
+        'select_mode_type' => 'Chọn loại chế độ',
+
+        'interior' => 'Nội thất',
+        'exterior' => 'Ngoại thất',
+        'garden' => 'Sân vườn',
+        'living_room' => 'Phòng khách',
+        'bedroom' => 'Phòng ngủ',
+        'bathroom' => 'Phòng tắm',
+        'kitchen' => 'Nhà bếp',
+        'modern' => 'Hiện đại',
+        'city' => 'Thành thị',
+        'luxury' => 'Sang trọng',
+        'mediterranean' => 'Địa Trung Hải',
+        'international' => 'Quốc tế',
+        'moody_colors' => 'Màu trầm',
+        'perfect_redesign' => 'Thiết kế lại hoàn hảo',
+        'beautiful_redesign' => 'Thiết kế lại đẹp mắt',
+        'creative_redesign' => 'Thiết kế lại sáng tạo',
+        'eclectic' => 'Chiết trung',
+        'contemporary' => 'Đương đại',
+        'transitional' => 'Chuyển tiếp',
+        'scandinavian' => 'Scandinavia',
+        'backyard' => 'Sân sau',
+        'patio' => 'Sân hiên',
+        'terrace' => 'Sân thượng',
+        'front_yard' => 'Sân trước',
+
+        'design_style_text' => 'Phong cách thiết kế',
+        'room_type_text' => 'Loại phòng',
+        'mode_type_text' => 'Loại chế độ',
+        'download_text' => 'Tải xuống',
+        'house_angle_text' => 'Góc nhà',
+        'garden_type_text' => 'Loại vườn',
+        'no_designs_text' => 'Không tìm thấy thiết kế nào trong mục này.',
+        'show_text' => 'Hiện',
+        'hd_text' => 'HD',
+
+        'keep_structural_elements' => 'Giữ nguyên kết cấu công trình',
+        'ai_intervention' => 'Mức can thiệp AI',
+        'intervention_very_low' => 'Rất thấp',
+        'intervention_low' => 'Thấp',
+        'intervention_medium' => 'Trung bình',
+        'intervention_extreme' => 'Cực cao',
+        'generate_new_designs' => 'Tạo thiết kế mới',
+        'preset_prompt_text' => 'Nhập hướng dẫn tùy chỉnh bên dưới để AI áp dụng khi tạo thiết kế:',
+        'custom_inst_placeholder' => 'VD: Phòng khách gọn gàng với kết cấu màu đen và vàng cùng bàn cà phê bằng gỗ cứng.',
+        'custom_inst_placeholder_pricion' => 'VD: Phòng ăn kiểu Scandinavia, đẹp, màu trắng',
+        'our_preset_settings' => 'Cài đặt có sẵn',
+        'your_custom_settings' => 'Cài đặt tùy chỉnh',
+        'select_house_angle' => 'Chọn góc nhà',
+        'side_of_house' => 'Mặt bên nhà',
+        'front_of_house' => 'Mặt trước nhà',
+        'back_of_house' => 'Mặt sau nhà',
+        'select_room_type' => 'Chọn loại phòng',
+        'latest_designs' => 'Thiết kế mới nhất',
+        'latest_designs_info' => 'Xem các thiết kế mới nhất bên dưới và lưu vào dự án hoặc mục yêu thích.',
+        'select_garden_type' => 'Chọn loại vườn',
+        'view_all' => 'Xem tất cả',
+        'change_weather' => 'Đổi thời tiết',
+        'change_sky_colors' => 'Đổi màu bầu trời thành:',
+        'sunshine' => 'Nắng rực rỡ',
+        'rainy' => 'Mưa',
+        'cloudy' => 'Nhiều mây',
+        'clear_sky' => 'Trời quang',
+        'windy' => 'Nhiều gió',
+        'dawn' => 'Bình minh',
+        'dusk' => 'Hoàng hôn',
+        'twilight' => 'Chạng vạng',
+        'sunny' => 'Nắng',
+        'night' => 'Ban đêm',
+
+        'select_automatically' => 'Chọn tự động',
+        'select_manually' => 'Chọn thủ công',
+        'select_manually_text' => 'Tự động chọn đối tượng',
+        'select_manually_content' => 'Chọn đối tượng tự động hoặc thủ công, có thể kết hợp cả hai cách.',
+        'continue_text' => 'Tiếp tục',
+        'brush_edit_manually_content' => 'Chỉnh sửa thủ công bằng cọ',
+        'remove_masking' => 'Xóa vùng chọn',
+        'add_masking' => 'Thêm vùng chọn',
+        'circle_brush' => 'Cọ tròn',
+        'square_brush' => 'Cọ vuông',
+        'clear_all' => 'Xóa tất cả',
+        'ai_strength' => 'Cường độ AI',
+        'standard_paints' => 'Sơn tiêu chuẩn',
+        'custom_paints' => 'Sơn tùy chỉnh',
+        'custom_color_image' => 'Ảnh màu tùy chỉnh',
+        'color_list_text' => 'Chọn màu sơn trong danh sách:',
+        'color_picker_text' => 'Nhấp để mở bảng chọn màu:',
+        'color_picker_placeholder' => 'Chưa chọn màu',
+        'upload_paint_sample' => 'Tải mẫu sơn lên (.jpeg, .png)',
+        'select_elements_to_remove' => 'Chọn vật cần xóa',
+        'preset_colors' => 'Màu có sẵn',
+        'custom_colors' => 'Màu tùy chỉnh',
+        'what_change_text' => 'Bạn muốn thay đổi gì?',
+        'color' => 'Màu sắc',
+        'material' => 'Vật liệu',
+        'color_Selection_text' => 'Chọn màu trong danh sách:',
+        'texture_Selection_text' => 'Chọn kết cấu trong danh sách:',
+        'fabrics' => 'Vải',
+        'glass' => 'Kính',
+        'wood' => 'Gỗ',
+        'stone' => 'Đá',
+        'metal' => 'Kim loại',
+        'ceramics_and_porcelain' => 'Gốm và sứ',
+        'plastics_and_polymers' => 'Nhựa và polyme',
+        'paper_and_cardboard' => 'Giấy và bìa cứng',
+        'natural_fibers' => 'Sợi tự nhiên',
+        'composite_materials' => 'Vật liệu composite',
+        'select_material_types' => 'Chọn loại vật liệu',
+        'select_exterior_materials' => 'Chọn vật liệu ngoại thất',
+        'facade' => 'Mặt tiền',
+        'roofing' => 'Mái lợp',
+        'decking_and_walkways' => 'Sàn ngoài trời và lối đi',
+        'outdoor_fixtures_and_accents' => 'Thiết bị và điểm nhấn ngoài trời',
+        'select_garden_materials' => 'Chọn vật liệu sân vườn',
+        'ground_cover_materials' => 'Vật liệu phủ nền',
+        'planters_and_edging' => 'Chậu cây và viền bồn',
+        'outdoor_furniture_and_decor' => 'Nội thất và trang trí ngoài trời',
+        'water_features_and_structures' => 'Tiểu cảnh nước và công trình',
+        'lighting' => 'Chiếu sáng',
+        'white_chalk_paint' => 'Sơn phấn trắng',
+        'custom_textures' => 'Kết cấu tùy chỉnh',
+        'preset_textures' => 'Kết cấu có sẵn',
+        'placholder_Orange_peel_text' => 'Tường sần vỏ cam',
+
+
+        'right_tip_redesign_first' => 'Nhấp vào “Cài đặt tùy chỉnh” để đưa ra hướng dẫn cụ thể cho AI.',
+        'right_tip_redesign_second' => 'Với Thiết kế lại đẹp mắt, AI tạo kết quả nhanh và đẹp, nhưng ít tự do thêm hoặc bớt đồ vật hơn.',
+        'right_tip_redesign_third' => 'Dùng chế độ Phác thảo thành phối cảnh để biến bản vẽ thô thành ảnh phối cảnh chân thực.',
+
+
+        'right_tip_virtual_staging_first' => 'Dùng thanh trượt Mức can thiệp AI để điều chỉnh độ sáng tạo. Kéo thấp để thay đổi nhẹ; kéo cao để có thiết kế táo bạo, đột phá.',
+        'right_tip_virtual_staging_second' => 'Thêm hướng dẫn cụ thể trong menu “Hướng dẫn bổ sung” để định hướng AI, ví dụ “Thêm tranh hiện đại lên tường” hoặc “Thay thảm bằng mẫu tối giản”.',
+        'right_tip_virtual_staging_third' => 'Bắt đầu với công cụ Thiết kế lại để thay đổi tổng thể, rồi dùng Chính xác+ để tinh chỉnh chi tiết. Dễ dàng chuyển công cụ bằng nút “Chỉnh sửa” trong thư viện.',
+
+
+        'right_tip_sky_color_first' => 'AI sẽ tự động nhận diện và chọn vùng trời trong ảnh, giúp chỉnh sửa mượt mà và hiệu quả. Không cần chọn thủ công!',
+        'right_tip_sky_color_second' => 'Chọn các kiểu thời tiết như nắng, nhiều mây, giông bão, hoàng hôn hoặc bình minh để thay đổi không khí bức ảnh.',
+        'right_tip_sky_color_third' => 'AI không thay đổi bầu trời nhìn qua cửa sổ trong ảnh chụp từ trong nhà.',
+
+
+        'right_tip_sketch_render_first' => 'Bắt đầu bằng cách tải lên bản phác thảo hoặc bản vẽ rõ nét.',
+        'right_tip_sketch_render_second' => 'Chọn phong cách và cài đặt bạn thích.',
+        'right_tip_sketch_render_third' => 'Nhấp Tạo để xem thiết kế của bạn thành hình!',
+
+        'right_tip_pricision_first' => 'Dùng chọn tự động, rồi tinh chỉnh vùng chọn bằng cọ thủ công.',
+        'right_tip_pricision_second' => 'Nhấp “Tinh chỉnh thủ công” để điều chỉnh kích thước, hình dạng và cách hoạt động của cọ.',
+        'right_tip_pricision_third' => 'Chỉ chọn vùng bạn muốn thay đổi. AI sẽ bỏ qua các vùng không được chọn.',
+
+        'right_tip_paint_visualizer_first' => 'Dùng Chọn tự động hoặc Chọn thủ công để chọn vùng bạn muốn sơn lại.',
+        'right_tip_paint_visualizer_second' => 'Chọn màu có sẵn, dùng bảng chọn màu hoặc tải lên ảnh có màu mẫu của bạn.',
+        'right_tip_paint_visualizer_third' => 'Hãy chọn vùng chính xác nhất có thể để có kết quả tốt nhất',
+
+        'right_tip_furniture_removal_first' => 'Chọn đồ nội thất hoặc đồ trang trí bạn muốn xóa.',
+        'right_tip_furniture_removal_second' => 'Muốn xóa toàn bộ? Hãy chọn mọi thứ trừ kết cấu công trình và cửa sổ.',
+        'right_tip_furniture_removal_third' => 'Nếu chỉ muốn dọn một vài món, hãy chọn riêng món bạn muốn xóa.',
+
+        'right_tip_fill_spaces_first' => 'Dùng chọn tự động, rồi tinh chỉnh vùng chọn bằng cọ thủ công.',
+        'right_tip_fill_spaces_second' => 'Nhấp “Tinh chỉnh thủ công” để điều chỉnh kích thước, hình dạng và cách hoạt động của cọ.',
+        'right_tip_fill_spaces_third' => 'Chỉ chọn vùng bạn muốn thay đổi. AI sẽ bỏ qua các vùng không được chọn.',
+
+        'right_tip_color_texture_first' => 'Chọn thủ công hoặc tự động đối tượng bạn muốn thay đổi.',
+        'right_tip_color_texture_second' => 'Bạn có thể dùng mô hình AI này để đổi màu hoặc kết cấu của mọi vật thể nội thất hay ngoại thất.',
+        'right_tip_color_texture_third' => 'Bạn có thể thêm màu hoặc kết cấu riêng bằng cách nhấp vào “Màu tùy chỉnh” hoặc “Kết cấu tùy chỉnh”.',
+
+        'or_click_here_to_upload' => 'Hoặc nhấp vào đây để tải lên',
+
+        'heading_title_redesign' => 'Thiết kế lại không gian tức thì!',
+        'heading_redesign' => 'Lý tưởng để làm mới nhanh, chế độ Thiết kế lại mang đến giải pháp gọn nhẹ, dễ dùng để có diện mạo mới mà không tốn công. Chọn một trong ba kiểu: Thiết kế lại sáng tạo, Thiết kế lại đẹp mắt và Phác thảo thành phối cảnh, để thổi sức sống mới vào nội thất, ngoại thất, sân vườn hoặc sân hiên.',
+
+        'heading_title_virtual_Staging' => '',
+        'heading_virtual_Staging' => '',
+
+
+        'heading_title_sky_color' => 'Đổi thời tiết tức thì với AI!',
+        'heading_sky_color' => 'Nâng tầm ảnh ngoại thất với công cụ đổi màu bầu trời. Hoàn hảo cho nhiếp ảnh gia, môi giới bất động sản và nhà thiết kế, tính năng này giúp bạn dễ dàng điều chỉnh bầu trời và thời tiết trong ảnh, tạo không khí phù hợp cho mọi bối cảnh. Chọn một trong 10 chế độ thời tiết và để AI lo phần còn lại.',
+
+
+        'heading_title_sketch_to_render' => 'Biến phác thảo thành thiết kế chân thực tức thì với AI',
+        'heading_sketch_to_render' => 'Biến bản phác thảo tay thành thiết kế ấn tượng, chân thực với độ chính xác của AI.',
+
+
+        'heading_title_precision' => 'Thay đổi không gian chính xác từng chi tiết!',
+        'heading_precision' => 'Thay đổi đúng khu vực bạn muốn và giữ nguyên mọi thứ khác. Dù là nội thất phòng, mặt tiền hay một góc vườn, Chính xác+ giúp bạn chỉnh sửa chính xác phần đã chọn một cách nhanh chóng, dễ dàng.',
+
+
+        'heading_title_paint_visualizer' => 'Đổi màu tường tức thì!',
+        'heading_paint_visualizer' => 'Thay đổi diện mạo nội thất và ngoại thất với công cụ Phối màu sơn. Bạn có thể dễ dàng đổi màu sơn của bất kỳ bức tường nào (trong nhà hoặc ngoài trời), bằng màu có sẵn hoặc màu bạn tải lên.',
+
+
+        'heading_title_furniture_removal' => 'Dọn trống không gian chỉ với một cú nhấp!',
+        'heading_furniture_removal' => 'Chế độ này giúp bạn nhanh chóng dọn gọn và làm trống căn phòng, tạo nền sạch cho ý tưởng thiết kế. Không chỉ dọn phòng, công cụ còn xóa chính xác từng đồ vật. Dù là ghế sofa cũ, chiếc bàn đặt sai chỗ hay món đồ không mong muốn, AI sẽ xóa liền mạch và giữ nguyên các yếu tố chính như cửa sổ và kết cấu công trình.',
+
+
+        'heading_title_fill_spaces' => 'Lấp đầy không gian trống bằng nội thất và đồ trang trí!',
+        'heading_fill_spaces' => 'Bày nội thất và trang trí phòng trống với chế độ Lấp đầy không gian. Nhờ AI tiên tiến, công cụ này biến khu vực trống thành không gian đẹp theo sở thích của bạn. Dù là phòng khách, phòng ngủ hay sân hiên trống, Lấp đầy không gian sẽ thêm nội thất và đồ trang trí phù hợp trong vài giây.',
+
+
+        'heading_title_color_texture' => 'Tùy chỉnh màu sắc & kết cấu bằng AI',
+        'heading_color_texture' => 'Tinh chỉnh màu sắc và kết cấu của từng chi tiết thiết kế mà vẫn giữ nguyên tổng thể bức ảnh. Mô hình AI này cho phép bạn thử nghiệm màu sắc, kết cấu và vật liệu trên nội thất, tường, đồ trang trí, cả trong nhà lẫn ngoài trời. Kết hợp kho mẫu có sẵn với hướng dẫn tùy chỉnh để có kết quả mang dấu ấn riêng.',
+];

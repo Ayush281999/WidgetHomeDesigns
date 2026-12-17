@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Oeps! Je hebt geen textuurafbeelding geüpload of kleur gekozen met de kleurkiezer',
+    'masked_image' => 'Oeps! Je hebt de afbeelding niet gemaskeerd voor het verzenden!',
+    'upload_textture_image' => 'Oeps! Je hebt geen textuurafbeelding geüpload.',
+    'main_image_missing' => 'De hoofdafbeelding ontbreekt. Upload de hoofdafbeelding',
+    'select_room_type' => 'Oeps! Je hebt geen kamertype gekozen.',
+    'select_house_angle' => 'Oeps! Je hebt geen huisaanzicht gekozen.',
+    'select_garden_type' => 'Oeps! Je hebt geen tuintype gekozen.',
+    'select_design_style' => 'Oeps! Je hebt geen ontwerpstijl gekozen.',
+    'select_mode_type' => 'Oeps! Je hebt geen modustype gekozen.',
+    'upload_custom_element' => 'Upload eigen elementen om door te gaan.',
+    'select_sky_Color' => 'Oeps! Je hebt geen luchtkleur gekozen.',
+    'select_material_type' => 'Oeps! Je hebt geen materiaalsoort gekozen.',
+    'select_one_custom_element' => 'Oeps! Voeg minstens 1 eigen element toe om door te gaan.',
+    'no_image_merge' => 'Geen afbeeldingen om samen te voegen.',
+    'select_more_image' => 'Oeps! Selecteer een of meer afbeeldingen om deze functie te gebruiken.',
+    'upload_image' => 'Oeps! Je hebt geen afbeelding geüpload.',
+    'allowed_extension' => 'Oeps! Toegestane extensies zijn: jpeg, jpg en png.',
+    'min_size_text' => 'Oeps! De minimale grootte is',
+    'update_prompts' => 'Oeps! Je hebt geen prompt toegevoegd.',
+    'no_furniture_found' => 'Geen meubels gevonden. Probeer het opnieuw.',
+    'find_similar_product' => 'Druk op de knop ‘Producten ophalen’ om vergelijkbare producten te vinden.',
+    'select_image_type' => 'Oeps! Je hebt geen afbeeldingstype gekozen.',
+
+];

@@ -539,7 +539,7 @@
         <div id="suggestionPrecisionModal" class="modal suggestion-precion-modal" tabindex="-1" role="dialog">
             <div class="modal-dialog" role="document">
                 <div class="modal-content p-4 suggest-md-content">
-                    <span class="precision-md-mess mb-3">{{ trans('suggestionPrecisionModal.title')}}<a >{{ trans('suggestionPrecisionModal.title_bold')}}</a> {{ trans('suggestionPrecisionModal.suggestionPrecisionModal')}} <a
+                    <span class="precision-md-mess mb-3">{{ trans('suggestionPrecisionModal.title')}} <a >{{ trans('suggestionPrecisionModal.title_bold')}}</a> {{ trans('suggestionPrecisionModal.content')}} <a
                             >{{ trans('suggestionPrecisionModal.link')}}</a></span>
                     <a >
                         <video loop="" muted="" autoplay="" playsinline="" width="100%">

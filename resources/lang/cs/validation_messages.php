@@ -1,0 +1,26 @@
+<?php
+ return [
+    'upload_texture_color' => 'Jejda! Nenahráli jste obrázek textury ani nevybrali barvu',
+    'masked_image' => 'Jejda! Před odesláním jste na obrázku nevyznačili masku!',
+    'upload_textture_image' => 'Jejda! Nenahráli jste obrázek textury.',
+    'main_image_missing' => 'Chybí hlavní obrázek. Nahrajte ho prosím',
+    'select_room_type' => 'Jejda! Nevybrali jste typ místnosti.',
+    'select_house_angle' => 'Jejda! Nevybrali jste pohled na dům.',
+    'select_garden_type' => 'Jejda! Nevybrali jste typ zahrady.',
+    'select_design_style' => 'Jejda! Nevybrali jste styl návrhu.',
+    'select_mode_type' => 'Jejda! Nevybrali jste typ režimu.',
+    'upload_custom_element' => 'Pro pokračování nahrajte vlastní prvky.',
+    'select_sky_Color' => 'Jejda! Nevybrali jste barvu oblohy.',
+    'select_material_type' => 'Jejda! Nevybrali jste typ materiálu.',
+    'select_one_custom_element' => 'Jejda! Pro pokračování přidejte alespoň 1 vlastní prvek.',
+    'no_image_merge' => 'Žádné obrázky ke sloučení.',
+    'select_more_image' => 'Jejda! Pro použití této funkce vyberte jeden nebo více obrázků.',
+    'upload_image' => 'Jejda! Nenahráli jste žádný obrázek.',
+    'allowed_extension' => 'Jejda! Povolené přípony jsou: jpeg, jpg a png.',
+    'min_size_text' => 'Jejda! Minimální velikost je',
+    'update_prompts' => 'Jejda! Nezadali jste pokyn.',
+    'no_furniture_found' => 'Nebyl nalezen žádný nábytek. Zkuste to znovu.',
+    'find_similar_product' => 'Stisknutím tlačítka „Získat produkty“ najdete podobné produkty.',
+    'select_image_type' => 'Jejda! Nevybrali jste typ obrázku.',
+
+];
